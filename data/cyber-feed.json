@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:24:06.588Z",
+  "generatedAt": "2026-12-09T17:42:23.578Z",
   "sources": [
     {
       "name": "CERT-FR",
@@ -17,7 +17,7 @@
       "name": "Cyberveille Santé",
       "url": "https://cyberveille.esante.gouv.fr/alertes-et-vulnerabilites/rss.xml",
       "status": "ok",
-      "items": 106
+      "items": 111
     },
     {
       "name": "Exploit-DB",
@@ -76,6 +76,457 @@
   ],
   "items": [
     {
+      "id": "67973639eadd00ff1c8d9baf974bedf63e8980bd",
+      "title": "Anthropic interdit désormais à Claude de casser le chiffrement d'Internet",
+      "url": "https://www.01net.com/actualites/anthropic-interdit-desormais-a-claude-de-casser-le-chiffrement-dinternet.html?amp%3Butm_content=topic%2Ffr-cryptographie",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-09T17:06:16.000Z",
+      "summary": "Trois jours après avoir reconnu, avec OpenAI, des faiblesses dans la cryptographie qui protège Internet, Anthropic verrouille Claude. La nouvelle …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/01net.com/30bfe152f1b4f3c5a8ab04bf40a28c00e28e183b/_xlarge.jpeg"
+    },
+    {
+      "id": "363a2e86d8ba09a7b02de1a26c43eff614294d5e",
+      "title": "Plan national de cybersécurité : Londres veut muscler son jeu",
+      "url": "https://www.lopinion.fr/international/plan-national-de-cybersecurite-londres-veut-muscler-son-jeu?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-09T16:46:00.000Z",
+      "summary": "Les faits - Annoncé mercredi, un nouveau plan du gouvernement britannique prévoit l’interdiction de verser des rançons pour les établissements publics …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://beymedias.brightspotcdn.com/dims4/default/313f77c/2147483647/strip/true/crop/2680x1303+0+0/resize/1440x700!/quality/90/?url=http%3A%2F%2Fl-opinion-brightspot.s3.amazonaws.com%2F9a%2Fef%2Fe6941a604f4fb8e52c60b9271c3e%2Fsipa-shutterstock41421056-000032.jpg"
+    },
+    {
+      "id": "32842e9473a2e509ace3be9336a2351749b3a75c",
+      "title": "Crypto Long &amp; Short : la crypto avait une longueur d’avance face à l’alerte de sécurité de la semaine dernière",
+      "url": "https://www.coindesk.com/fr/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare?amp%3Butm_content=CoinDesk%2Fmagazine%2FCOINDESK+Fran%C3%A7ais",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-09T16:34:25.000Z",
+      "summary": "Des informations selon lesquelles des modèles d’IA auraient détecté une faille dans la cryptographie qui protège Bitcoin et Ethereum ont contribué à …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/ff07d428434bd33447d95b48077f97d27cfd8235-6048x4024.jpg?auto=format&amp%3Bfit=crop&amp%3Bcrop=focalpoint&amp%3Bw=1200&amp%3Bh=675&amp%3Bq=75"
+    },
+    {
+      "id": "1d326c8b5acb045a3d75d1d2b1eef9adbd35aae3",
+      "title": "Wall Street en timide hausse, en attendant la Fed et le '10-Q' de Nvidia",
+      "url": "https://www.boursier.com/indices/actualites/news/wall-street-en-timide-hausse-en-attendant-la-fed-et-le-10-q-de-nvidia-999949.html?amp%3Butm_content=topic%2Ffr-cryptographie",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "summary": "(Boursier.com) — Wall Street progresse très légèrement ce mercredi en attendant le verdict de la Fed, qui devrait relever ses taux d'un quart de …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://cdn-static.boursier.com/illustrations/photos/l_kwarsh0712265434231.jpg"
+    },
+    {
+      "id": "808a57007a311ebd43639500f8e106e8676ca3a2",
+      "title": "Le chiffrement du web menacé par l'IA : où en est-on vraiment ?",
+      "url": "https://www.journaldunet.com/cybersecurite/1560079-le-chiffrement-du-web-menace-par-l-ia-ou-en-est-on-vraiment/?amp%3Butm_content=topic%2Ffr-cryptographie",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-09T15:52:59.000Z",
+      "summary": "La rumeur d'une IA capable de casser des algorithmes cryptographiques ne cesse d'enfler depuis que la NSA a encouragé l'accélération de la transition …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/journaldunet.com/d0c9fcd73b333363572034a0150abea2df8b37ba/_xlarge.jpeg"
+    },
+    {
+      "id": "4d96912d170dca412dfa07d3da033e0f36c8dc3a",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-09T14:54:01.000Z",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJAhYLzBQVYDWFr8f2uJpzJcTiruzZ3BmpluViBYqkJESxSsMtOVTPiJURZ9YIMVctlztWFsd_RkoSJrmsnrkZHjuG4H7BBBKCfXyFSrC31fl_nqkNxhadRQK2Ss082peYqDiQ_7t4yDTOQhutZZ69gX7SwdCksTPjlPssqVIW4txMDEHChYDx8H-WLabN/s1600/ubuntu-bug.jpg"
+    },
+    {
+      "id": "df13e30f7524f03aa0ef881b8569c18c259842b8",
+      "title": "En cas de guerre, « comment nos concitoyens s’organiseraient et survivraient ? » : un rapport choc du Sénat alerte sur les « nombreuses défaillances » de la résilience du pays",
+      "url": "https://www.publicsenat.fr/actualites/international/en-cas-de-guerre-comment-nos-concitoyens-sorganiseraient-et-survivraient-un-rapport-choc-du-senat-alerte-sur-les-nombreuses-defaillances?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-09T14:49:07.000Z",
+      "summary": "Face à l’impréparation du pays pour répondre, au sein de sa population, en cas de conflit de haute intensité, un rapport du Sénat fait 46 …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://img.youtube.com/vi/IM_h8k9k9bA/maxresdefault.jpg"
+    },
+    {
+      "id": "5f2c754f0e39554e6cc3af732697995a6f96ef46",
+      "title": "Vol de données chez Nestlé : le groupe Emperador exige 80 millions de dollars pour rendre les 51 Go",
+      "url": "https://android-mt.ouest-france.fr/news/vol-de-donnees-chez-nestle-le-groupe-emperador-exige-80-millions-de-dollars-pour-rendre-les-51-go/234672/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-09T14:30:30.000Z",
+      "summary": "Le groupe de ransomware Emperador affirme avoir volé des centaines de milliers de fichiers internes à Nestlé. D’après Cyberattaque.org, la …",
+      "type": "NEWS",
+      "severity": "Critique",
+      "imageUrl": "https://ic-cdn.flipboard.com/ouest-france.fr/67de509e8ee8969027b281340dd53734f63f33c6/_xlarge.jpeg"
+    },
+    {
+      "id": "45a1401298d66f3e7c2db2b561bfcd6885d1d77f",
+      "title": "Cyberattaque : le CHU de Guadeloupe entre reprise progressive des activités et nécessité de sécuriser les réseaux - Outre-mer La 1ère",
+      "url": "https://la1ere.franceinfo.fr/guadeloupe/cyberattaque-le-chu-de-guadeloupe-entre-reprise-progressive-des-activites-et-necessite-de-securiser-les-reseaux-1765868.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-09T14:28:22.000Z",
+      "summary": "Quatre jours avant l’inauguration du nouveau CHU de la Guadeloupe par le président Emmanuel Macron, les conditions d’accueil et de travail au sein de …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/franceinfo.fr/15e4cab596fc05f4861a05dfd2e7c10ffac42bf9/_xlarge.webp"
+    },
+    {
+      "id": "be22184dc1fe2da748db6e649ce9c1d7912b7153",
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-09T14:27:04.000Z",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation pro",
+      "type": "NEWS",
+      "severity": "Élevée",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUG_xek8cCnr0nRLa3qwv5EKQmanyB_EOG4_RJjR_3pI_E41GcX2bvJT7pa-kXmVKoKzqqNFJMSJwFKQnOWGVjecff5PEM9B155SILVVCYoYClQSY9EIWrQCOogLExIIIUDKzo88jeFyQopzxdp_8y7WrcHqK2Kd9uOzojphhLZ4Mkqg5zO7SCaxuQ_nVN/s1600/rockwell.jpg"
+    },
+    {
+      "id": "90ffa4f0d47af4ac6d566d99979855c801c28d84",
+      "title": "Cryptographie : accusée de freiner les recherches des géants de l'IA, la NSA invoque des risques d'espionnage",
+      "url": "https://www.clubic.com/actualite-643618-cryptographie-accusee-de-freiner-les-recherches-des-geants-de-l-ia-la-nsa-invoque-des-risques-d-espionnage.html?amp%3Butm_content=topic%2Ffr-cryptographie",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-09T14:26:00.000Z",
+      "summary": "Soupçonnée de vouloir placer sous tutelle les recherches en cryptographie d'OpenAI, d'Anthropic et de Google, la NSA se défend. L'agence de …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/clubic.com/9d07f1fa471bdf0ec4ed5973b6e18f7768938613/_xlarge.jpeg"
+    },
+    {
+      "id": "602e949d31c3ec4560c141f9b02786fe6b90e878",
+      "title": "Cyberattaque : des cartes cadeaux de plusieurs enseignes bloquées à l'approche des fêtes - RTBF Actus",
+      "url": "https://www.rtbf.be/article/cyberattaque-des-cartes-cadeaux-de-plusieurs-enseignes-bloquees-a-l-approche-des-fetes-11827639?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-09T14:17:56.000Z",
+      "summary": "Les cartes cadeaux sont une solution facile quand on manque d'idées : 20, 30 ou 50 euros en bon d'achat. Mais plusieurs enseignes ont dû bloquer les …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://static-content.rtbf.be/article/image/1920x1080/0/7/8/bbea8d058bf242203b8cda5623f12306.jpg"
+    },
+    {
+      "id": "d8ffcce4623e030b42f431d839885fcf832a48b4",
+      "title": "« Un peu de cash est nécessaire » : une cyberattaque pourrait-elle paralyser une banque plusieurs jours ?",
+      "url": "https://www.rtl.be/actu/belgique/societe/un-peu-de-cash-est-necessaire-une-cyberattaque-pourrait-elle-paralyser-une/2026-12-09/article/809343?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-09T14:07:02.000Z",
+      "summary": "Dans un entretien au Soir, le vice-gouverneur sortant de la Banque nationale de Belgique, Tom Dechaene, affirme qu’en Europe, ce n’est qu’une question …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://rtleng.rosselcdn.net/sites/default/files/dpistyles_v2/FirstImageUrl/2026/12/09/809343/4753116/public/2026/12/09/118647679.jpeg?itok=gCPZQW9I1796825251"
+    },
+    {
+      "id": "b7a6b5d96662aba7e42442220d1465cb157ed886",
+      "title": "Contre les cyberattaques, Kodak relance le microfilm, une technologie vieille d'un siècle",
+      "url": "https://www.clubic.com/actualite-643588-contre-les-cyberattaques-kodak-relance-le-microfilm-une-technologie-vieille-d-un-siecle.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-09T13:50:00.000Z",
+      "summary": "Kodak se remet à fabriquer des microfilms pour l'archivage de documents. Le groupe américain les présente comme le complément physique des …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/clubic.com/3bb4636d44152b56cbb9d25518d5e6e7f2d2f456/_xlarge.jpeg"
+    },
+    {
+      "id": "814bb880c29d67e9368907fc260cce19af1d2083",
+      "title": "Ces derniers modèles menacent les bases de la sécurité du net, Anthropic bride désormais son IA pour empêcher la recherche de nouvelles failles dans le chiffrement",
+      "url": "https://www.bfmtv.com/tech/intelligence-artificielle/ces-derniers-modeles-menacent-les-bases-de-la-securite-du-net-anthropic-bride-desormais-son-ia-pour-empecher-la-recherche-de-nouvelles-failles-dans-le-chiffrement_AD-202612090518.html?amp%3Butm_content=topic%2Ffr-sciences",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-09T13:27:53.000Z",
+      "summary": "La start-up américaine Anthropic a annoncé mardi une nouvelle règle, qui interdit l'utilisation de son IA pour \"résoudre les problèmes\" dont dépend …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/y5w9uC1C7jXSClODIrMadfBLxjs=/0x106:2048x1258/2048x0/images/Anthropic-2350395.jpg"
+    },
+    {
+      "id": "da34382f751f6001f8ac472fe4ea9c802ec3f8e5",
+      "title": "Peur sur notre compte en banque !",
+      "url": "https://podmust.com/episode/?podcast=edito-eco&amp%3Bepis=UGV1ciBzdXIgbm90cmUgY29tcHRlIGVuIGJhbnF1ZcKgIQ%3D%3D",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-09T13:04:37.000Z",
+      "summary": "Un épisode du podcast L'édito éco. durée : 00:02:55 - L'Édito éco - Suite à la multiplication des cyberattaques contre les banques, Dominique Seux …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/radiofrance.fr/4314ee4b545570e45b189065e3e3a1f0013f6f85/_xlarge.jpeg"
+    },
+    {
+      "id": "bc907b74f1ed8b4e9de05f3a2ac21572a4709a17",
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-09T12:40:00.000Z",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine,",
+      "type": "CVE",
+      "severity": "Critique",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEIDqDM_F-ixzp2nhqoBKHKpT8rg5ZQKWtKlPoswDRnKRHj-TX4RC8sWSjQwSSowonNJ6M_G8hqFAxLxjrA2tQXC8-SJjEM7whzfT5GJSYGganDy7yX_KB6rg4GA6ccn1YFq1G2V-06rebTE3_aZZ0ky64GzP0aTXsW7z44nzTFER5xNGfTEDlMS0eZ8Y/s1600/gvisor.jpg"
+    },
+    {
+      "id": "7193237ad505bb5f6515c2f02b77f7f7c0ea8d96",
+      "title": "Le Royaume-Uni débloque 2,5 milliards de livres pour sa cybersécurité",
+      "url": "https://www.boursier.com/actualites/economie/le-royaume-uni-debloque-2-5-milliards-de-livres-pour-sa-cybersecurite-55657.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-09T12:27:00.000Z",
+      "summary": "Le gouvernement britannique prévoit notamment de développer les capacités offensives du pays et de faciliter les tests de sécurité informatique des …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://cdn-static.boursier.com/illustrations/photos/l_royaume-uni-cybersecurite.jpg"
+    },
+    {
+      "id": "18bb79116d65d783471cff9d6a95561130d60d9e",
+      "title": "Commissaire, enquêteur, expert en cybercriminalité, etc. : Découvrez quel policier vous pourriez être via un test en ligne de la police fédérale",
+      "url": "https://www.dhnet.be/actu/belgique/2026/12/09/commissaire-enqueteur-expert-en-cybercriminalite-etc-decouvrez-quel-policier-vous-pourriez-etre-via-un-test-en-ligne-de-la-police-federale-GBHL5FTALJDL5M4LTCVJHEVAAU/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-09T11:47:39.000Z",
+      "summary": "La police lance aujourd'hui une campagne de recrutement destinée à attirer des profils qui n'imagineraient jamais travailler dans ce secteur. Pablo …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://www.dhnet.be/resizer/v2/3R3QSCYRKVEQNGNZUZUHXIE75E.jpg?auth=b1e3953c01a27ea35fa2f900abec0108d2927a15b96a558d2854319e1e03d92b&amp%3Bwidth=1200&amp%3Bheight=630&amp%3Bquality=85&amp%3Bfocal=857%2C455"
+    },
+    {
+      "id": "d182141745ae7b1bb4f61aa951d31d97c612bc94",
+      "title": "Microsoft - CVE-2026-142748",
+      "url": "https://cyberveille.esante.gouv.fr/alertes/microsoft-cve-2026-142748-2026-12-09",
+      "source": "Cyberveille Santé",
+      "publishedAt": "2026-12-09T11:44:56.000Z",
+      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité d'&lt;strong&gt;injection de code&lt;/strong&gt; (&lt;strong&gt;« NemesIIS »&lt;/strong&gt;) dans la &lt;strong&gt;compilation dynamique&lt;/",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
+      "id": "14a5b94fe71aa5678c7525b62694f31f958cc660",
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-09T11:30:00.000Z",
+      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to st",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQRxRqvETkLk5RdYeVQAySzpiv4gKKNQPGYgtTZ4A4Yg1QfksbeISaCIlIQjMLTNsUtVDGEqpcTbcX3C_rmD9eEIilp0n7wPgozlKKbODmOXVJsx-IgzXVSsnqXUymOLxogv1ZkxMiR-twTBoi-wURRIGsSZk3br1L5kkMRJS9plVmVyV6T1OXHBVfuUg/s1600/breach.png"
+    },
+    {
+      "id": "7efc7df7fd1c7f75a471a4fc73c5b9fce22384e2",
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-09T11:26:24.000Z",
+      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnera",
+      "type": "CVE",
+      "severity": "Critique",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgde0a8wYbVxv2usSkFMfZE7UvStXoedDnMZBZ-p_8V4gC3Cme_W2LagGhGgZ0Z5LfHpGRoHxh9Su7lW98tfGRslbnhY7sIuPj3lAIegBFbj5t7jX4UU62oIDoarLVb1fiPEDzqcwwj_AKYs_otF48qU-lqVb9wMS7_SqWdtJops0gWAH1eeDcQ_ADh-ypT/s1600/nemesiis.jpg"
+    },
+    {
+      "id": "d3c72922d572131013fdce24225fe327a4deafff",
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-09T11:07:42.000Z",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight Wo",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZshEfPyxHN4-MxlQJ7qpYTO-GL9oKzciSCLRCP88-inlqO_3pNsi3FhRpSg763k7dFA9SFN94yzaSxv9pGeDTS8WlNWl-j1BY2NFHZ0rT5zRiQ3hxOsRCBCJ-rVKOUVYGKwSKM7lBH4Y8xLjxlFdWjJnCThEipPj34KjWZ0rAsWF2YCRAiWHtSIuIueY/s1600/wp-admin.png"
+    },
+    {
+      "id": "70c81ff203f252b861b3419d2adc354e1ba0fe87",
+      "title": "Ne posez surtout pas ces questions interdites à Claude : Anthropic vient de changer les règles de son intelligence artificielle pour protéger les chiffrements d’internet",
+      "url": "https://www.presse-citron.net/questions-interdites-claude-anthropic-chiffrements-internet/?amp%3Butm_content=topic%2Ffr-cryptographie",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-09T10:55:35.000Z",
+      "summary": "Anthropic modifie les règles de Claude pour empêcher ses utilisateurs d'utiliser ses IA avancées pour tenter d'attaquer les méthodes de chiffrement …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/presse-citron.net/383844f61097ab2c382e76d0c3c4dced2c201a58/_large.jpeg"
+    },
+    {
+      "id": "9ec84b270946578b68d654ad2c63db610055b874",
+      "title": "Lettres d&rsquo;information",
+      "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/lettres-d-information",
+      "source": "Cybermalveillance",
+      "publishedAt": "2026-12-09T10:00:36.000Z",
+      "summary": "Actualités, contenus et ressources thématiques pour vous sensibiliser aux risques numériques et aux bonnes pratiques associées, informations sur les cybermenaces&#8230; Retrouvez d",
+      "type": "CVE",
+      "severity": "Critique",
+      "imageUrl": null
+    },
+    {
+      "id": "199bdded38f756ae1e87c32793ee81eac97f334d",
+      "title": "« 10% du budget informatique à la cyber » : cet objectif que les pouvoirs publics peinent à concrétiser - ZDNET",
+      "url": "https://www.zdnet.fr/actualites/10-du-budget-informatique-a-la-cyber-cet-objectif-que-les-pouvoirs-publics-peinent-a-concretiser-509531.htm",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-09T09:00:10.000Z",
+      "summary": "Après Sébastien Lecornu, qui en a fait un objectif budgétaire à atteindre, le forum Incyber et l’association Hexatrust poussent également à une …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://www.zdnet.fr/wp-content/uploads/zdnet/2025/12/shutterstock_2505324093.jpg"
+    },
+    {
+      "id": "5974e4fa15e9dafe38a60fbbb7c15749672c18b5",
+      "title": "Anthropic va empêcher ses utilisateurs de développer de nouvelles méthodes de déchiffrement",
+      "url": "https://www.boursier.com/actions/actualites/news/anthropic-va-empecher-ses-utilisateurs-de-developper-de-nouvelles-methodes-de-dechiffrement-999904.html?amp%3Butm_content=topic%2Ffr-sciences",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-09T08:38:00.000Z",
+      "summary": "(Boursier.com) — Anthropic va interdire à ses clients d'utiliser ses modèles d'IA pour créer des techniques de déchiffrement nouvelles ou améliorées, …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://cdn-static.boursier.com/illustrations/photos/l_anthropic1012265434343.jpg"
+    },
+    {
+      "id": "abd862a40d7297761e1ede8f6fdf577f5f68a829",
+      "title": "Cybersécurité : réunion de crise du gouvernement après une cyberattaque massive contre les supermarchés Woolworths en Australie",
+      "url": "https://www.sudouest.fr/sciences-et-technologie/cybersecurite-reunion-de-crise-du-gouvernement-apres-une-cyberattaque-massive-contre-les-supermarches-woolworths-en-australie-31845979.php?amp%3Butm_content=topic%2Ffr-actualit%C3%A9s",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-09T08:19:22.000Z",
+      "summary": "Le gouvernement australien a convoqué une réunion de crise mercredi, cinq jours après une cyberattaque dont ont été victimes les supermarchés …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/sudouest.fr/0ecc7227952caffc110ddaa2ccf6b0fc521e5f33/_xlarge.jpeg"
+    },
+    {
+      "id": "ab887eef6ebaf876fe1fcd4b62656c394a7656dc",
+      "title": "Connaissez-vous l’expression « meat proxy », qui désigne ces personnes qui envoient des réponses générées par IA sans même les avoir lues ?",
+      "url": "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/connaissez-vous-l-expression-meat-proxy-qui-designe-ces-personnes-qui-envoient-des-reponses-generees-par-ia-sans-meme-les-avoir-lues-31821705.php?amp%3Butm_content=topic%2Ffr-actualit%C3%A9s",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-09T07:10:03.000Z",
+      "summary": "Cet article a été initialement publié sur The Conversation. Connaissez-vous ce collègue qui, d’un coup, vous envoie des réponses surdéveloppées, avec …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/sudouest.fr/ca5eb1875ad41902a61a3018076a3c3f244de83e/_xlarge.jpeg"
+    },
+    {
+      "id": "e06e6f94bb513de16a7ba131decb984037719dc7",
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-09T07:04:21.000Z",
+      "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security compan",
+      "type": "CVE",
+      "severity": "Critique",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYc46F-e1WEqEtwKRM3OmA2dc31uYPlXOHG_Czmd7zOpVOyw-V2V6AQe0LfPtBEOoyJRH6purzNIsyWlH000HgPsp-aaNcf5NYonLC9WWEbdix_bmj3SLQBiYo8BViGkrPMQhIBV-88GH4Pv9v5qDXxjvQ64RetuDGyG682wJ37oRJZHpFkC0-itEDCg/s1600/iis2bleed.jpg"
+    },
+    {
+      "id": "cc6544f7ac4d362a5b59e0e333532b601a8c68c9",
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-09T06:42:54.000Z",
+      "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Se",
+      "type": "CVE",
+      "severity": "Critique",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn5ezXkE3BtnQMgVOVj-DvfeH-3aZKDOuCbd9xz_IovEnIeyHNxeORRAErVL8qt2B-XBe_VBVzNSeCG5ykoYYreAO5x__ji_f3zyhEru6OQHgMdkl6ABTeGE4Icc5fB_tqGkqx33n2qfCCAQyCXHL5sKxVIuepNvw8OQHGO5TIFzIlpaNTc3BfyAA5iRk/s1600/NemesIIS.gif"
+    },
+    {
+      "id": "2b2aa11f43ddf93ce87806db30bbc3a009936712",
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-09T06:22:36.000Z",
+      "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the re",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDgnPA150XjOZ2TGVM99DQHShyphenhyphenYiH6qD-7ohzBQNUFNhjy-Sv6Amne9f6CYBcDpkXNTKBsYKKqWGK05E1Far6zsRkd2xT9UCaYxkUDPPMVgxyymnaXjuzp0mTPRtfHjZ65jq0laVkvxtqODsp0KvVsuvJTJecEO2oqlSbMUhepTo4GmcjMuT1GvhBUKhYG/s1600/ms-code.png"
+    },
+    {
+      "id": "4779e149379b4d4ba68390db767b6c73f75cc562",
+      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-09T06:22:09.000Z",
+      "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that ne",
+      "type": "CVE",
+      "severity": "Critique",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrzRDd4h2XW65FRjkmO-5MfEJB8QYqAB-7EOSh1WaTJRqeq9D5dn_HGkwtRRyDDXdYseMUh7OhYE6keEZtNzgQzX9Cf8s-bqjTeXx-l3HkPyaAi3pL7X_T9HqzCcqt8tjymSaSRgqg-LTe7k4yMsBU3KDMyVay2Hq1bfW13WMB8LTNxVI7KwkWkrkBvGA/s1600/ivanti-sap.jpg"
+    },
+    {
+      "id": "17788082163885d7048fda9820c58ddf50513977",
+      "title": "« Failles bénignes ou susceptibles de faire céder les digues » ? Les banques évaluent la gravité de la menace IA sur la cryptographie",
+      "url": "https://www.lesechos.fr/finance-marches/banque-assurances/failles-benignes-ou-susceptibles-de-faire-ceder-les-digues-les-banques-evaluent-la-gravite-de-la-menace-ia-sur-la-cryptographie-2266921?amp%3Butm_content=topic%2Ffr-%C3%A9conomie",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-09T05:30:09.000Z",
+      "summary": "Pendant quelques jours, le petit milieu des directeurs IT du secteur financier a été parcouru d'un frisson. Fin novembre, le géant de l'IA Anthropic …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://media.lesechos.com/api/v1/images/view/6b18e76a18d0213af3060cda/v2-1280x853-jpg/02103197486471-web-tete.jpg"
+    },
+    {
+      "id": "c0c1539ce550d31fd7e752ba67f6dbcbfa6f1c27",
+      "title": "« Un feu nourri pendant 50 heures » : Artex, l'outil chinois qui inaugure l'ère des cyberattaques autonomes par IA",
+      "url": "https://www.lesechos.fr/tech-medias/hightech/un-feu-nourri-pendant-50-heures-artex-loutil-chinois-qui-inaugure-lere-des-cyberattaques-autonomes-par-ia-2266919?amp%3Butm_content=topic%2Ffr-technologie",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-09T05:20:08.000Z",
+      "summary": "Elle a attaqué la Commission européenne, le FBI et la CIA. Rien que ça. Mais il y a pire : elle conduit seule ces cyberattaques. Son nom est Artex, …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://media.lesechos.com/api/v1/images/view/6b18e513f25b0561c700d1fa/v2-1280x853-jpg/02103185742262-web-tete.jpg"
+    },
+    {
+      "id": "6a5f0488263526632ab3b9999f9c4e2eeaaf967e",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-09T04:52:38.000Z",
+      "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could b",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7px50tsNerWBUgmLDiw8AP4DtPWXFoeoYqtSe50GO7I7pmrlV5vC5NXyf63OLq4aXX1O9jjzV5hcTw-ID6L7xAfJRijOQAQfEscd0NUL8ZSaeu_Gl3CLS36kMQz21ju8ewE8DBy0-AyCiOjyTNyToPfiWX4AjtsIwEnnBZcHmQY3nh5EOhYnK3bvlG3U/s1600/claude-ai.png"
+    },
+    {
+      "id": "2f6b1e54ea154a445c7c7ccd3d5f3f3c353de03e",
+      "title": "Zcash : les signatures post-quantiques activées sur le réseau de test après un vote à 99,95 % en leur faveur",
+      "url": "https://www.coindesk.com/fr/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor?amp%3Butm_content=CoinDesk%2Fmagazine%2FCOINDESK+Fran%C3%A7ais",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-09T04:42:33.000Z",
+      "summary": "Les développeurs de Zcash ont lancé un réseau de test qui utilise leurs nouvelles signatures post-quantiques, quelques jours seulement après en avoir …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/4194d43220448d79587beee0fb55642b52881a6b-2352x1200.png?auto=format&amp%3Bfit=crop&amp%3Bcrop=focalpoint&amp%3Bw=1200&amp%3Bh=675&amp%3Bq=75"
+    },
+    {
+      "id": "49878f58e8ce186eabb183bc4149e393b0e86d76",
+      "title": "ByteDance - CVE-2026-147579",
+      "url": "https://cyberveille.esante.gouv.fr/alertes/bytedance-cve-2026-147579-2026-12-09",
+      "source": "Cyberveille Santé",
+      "publishedAt": "2026-12-09T03:00:31.000Z",
+      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité de &lt;strong&gt;contournement d'authentification&lt;/strong&gt; dans la passerelle nginx d'AIO Sandbox.&lt;/p&gt; &lt;p&gt;AIO Sandbox est u",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
+      "id": "093e973636fca181dde9458d0b633d6ab1bbafe2",
+      "title": "Red Hat - CVE-2026-141373",
+      "url": "https://cyberveille.esante.gouv.fr/alertes/red-hat-cve-2026-141373-2026-12-09",
+      "source": "Cyberveille Santé",
+      "publishedAt": "2026-12-09T02:59:05.000Z",
+      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité dans le &lt;strong&gt;catalog-operator d'Operator Lifecycle Manager&lt;/strong&gt; de Red Hat OpenShift.&lt;/p&gt; &lt;p&gt;Red Hat OpenShift",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
+      "id": "de8d7af865888dce827f313dae2c8b16d70a634b",
+      "title": "Fortinet - CVE-2026-126260",
+      "url": "https://cyberveille.esante.gouv.fr/alertes/fortinet-cve-2026-126260-2026-12-09",
+      "source": "Cyberveille Santé",
+      "publishedAt": "2026-12-09T02:57:43.000Z",
+      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité de type falsification de requête côté serveur (SSRF) dans le &lt;strong&gt;service OFTP&lt;/strong&gt; de FortiAnalyzer et de FortiManager.&l",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
+      "id": "ab1c2613d0e19fa99b9fd7bb16e3cd7ba65858f3",
+      "title": "Ivanti - CVE-2026-126124",
+      "url": "https://cyberveille.esante.gouv.fr/alertes/ivanti-cve-2026-126124-2026-12-09",
+      "source": "Cyberveille Santé",
+      "publishedAt": "2026-12-09T02:56:34.000Z",
+      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité dans &lt;strong&gt;Ivanti IT Service Management&lt;/strong&gt;.&lt;/p&gt; &lt;p&gt;Ivanti IT Service Management est une solution de gestion d",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
       "id": "f8dce6bf1c31e6a48a21e3f6fd727fa77fbc5a08",
       "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
       "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
@@ -87,48 +538,257 @@
       "imageUrl": "https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-awstoys.png"
     },
     {
-      "id": "2c71a2837e6e057106dbe6a78f0eb88967efe559",
-      "title": "Les actions Woolworths tombent à leur plus bas en deux mois après une cyberattaque",
-      "url": "https://fr.investing.com/news/stock-market-news/les-actions-woolworths-tombent-a-leur-plus-bas-en-deux-mois-apres-une-cyberattaque-3728685?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "id": "53c8f37e7b40602c90bdb9041bc17779fbd981ae",
+      "title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "0db900dd27bcb68f060111cb830f99f37da854d0",
+      "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à dista",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "840616d5aea170760811105d79c6f3a35d508ff4",
+      "title": "Multiples vulnérabilités dans Google Chrome (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "8013573b9178d63eec7c1f4ec346c2c5765b3704",
+      "title": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "b13f2c81704ee6f5927207d7c409f2f12b4ec1c2",
+      "title": "Multiples vulnérabilités dans Node.js (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des donn",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "9d06e5fbca11cc084f963dbf7f909b920eb87fe5",
+      "title": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confident",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "8b67f6eeb3d912558a42511c55d08f67ba7890c3",
+      "title": "Multiples vulnérabilités dans Laravel (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confid",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "ed97d2ce760513ae99753606cdd695cff41b8509",
+      "title": "Multiples vulnérabilités dans GitLab (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confide",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "0d7170815635b7429a2d7246d410d5188f1de8d3",
+      "title": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "ab489a27ba435eecf346c6180990d5a24728d403",
+      "title": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "e5ef4d3e9dc7bc0297030160c2a94814ca0d37d0",
+      "title": "Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft .Net. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "42e0bba6c4697c3ed51ecd13f14e01069f6c47ca",
+      "title": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distanc",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "36fc4b0825f533516634ec8feb27894796eaeebf",
+      "title": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance,",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "ca1240b17aa8179a90fb6d62c0e2e7d93914f318",
+      "title": "Multiples vulnérabilités dans les produits Mattermost (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1694/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mattermost. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un probl",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "75dba11690fa5ef5a3d9de758c9d2affabce5bf4",
+      "title": "Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Office. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, u",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "b7239af359cabc3c968bf8f8c240d0a5be5b743c",
+      "title": "Multiples vulnérabilités dans Microsoft Edge (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1697/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "a698d4aa850d0f82009a8e56e13ea36a9c31e1f7",
+      "title": "Multiples vulnérabilités dans Google Pixel (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Google Pixel. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "099ac981379e7a23f9cc75bbdf45373055598ffc",
+      "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, ",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "38a5a2819ee1bce30dd7bea3b46b827816a01816",
+      "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "2398e6f5b1149b9a0eb9cf5a91714de48a599cf5",
+      "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de se",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "dc9b4a83af1ec9394570ef2840774f212c97c7b0",
+      "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de p",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": null
+    },
+    {
+      "id": "4c1f5d2a115a2675bddef0add630565326a12aa0",
+      "title": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécute",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
+      "id": "4ec78a6d7860bb618262a4a6af83b9162c6d2e8b",
+      "title": "L’administration Trump recrute des experts en cybersécurité IA pour protéger les systèmes fédéraux",
+      "url": "https://fr.investing.com/news/economy-news/ladministration-trump-recrute-des-experts-en-cybersecurite-ia-pour-proteger-les-systemes-federaux-3729281?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
       "source": "Cybercriminalité FR",
       "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "Investing.com - Les actions Woolworths Ltd (ASX:WOW) ont chuté à leur niveau le plus bas en près de deux mois mercredi, prolongeant leurs pertes …",
+      "summary": "Investing.com - L’administration Trump recrute des ingénieurs en cybersécurité spécialisés dans l’intelligence artificielle pour protéger les …",
       "type": "NEWS",
       "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/investing.com/38408ebf618f9bf999954464a026b1f9296c8d75/_large.jpeg"
-    },
-    {
-      "id": "062c831ded27293fb550383674e7bdd676a8b0c9",
-      "title": "Pour éviter de nouvelles failles de chiffrement, Anthropic restreint l’utilisation de ses modèles d’IA",
-      "url": "https://www.lefigaro.fr/secteur/high-tech/pour-eviter-de-nouvelles-failles-de-chiffrement-anthropic-restreint-l-utilisation-de-ses-modeles-d-ia-20261208?amp%3Butm_content=topic%2Ffr-cryptographie",
-      "source": "Cryptographie FR",
-      "publishedAt": "2026-12-08T21:35:46.000Z",
-      "summary": "L’annonce de la firme intervient trois jours après sa découverte, avec OpenAI, de «faiblesses» dans les protocoles de cryptographie actuellement …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/08/7f90fd77ea46f6003be94561fb08ae90325249b07eb90bf60c5d0cc77ccf2891.jpg"
-    },
-    {
-      "id": "b77e127616bb87354f754b9a70cf14be02b23532",
-      "title": "Microsoft : le géant américain recommande que soit interdit le développement automatisé de l'IA",
-      "url": "https://www.europe1.fr/technologies/microsoft-le-geant-americain-recommande-que-soit-interdit-le-developpement-automatise-de-lia-1254056?at_medium=RSS+feeds&amp%3Bamp=&amp%3Bat_campaign=Flux+Generique",
-      "source": "Cryptographie FR",
-      "publishedAt": "2026-12-08T21:33:00.000Z",
-      "summary": "Ce mardi, Brad Smith a recommandé l'interdiction du développement automatisé de l'intelligence artificielle (IA), soit le fait de laisser les modèles …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://static.europe1.fr/var/europe1/storage/styles/image_750_422/public/media/image/2026/12/08/21/microsoft_samuel_boivin_nurphoto_nurphoto_via_afp_6b18631257644.jpg?itok=OsaFx4Dy"
-    },
-    {
-      "id": "c71ac5653c1a373bd768c9b0c86ba28d49ef7bde",
-      "title": "Hackeurs, espions, IA, la cyberguerre a-t-elle déjà commencé ?",
-      "url": "https://information.tv5monde.com/international/video/hackeurs-espions-ia-la-cyberguerre-t-elle-deja-commence-2848334?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-08T20:48:03.000Z",
-      "summary": "\"Cybernation\" est un thriller audio d'espionnage qui nous plonge dans les arcanes de la cyberdéfense. \"Cybernation\", la France est-elle déjà en …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://information.tv5monde.com/sites/tv5-info/files/styles/seo_1200/public/2026-12/field_media_tv5_jwplayer_field-3075632-6703305.jpg?itok=AcKPTums"
+      "imageUrl": "https://ic-cdn.flipboard.com/investing.com/f24a26ab8f517bd3ab1d9bd8ace09e7219694558/_large.jpeg"
     },
     {
       "id": "7c2f3ae6688be47a2fa2e7618d8b65f4767e3714",
@@ -142,6 +802,17 @@
       "imageUrl": "https://beymedias.brightspotcdn.com/dims4/default/eff2d13/2147483647/strip/true/crop/1537x747+0+222/resize/1440x700!/quality/90/?url=http%3A%2F%2Fl-opinion-brightspot.s3.amazonaws.com%2F7c%2F86%2F903f2ff94ca4a5e76206e7b0b510%2Fem1-assemblage-ok.png"
     },
     {
+      "id": "92f27bb506c4fb98a5218724ba9e43c7546df365",
+      "title": "Pour Microsoft, l'automatisation du développement de l'IA doit être interdite",
+      "url": "https://information.tv5monde.com/economie/pour-microsoft-lautomatisation-du-developpement-de-lia-doit-etre-interdite-2848328?amp%3Butm_content=topic%2Ffr-%C3%A9conomie",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-08T19:26:55.000Z",
+      "summary": "Le président de Microsoft, Brad Smith, recommande que soit interdit le développement automatisé de l'intelligence artificielle (IA), c'est-à-dire le …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://information.tv5monde.com/sites/tv5-info/files/styles/seo_1200/public/2026-12/field_media_image-3075621-e1f1ec977076ab49c3f7462bdfff9d1c4dc753d2.jpg?itok=YjwHyvvq"
+    },
+    {
       "id": "89f4ba94ad3353a9db5e4ea6dab0233f26934d0f",
       "title": "Face aux progrès de l'IA, la cryptographie doit se réinventer",
       "url": "https://www.24matins.fr/face-aux-progres-de-lia-la-cryptographie-doit-se-reinventer-1425491?amp%3Butm_content=topic%2Ffr-cryptographie",
@@ -151,17 +822,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://ic-cdn.flipboard.com/24matins.fr/29cc4a88911239ebf83eb14d20bf2a69c11009b3/_xlarge.webp"
-    },
-    {
-      "id": "741c2e6883961f64ed4b9902f990731d03ee13e8",
-      "title": "«L’attaque a l’air très crédible»: Nestlé face au spectre d’un piratage informatique massif - Le Temps",
-      "url": "https://www.letemps.ch/cyber/cybersecurite/l-attaque-a-l-air-tres-credible-nestle-face-au-spectre-d-un-piratage-informatique-massif?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-08T17:19:37.000Z",
-      "summary": "Roche, Nvidia, Foxconn, Accenture, AstraZeneca… Voilà une liste, non exhaustive, des multinationales attaquées ces dernières heures par des pirates …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://letemps-17455.kxcdn.com/photos/403bedc0-c6a9-472b-9f1e-ea0b261ee132/large"
     },
     {
       "id": "93cc68ae61614c226701c7ece6d1fd94bb1b260d",
@@ -186,17 +846,6 @@
       "imageUrl": "https://ic-cdn.flipboard.com/ouest-france.fr/21ed8940448b6e506c553b5d3957d98afc056eae/_xlarge.jpeg"
     },
     {
-      "id": "af7a9029e96f5d508542fe32f2a98e1fc72f5554",
-      "title": "A Abidjan, la police ivoirienne et le FBI mènent un coup de filet contre des cyberescrocs",
-      "url": "https://www.liberation.fr/international/afrique/a-abidjan-la-police-ivoirienne-et-le-fbi-menent-un-coup-de-filet-contre-des-cyberescrocs-20261208_2QELDFSBKZCZLEKFOXQXJH42B4/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-08T16:27:31.000Z",
-      "summary": "Samedi 5 décembre, 17 personnes «soupçonnées d’appartenir à un réseau de cybercriminalité et de sextorsion» ont été arrêtées en Côte-d’Ivoire. Des …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/liberation.fr/d44364188c0a8b48563db444569b3f6e44ae9f1b/_xlarge.jpeg"
-    },
-    {
       "id": "aea29339c73933811740771945e9ad39892c8f0c",
       "title": "Panic on the Bitcoin : comment les rumeurs sur la fin de la cryptographie ont fait basculer les marchés",
       "url": "https://www.ladn.eu/tech-a-suivre/panic-on-the-bitcoin-comment-les-rumeurs-sur-la-fin-de-la-cryptographie-ont-fait-basculer-les-marches/?amp%3Butm_medium=rss&amp%3Butm_campaign=panic-on-the-bitcoin-comment-les-rumeurs-sur-la-fin-de-la-cryptographie-ont-fait-basculer-les-marches",
@@ -208,26 +857,15 @@
       "imageUrl": "https://ic-cdn.flipboard.com/ladn.eu/475e6cff88bef39d0dd0e78f8c6f6e8546a90a6a/_xlarge.jpeg"
     },
     {
-      "id": "e2dd2894eebf3b1101adc99d30e04bd224c33af9",
+      "id": "8a172371b53ea58b9e074e68c41dc396e277d99b",
       "title": "Microsoft craint que l'IA échappe au contrôle humain et appelle Washington à agir rapidement",
-      "url": "https://siecledigital.fr/2026/12/08/microsoft-craint-que-lia-echappe-au-controle-humain-et-appelle-washington-a-agir-rapidement/?amp%3Butm_content=siecledigital%2Fmagazine%2FLivres+blancs",
+      "url": "https://siecledigital.fr/2026/12/08/microsoft-craint-que-lia-echappe-au-controle-humain-et-appelle-washington-a-agir-rapidement/?amp%3Butm_content=siecledigital%2Fmagazine%2FSi%C3%A8cle+Digital",
       "source": "Cybercriminalité FR",
       "publishedAt": "2026-12-08T16:05:57.000Z",
       "summary": "Face aux risques que présentent les modèles d'IA les plus puissants, Brad Smith estime que les entreprises du secteur ne peuvent plus être seules …",
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://siecledigital.fr/wp-content/uploads/2026/12/2496682121.jpg"
-    },
-    {
-      "id": "c73af81bbffee1946f19a61a87e5f2fddf9f103d",
-      "title": "A Paris, la clinique Bizet en partie paralysée après une cyberattaque",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/08/a-paris-la-clinique-bizet-en-partie-paralysee-apres-une-cyberattaque_6819513_4408996.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-08T16:00:14.000Z",
-      "summary": "L’attaque a rendu inaccessibles les logiciels et les serveurs de cet établissement privé du groupe Hexagone Santé, situé dans le 16ᵉ arrondissement …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://img.lemde.fr/2024/10/10/1/0/3008/2005/1440/960/60/0/def2f7d_1728546841739-papier-271-17.jpg"
     },
     {
       "id": "9fb4bb9bd96f2c707dd537814c16a193a908e053",
@@ -263,17 +901,6 @@
       "imageUrl": "https://ic-cdn.flipboard.com/01net.com/a4769eab9b72084e843931539e1d68fe3ec7ee9a/_xlarge.jpeg"
     },
     {
-      "id": "56a9d6f25337b815ce849ff42b6e4c0d6a2884e2",
-      "title": "« Il peut y avoir des couacs » : ce que les lycéens peuvent acheter (ou non) avec la Carte génération #HDF d’ici au 16 décembre",
-      "url": "https://www.lavoixdunord.fr/1762006/article/2026-12-08/il-peut-y-avoir-des-couacs-ce-que-les-lyceens-peuvent-acheter-ou-non-avec-la?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-08T14:50:49.000Z",
-      "summary": "Depuis septembre, chaque lycéen dispose d’un budget de 100 euros accordé par la région Hauts-de-France pour acheter du matériel scolaire. Mais entre …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://lvdneng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/08/17/node_1762006/69105883/public/2026/08/17/97125920.jpeg?itok=mw-Zdrhn1796741531"
-    },
-    {
       "id": "b7ca7123a38b0ab12fae469c92d1ab39999e9c4c",
       "title": "En 1988, un étudiant a lancé un programme qui se copiait sur Internet : en 24 heures, environ 6 000 ordinateurs ont été touchés",
       "url": "https://www.science-et-vie.com/technos-et-futur/en-1988-un-etudiant-a-lance-un-programme-qui-se-copiait-sur-internet-en-24-heures-environ-6-000-ordinateurs-ont-ete-touches-268643.html?amp%3Butm_content=topic%2Ffr-sciences",
@@ -283,17 +910,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://sf.science-et-vie.com/wp-content/uploads/scienceetvie/2026/12/code-source-ver-morris-1200x660.jpg"
-    },
-    {
-      "id": "f684a3eb52cc9b1b04a03933bed96cad8f95eeb2",
-      "title": "Michaël (CCITIC) : \"Il y a un certain laxisme des autorités envers les script kiddies\"",
-      "url": "https://www.journaldunet.com/cybersecurite/1559973-il-y-a-un-certain-laxisme-des-autorites-envers-les-script-kiddies/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-08T13:50:02.000Z",
-      "summary": "Michaël, qui souhaite rester anonyme, et Kévin Wiart, appartiennent à l'association belge Cyber Counter Intelligence Threat Investigation Consortium …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/journaldunet.com/8e6675b27f8ec93ab06c7caf4131fcf62e7fddc7/_xlarge.jpeg"
     },
     {
       "id": "b79e7357ea9f587a9a02d9ac708342c15ae93edc",
@@ -329,15 +945,26 @@
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIb2rwtgJNTrplQp0QaLptCob1Vk8MERRKChZ-yHa2G38BwxWAZL26aJE1BJM1zhyphenhyphenTxDIA0WszCk9RvCpFBQgXiEhDYUVcNYruohulCiQzk8WSnE3FOF4X8_jhCaPAVz7nx2GvcoJPmLqRyy9nTRfwHU94a5ypRbpeqvKojB4Wugk1G-zTrRFqXul43I/s1600/latitude.jpg"
     },
     {
+      "id": "486e3b2027ae4f00b0b9296610b48c7fa37071ae",
+      "title": "Telegram : ne lisez pas ce message vocal, c’est un piège pour pirater votre smartphone",
+      "url": "https://www.iphon.fr/post/telegram-ne-lisez-pas-message-vocal-piege-pirater-smartphone?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-08T12:47:45.000Z",
+      "summary": "Un seul clic suffit pour qu'un hacker prenne le contrôle de votre appareil.",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/iphon.fr/afb2d50ba1bfe1346a16dee0a59ff9c7fe3cc520/_xlarge.jpeg"
+    },
+    {
       "id": "e7308708d42f590c70e8bd70d804f9c8dfdb70e0",
-      "title": "En direct : le bitcoin évolue autour de 47 000 dollars, tandis qu’une mise à niveau quantique fait débat et que les marchés se préparent à une hausse des taux de la Fed",
+      "title": "En direct : le bitcoin rebondit après avoir touché des plus bas, tandis qu’Anthropic interdit à Claude de chercher à casser des systèmes cryptographiques",
       "url": "https://www.coindesk.com/fr/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated?amp%3Butm_content=CoinDesk%2Fmagazine%2FCOINDESK+Fran%C3%A7ais",
       "source": "Cryptographie FR",
       "publishedAt": "2026-12-08T12:44:07.000Z",
-      "summary": "il y a 6 minutes · 1:12 p.m. ESTStephen Alpher La Fed d’Atlanta abaisse encore sa prévision de croissance pour le quatrième trimestre La prévision du …",
+      "summary": "il y a 18 heures · 5:22 p.m. ESTStephen Alpher GameStop a vendu tous ses bitcoins avant l’effondrement du cours GameStop (GME) a annoncé avoir vendu …",
       "type": "NEWS",
       "severity": "Info",
-      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/636b6d6a0c538afdf3dfe0029371bb2820d1d5e4-2280x1284.png?auto=format&amp%3Bfit=crop&amp%3Bcrop=focalpoint&amp%3Bw=1200&amp%3Bh=675&amp%3Bq=75"
+      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/0a12995b84071cfa0e2f943df14e31a704bbce8e-2280x1284.png?auto=format&amp%3Bfit=crop&amp%3Bcrop=focalpoint&amp%3Bw=1200&amp%3Bh=675&amp%3Bq=75"
     },
     {
       "id": "86de07fd2b3b36477d94a7e9b2bae2671a32005d",
@@ -516,28 +1143,6 @@
       "imageUrl": "https://ic-cdn.flipboard.com/01net.com/3a3585d9a0194e8f829fac3e250a3ff9f6bd9d0f/_xlarge.jpeg"
     },
     {
-      "id": "a7859d0fdd7f4e8f4bfaa6fc0ad4adb65616e3bb",
-      "title": "Le budget 2027 de la Zone de police Famenne-Ardenne examiné par les conseillers marchois : \"Encore plus de proximité avec les citoyens\"",
-      "url": "https://www.dhnet.be/regions/luxembourg/2026/12/08/le-budget-2027-de-la-zone-de-police-famenne-ardenne-examine-par-les-conseillers-marchois-encore-plus-de-proximite-avec-les-citoyens-5JAMN44WMZGTHASK4HCOQN5UQI/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-08T11:09:11.000Z",
-      "summary": "Le budget 2027 de la Zone de police Famenne-Ardenne a été adopté à l'unanimité. L'occasion d'un débat sur les perspectives, notamment …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://www.dhnet.be/resizer/v2/E2WUQ5T4OJF4DIGW7TZIY4IJLY.jpg?auth=877d31f1d9ff1eed1a9687bf02a8cd58a6291fe2574e0816be3c52f02c3fd6ef&amp%3Bwidth=1200&amp%3Bheight=630&amp%3Bquality=85&amp%3Bfocal=2000%2C1500"
-    },
-    {
-      "id": "c2e4c01e711209dc2413daa163d6b0bdcf4b013c",
-      "title": "Nestlé visé par une cyberattaque, les pirates réclameraient 80 millions de dollars",
-      "url": "https://www.boursier.com/actualites/economie/nestle-vise-par-une-cyberattaque-les-pirates-reclameraient-80-millions-de-dollars-55646.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-08T11:07:00.000Z",
-      "summary": "Le géant suisse de l'agroalimentaire enquête sur un possible incident de cybersécurité. (Boursier.com) — Nestlé pourrait être la cible d'une …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://cdn-static.boursier.com/illustrations/photos/l_nestle-cyberattaque.jpg"
-    },
-    {
       "id": "3cd0090e9ac05c5afbccd67953733343324a181b",
       "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
       "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
@@ -569,17 +1174,6 @@
       "type": "CVE",
       "severity": "Critique",
       "imageUrl": "https://ic-cdn.flipboard.com/clubic.com/9848cf3d31080a57b946c07b980a972d581e2678/_xlarge.jpeg"
-    },
-    {
-      "id": "c3b0092daab831cb3c7f055a2a3702633d97f879",
-      "title": "Cybercriminalité : en Côte d’Ivoire et au Nigeria, des dizaines d’arrestations et de condamnations pour « sextorsion »",
-      "url": "https://www.jeuneafrique.com/1869080/politique/cybercriminalite-en-cote-divoire-et-au-nigeria-des-dizaines-darrestations-et-de-condamnations-pour-sextorsion/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-08T09:52:21.000Z",
-      "summary": "Cette affaire de chantage à caractère sexuel a, dans certains cas, entraîné la mort de mineurs américains. Les enquêtes ont été menées par les …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://prod.cdn-medias.jeuneafrique.com/cdn-cgi/image/q=auto,f=auto,metadata=none,width=1280,height=720,fit=cover/https://prod.cdn-medias.jeuneafrique.com/medias/2025/10/03/jad20251003-ass-senegal-politique-cyber-extorsion.jpg"
     },
     {
       "id": "3561d4af6f24aa4ccdf0c8f935e613cd78c53451",
@@ -615,17 +1209,6 @@
       "imageUrl": "https://www.zataz.com/wp-content/uploads/NRG_leak.jpg"
     },
     {
-      "id": "a1a369e83f35b4ad43905280465ee761cc6114a2",
-      "title": "Coordonnées, date de naissance, identifiants de billetterie... l'OL alerte ses supporters d'une possible fuite de données lors d'une cyberattaque",
-      "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-lyon/coordonnees-date-de-naissance-identifiants-de-billetterie-l-ol-alerte-ses-supporters-d-une-possible-fuite-de-donnees-lors-d-une-cyberattaque_AV-202612080312.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-08T08:55:45.000Z",
-      "summary": "L'Olympique lyonnais a prévenu ses supporters d'une possible fuite de leurs données personnelles après une cyberattaque visant l'un de ses …",
-      "type": "LEAK",
-      "severity": "Info",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/aU26WTbj9CtQeWlgriqwPmllN8k=/478x210:1998x1065/images/Le-logo-de-l-OL-au-Groupama-Stadium-le-4-mai-2025-2102210.jpg"
-    },
-    {
       "id": "6fd1f7569cc9cf532ccdeb0a2c968701d00e7df9",
       "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
       "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
@@ -635,17 +1218,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg"
-    },
-    {
-      "id": "d26e834d34ab32c1b87eacafa906cd4e0c4930fe",
-      "title": "Cyberattaque à Paris : une clinique annule toutes ses opérations pendant deux jours",
-      "url": "https://www.01net.com/actualites/cyberattaque-a-paris-une-clinique-annule-toutes-ses-operations-pendant-deux-jours.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-08T08:40:35.000Z",
-      "summary": "La Clinique Bizet (Paris) a été victime d’une cyberattaque. Dos au mur, l’établissement a annulé toutes les interventions chirurgicales programmées …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/01net.com/fad13005d960a62e9ffd65da1b9fe560b98c17a4/_xlarge.jpeg"
     },
     {
       "id": "dfeafe665a6b1e6f5d74c58765e5cb12cf488d7b",
@@ -736,17 +1308,6 @@
       "imageUrl": "https://ic-cdn.flipboard.com/journaldunet.com/6a200ed88d3a65d2c8b94a3ffad417c6e7a94917/_xlarge.jpeg"
     },
     {
-      "id": "5b99bcdbf25d07c1c5e00f3dfb6bfd48e9af3952",
-      "title": "“L’IA change la façon dont les attaques se produisent” : ce célèbre service de livraison a été piraté, les hackers auraient volé 274 millions d’adresses e-mail",
-      "url": "https://www.presse-citron.net/lia-change-la-facon-dont-les-attaques-se-produisent-ce-celebre-service-de-livraison-a-ete-pirate-les-hackers-auraient-vole-274-millions-dadresses-e-mail/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-08T06:30:18.000Z",
-      "summary": "Les cyberattaques automatisées avec l'intelligence artificielle se multiplient. Par exemple, le piratage d'un service de livraison américain aurait …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/presse-citron.net/ae434acc66c4731072954a69699c797fd3671041/_large.jpeg"
-    },
-    {
       "id": "22f9057ca7ed10894c6f17217ecdc34edc50ed22",
       "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
       "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
@@ -767,17 +1328,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://img.lemde.fr/2026/02/25/0/0/1500/1000/1440/960/60/0/a4cf129_upload-1-kj6lm6lrrmui-frame-1065.jpg"
-    },
-    {
-      "id": "9c067f67728a0d047aab11f7fecbee0c9a88e9a3",
-      "title": "Cartes cadeaux piratées : une vague mondiale de cyberattaques dopées à l’IA actuellement en cours",
-      "url": "https://www.clubic.com/actualite-643201-cartes-cadeaux-piratees-une-vague-mondiale-de-cyberattaques-dopees-a-l-ia-actuellement-en-cours.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-08T05:44:00.000Z",
-      "summary": "Les cyberattaques ne s'arrêtent plus, à l'ère de l'intelligence artificielle. Et elles attaquent en ce moment massivement le secteur des cartes …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/clubic.com/bea0a5fae7eef90e29506cbca2668582d6080bb2/_xlarge.jpeg"
     },
     {
       "id": "cb5df24597e9aeba251ec12740333b5f2ac6f1ed",
@@ -844,17 +1394,6 @@
       "type": "CVE",
       "severity": "Critique",
       "imageUrl": null
-    },
-    {
-      "id": "11a009a0b2b587a04d2f8fc50e7cad4a769493ca",
-      "title": "Bitcoin : les développeurs proposent une nouvelle mise à jour de sécurité alors que les craintes liées à la cryptographie secouent les marchés",
-      "url": "https://www.coindesk.com/fr/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets?amp%3Butm_content=topic%2Ffr-cryptographie",
-      "source": "Cryptographie FR",
-      "publishedAt": "2026-12-08T01:27:08.000Z",
-      "summary": "Le groupe ne s’est pas prononcé sur la question controversée de savoir s’il fallait geler ou détruire les unités de cryptomonnaie vulnérables, comme …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/5163083009ada58cbe961b561eb5fc8b73427097-3014x1454.png?auto=format&amp%3Bfit=crop&amp%3Bcrop=focalpoint&amp%3Bw=1200&amp%3Bh=675&amp%3Bq=75"
     },
     {
       "id": "d51f68944b4c77e95158d08f8f6e456978f6ab0b",
@@ -945,39 +1484,6 @@
       "imageUrl": null
     },
     {
-      "id": "2e9546b452d6becf17f10a9354a2d9ee2a3516c8",
-      "title": "Anthropic interdit à Claude de déchiffrer les méthodes de cryptographie",
-      "url": "https://fr.investing.com/news/stock-market-news/anthropic-interdit-a-claude-de-dechiffrer-les-methodes-de-cryptographie-3728275?amp%3Butm_content=topic%2Ffr-cryptographie",
-      "source": "Cryptographie FR",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "Investing.com - Anthropic PBC a mis à jour sa politique d’utilisation pour interdire à ses modèles d’IA d’être utilisés pour contourner les systèmes …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/investing.com/e6c96b5d8dca355cbd24e3ac39acc4b9b7d0ab7e/_xlarge.jpeg"
-    },
-    {
-      "id": "9b19b68c938a25b88bf4a97b392cc17921f54b71",
-      "title": "Cyberattaque au CHU : les activités reprennent progressivement, mais la radiothérapie reste à l’arrêt - Outre-mer La 1ère",
-      "url": "https://la1ere.franceinfo.fr/guadeloupe/cyberattaque-au-chu-les-activites-reprennent-progressivement-mais-la-radiotherapie-reste-a-l-arret-1765256.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-07T22:03:31.000Z",
-      "summary": "Deux semaines après la cyberattaque qui a fortement perturbé le fonctionnement du Centre hospitalier universitaire de Guadeloupe, plusieurs activités …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/franceinfo.fr/3e257c2975cfa68c8af557bcddff997169334f71/_xlarge.webp"
-    },
-    {
-      "id": "0d0bf825f37e5b2f127d1ede18aeb88172ff8309",
-      "title": "Clôture Wall Street : la tech plombée par Nvidia et Tesla...",
-      "url": "https://www.boursier.com/indices/actualites/news/cloture-wall-street-la-tech-plombee-par-nvidia-et-tesla-999778.html?amp%3Butm_content=topic%2Ffr-cryptographie",
-      "source": "Cryptographie FR",
-      "publishedAt": "2026-12-07T21:30:00.000Z",
-      "summary": "(Boursier.com) — Wall Street continue de perdre du terrain ce lundi, le Nasdaq reculant de 1,49% à 23.826 pts et le S&amp;P 500 de 1,02% à 7.222 pts, le …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://cdn-static.boursier.com/illustrations/photos/l_wall-street111.jpg"
-    },
-    {
       "id": "aec7570e70f3fa63e6102e6aea023919045bdc6c",
       "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
       "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
@@ -1022,17 +1528,6 @@
       "imageUrl": "https://ic-cdn.flipboard.com/euronews.com/e9ef3b2e891c32a7603a374a241bf1757809cb2c/_xlarge.jpeg"
     },
     {
-      "id": "ce4f5e916ca71ee7261df50c7fe4bd44e144aec6",
-      "title": "Post-quantique : de grands acteurs du numérique passent à 2027, ce qu'un dirigeant peut décider avant le 15 mars",
-      "url": "https://www.journaldunet.com/cybersecurite/1559903-post-quantique-de-grands-acteurs-du-numerique-passent-a-2027-ce-qu-un-dirigeant-peut-decider-avant-le-15-mars/?amp%3Butm_content=topic%2Ffr-sciences",
-      "source": "Cryptographie FR",
-      "publishedAt": "2026-12-07T14:40:16.000Z",
-      "summary": "De grands acteurs du numérique visent désormais 2027 pour le post-quantique, alors qu'aucun calendrier officiel n'a encore changé. Ce qui a bougé …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/journaldunet.com/df501de68f30c9ed9bf6090dc73c82ed820ec4c3/_xlarge.jpeg"
-    },
-    {
       "id": "3b83cef1d2bc8317d5b6329c3becd37925074f73",
       "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
       "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
@@ -1064,17 +1559,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://cloudfront-eu-central-1.images.arcpublishing.com/infopro/YMKPBP62JJAH7FGWXSVEWB7GIY.jpg"
-    },
-    {
-      "id": "2281c63701c26fb20a4232ffe0897ca9b81541f0",
-      "title": "Menace quantique : près de trois applications mobiles sur quatre embarquent encore des algorithmes vulnérables",
-      "url": "https://www.clubic.com/actualite-643072-menace-quantique-pres-de-trois-applications-mobiles-sur-quatre-embarquent-encore-des-algorithmes-vulnerables.html?amp%3Butm_content=topic%2Ffr-cryptographie",
-      "source": "Cryptographie FR",
-      "publishedAt": "2026-12-07T13:01:00.000Z",
-      "summary": "Alors que l'industrie de la tech accélère sa transition vers la cryptographie post-quantique, les applications mobiles semblent avoir encore beaucoup …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/clubic.com/ca55da3722c0aeb88e5a62564941a491882cad29/_xlarge.png"
     },
     {
       "id": "80de2dc962eb6cfe9f094911d556cfb1411431d0",
@@ -1121,17 +1605,6 @@
       "imageUrl": null
     },
     {
-      "id": "260a6326cb34c4046ee23c483e3b0b385ef5ffd0",
-      "title": "Le bitcoin rebondit après avoir touché son plus bas niveau en deux ans, alors que les entreprises de l’IA minimisent la menace pour le chiffrement",
-      "url": "https://www.coindesk.com/fr/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat?amp%3Butm_content=topic%2Ffr-cryptographie",
-      "source": "Cryptographie FR",
-      "publishedAt": "2026-12-07T11:41:50.000Z",
-      "summary": "Le bitcoin (BTC) a gagné 3,2 % depuis minuit UTC. Il rebondit après être tombé aux environs de 40 800 dollars ce week-end, tandis que les inquiétudes …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/a09df0693d33603ac56603ed27efb500bba54a47-1920x1080.png?auto=format&amp%3Bfit=crop&amp%3Bcrop=focalpoint&amp%3Bw=1200&amp%3Bh=675&amp%3Bq=75"
-    },
-    {
       "id": "43deef978af1451e218dbb275a679891f540995e",
       "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
       "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
@@ -1165,17 +1638,6 @@
       "imageUrl": "https://ic-cdn.flipboard.com/cnet.com/61f8cf216f8a08c384a10fc8a4ed01811b78a2bb/_large.jpeg"
     },
     {
-      "id": "ed047284966b4567ef24704d178732c695199847",
-      "title": "IA et cryptographie : Altman et Amodei appellent l'État à fixer les règles",
-      "url": "https://www.aol.com/articles/ia-cryptographie-altman-amodei-appellent-101235000.html?amp%3Butm_content=AOLcom%2Fmagazine%2FScience+%26+tech",
-      "source": "Cryptographie FR",
-      "publishedAt": "2026-12-07T10:12:35.000Z",
-      "summary": "Les patrons des deux principales entreprises d'IA affirment que certaines des décisions les plus importantes sur les risques liés à l'IA ne doivent pas être laissées à la seule ind",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/aol.com/11a3cc701b156bfc9e98331b2efba718add348a4/_xlarge.jpeg"
-    },
-    {
       "id": "580eb027da9dd6cebec4163f6cc29ab1e69f7d96",
       "title": "\"Nous ne reviendrons jamais au chiffrement pré-quantique\" : pourquoi les VPN accélèrent-ils sur le chiffrement post-quantique ? — Frandroid",
       "url": "https://www.frandroid.com/services/vpn/3354741_nous-ne-reviendrons-jamais-au-chiffrement-pre-quantique-pourquoi-les-vpn-accelerent-ils-sur-le-chiffrement-post-quantique?amp%3Butm_content=topic%2Ffr-intelligenceartificielle",
@@ -1184,29 +1646,7 @@
       "summary": "Après IPVanish, NordVPN a annoncé le jeudi 3 décembre qu’il allait activer par défaut son chiffrement post-quantique pour tous ses utilisateurs. Une …",
       "type": "NEWS",
       "severity": "Info",
-      "imageUrl": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2025/10/2216x1244.jpg?resize=1600%2C900&amp%3Bkey=7cd8ee01"
-    },
-    {
-      "id": "26232a04a2ff2bc063d98dcf1835930d33e50776",
-      "title": "Ces failles ont « toujours existé » : OpenAI et Anthropic en disent plus sur leurs découvertes qui inquiètent la NSA",
-      "url": "https://www.numerama.com/tech/2394107-ces-failles-ont-toujours-existe-openai-et-anthropic-en-disent-plus-sur-leurs-decouvertes-qui-inquietent-la-nsa.html?amp%3Butm_source=flipboard&amp%3Butm_content=directlink&amp%3Butm_campaign=2394107",
-      "source": "Cryptographie FR",
-      "publishedAt": "2026-12-07T10:07:45.000Z",
-      "summary": "Dans un communiqué commun publié le samedi 5 décembre 2026, OpenAI et Anthropic ont confirmé être à l’origine des découvertes qui ont poussé la NSA à …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/1-8.png?resize=1600%2C900&amp%3Bkey=e189e276"
-    },
-    {
-      "id": "2d99ac1c94837152b404e27de6902fdfa8821b2c",
-      "title": "Cyberattaque contre les frigos de supermarchés : la France a-t-elle « rendu la monnaie de leur pièce » aux pirates ?",
-      "url": "https://www.01net.com/actualites/cyberattaque-contre-frigos-supermarches-france-rendu-monnaie-piece-pirates.html?amp%3Butm_content=topic%2Ffr-%C3%A9conomie",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-07T10:00:51.000Z",
-      "summary": "La France aurait réagi à la cyberattaque contre les frigos de supermarchés. À la suite de l’offensive, l’Hexagone aurait en effet mené une riposte …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/01net.com/47a0ff25824802b12396af77205aba0f6ed2052d/_xlarge.jpeg"
+      "imageUrl": "https://ic-cdn.flipboard.com/frandroid.com/700960a2f13cd1a7b5ea48afd2d09efb40820849/_xlarge.jpeg"
     },
     {
       "id": "32f6856c941e8676350a710b6bb8e3f3a11330d2",
@@ -1284,17 +1724,6 @@
       "type": "CVE",
       "severity": "Élevée",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png"
-    },
-    {
-      "id": "fc693d516047d1641e65d663bde52939ca64a769",
-      "title": "« Collecter maintenant, décrypter plus tard » : l'avertissement sur la cryptographie post-quantique expliqué (très) simplement - ZDNET",
-      "url": "https://www.zdnet.fr/actualites/collecter-maintenant-decrypter-plus-tard-lavertissement-sur-la-cryptographie-post-quantique-explique-tres-simplement-509401.htm",
-      "source": "Cryptographie FR",
-      "publishedAt": "2026-12-07T03:12:44.000Z",
-      "summary": "L'Anssi et la NSA souhaitent que vous passiez immédiatement à la cryptographie post-quantique. Les récentes découvertes en matière d'IA expliquent …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/gettyimages-1129515465-scaled.webp"
     },
     {
       "id": "e4ba1a67375813fa2b94e64ab31a7fda7406d73d",
@@ -1638,138 +2067,6 @@
       "imageUrl": null
     },
     {
-      "id": "09293b305adb080931dabba5ad063e57746a3ea2",
-      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteint",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "c432e7ecf168b919e08b981ca94c283618c039f3",
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une a",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "f99fe945e11769247175890195f69ef2602ee444",
-      "title": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidential",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "28ba92dc2defe04a0ae2a99ccbce380f670f4aae",
-      "title": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "6bc1ec7118e850f3651e57d29106988b826e18fb",
-      "title": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, u",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "be930e991e14b830bfab7d3d9dc72568b3e1632d",
-      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à di",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "df694a76b8993286a50bad69aa4e4284f8c3aeab",
-      "title": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Synology DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la c",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "3e4e39ecf6b7132ec55e17522c4338d6ac5a530c",
-      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à dist",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "1c954956e4e4c70e2dcfa0aacaeacea3b3e18632",
-      "title": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Synacor Zimbra Collaboration. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "b78ad92422fb6f5230d9b91150bdf696b1abb7a0",
-      "title": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Shibboleth Identity Provider. Elles permettent à un attaquant de provoquer une falsification de requêtes côté serveur (SSRF).",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "7d3f124a21d32b23074afae124f57f766007c4b4",
-      "title": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et une injection de code indir",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "896047ac8b54a65f836cd44183b02d659f55a6dd",
-      "title": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un attaquant de provoquer une élévation de privilèges. Microsoft indique que la vulnérabilité CVE-2026-139934",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
       "id": "e470f1895f090c67081d890e92d87101de8539ac",
       "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
       "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
@@ -1869,61 +2166,6 @@
       "imageUrl": null
     },
     {
-      "id": "05074f51d9239b3179609f85bcf5b6e49d6689aa",
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-03T09:33:45.000Z",
-      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The ",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3apRNyYb2cMBgnQafGkG3Oh2wKZJhXG1AwHGS6XWck6pPGKIUdPXSrXJL6DVTdUZyc8-bBoaHwJPVlrQPsDDYDA-7WuQ3kvVNR2josD3T-3QNkYMVtrpmAKyJ6JqxwMhRDX61FVyiPGTcAcak1oJjeFAT3ny2wz2-ZdZoCWuAVM51EvZqJbPfLwDhAGo/s1600/vbulletin.jpg"
-    },
-    {
-      "id": "dd562880c91300d03b2e04686b2acb42ea81d1f1",
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-03T08:56:46.000Z",
-      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)",
-      "type": "LEAK",
-      "severity": "Élevée",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAXfwWAk-QjLC3-8FMnL09cIHWm3Hjr7tMfDDrIxW_s2PuiLg8bUVH6HhvisSETLUiHGUtpO3q00H-JbSvehjL74HtkL32rtF_cgt6WO_y1mLjib2Ce6ykBmZXvwM1bhcu6ksHbv2wnFEigzuLf3ANdwbQMjeqUhXmAwxlxxoqtZNhQkU0sWvIeZFV3fY5/s1600/Perplexity-ai.jpg"
-    },
-    {
-      "id": "dcde761eceaf4d3dc6647fc22cf3b9c64c1cc211",
-      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-      "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-03T07:03:36.000Z",
-      "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography i",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDZJVNwZN3up4JMVl8DkpLz0hYj_iebr6J4am14ryyyWWiFLihY2M_2QpHygQ3XMao68MPO-wzjIzyZlua1e88JG1UQJHNoezfJ1sT1atx9sNTK2NDneCXbRZ3c1gvG4FiizP8BTRDb5OTwtjCt1iwKZpchGIRRQVSemypxBPISWZkn5Hrg0I2Dt2iAUo/s1600/nsa.jpg"
-    },
-    {
-      "id": "7cb25c96835453cc87d3b0edd607379e90669cce",
-      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-03T06:44:42.000Z",
-      "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz053Z0j1HYC3U-JjMjpcBPw3dwvu6Rxw5xCzBEP4dwm9gXC2z0POpJ3amAYFi7vByABF6d-JdnNHu7mHjZOHx_UPvqxQEoKva9ncXlynDcCwQu1HHyhxXQvS5uejhDMiy3ZpPM5Q_QLZAKWsnCzzj6q2Lb_Bz1AATxCjXIM9JFsktjwgW2NdIu81qX5T4/s1600/teamcity.jpg"
-    },
-    {
-      "id": "8dcf8667f166e677d2a0dacbecbbf401323f221d",
-      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-      "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-03T05:44:47.000Z",
-      "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in th",
-      "type": "NEWS",
-      "severity": "Moyenne",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi04wGsOJTMIwKTOmQH5by1t0x9TzcdnaQ6X6eYV332OTXq7HI5GbANSatMxd73imbuFQsIFFY0epLe4_3ePSzAYbTM6WoAHWrgBJs5kAMuHWua3M-HcD_N21k5KcC2xB_wAwP15R9WV4KEGasR5SYKxOyUPmhcqBpuEAexCTg4FyngLQSXov-ajiwVufKk/s1600/iran-hackers.png"
-    },
-    {
       "id": "ae1a06a0b36f8676dfc4ca58c043127d4aec98c3",
       "title": "Netty - CVE-2026-142444",
       "url": "https://cyberveille.esante.gouv.fr/alertes/netty-cve-2026-142444-2026-12-03",
@@ -1979,105 +2221,6 @@
       "imageUrl": null
     },
     {
-      "id": "ff63fd21e805f303d32ad06065957b2ba0e0290b",
-      "title": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans FreeBSD. Elle permet à un attaquant de provoquer une élévation de privilèges.",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "e3bfdba91019a90338ed620e06e6c0b413e8a415",
-      "title": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Shibboleth. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une a",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "4c710a0b1dd8210adcdd93b96585419cd43e59ed",
-      "title": "Multiples vulnérabilités dans Redmine (03 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Redmine. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confid",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "b1534840619caf18789550ac09014b762fad1a32",
-      "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à di",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "8ae61ec1e418cfe4ff649afae46737c3236f99ff",
-      "title": "Multiples vulnérabilités dans les produits Mitel (03 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Mitel indi",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "fafec95d3b093b48044dc6d2c5ee30b4da8af387",
-      "title": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "ae22c1d3c2aeaa660a5d868080a133cf90077a2b",
-      "title": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "aaccab97560846508383d54968fc9d59341f7365",
-      "title": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Mattermost Desktop App. Elle permet à un attaquant de provoquer un déni de service à distance.",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "e8a4c96d392b58b0931ef23ec4847a6d88615f69",
-      "title": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à dis",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
       "id": "39af65b74367e8a046bbcaa93baeccda341523c4",
       "title": "LifeStance - 1,683,676 breached accounts",
       "url": "https://haveibeenpwned.com/Breach/LifeStance",
@@ -2087,17 +2230,6 @@
       "type": "LEAK",
       "severity": "Critique",
       "imageUrl": null
-    },
-    {
-      "id": "ce5f5b267be83dbec62f79efaac8380157600886",
-      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-02T15:30:43.000Z",
-      "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. ",
-      "type": "CVE",
-      "severity": "Critique",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOuINx8DBAPgljEtajAfTd2sqi4pPs1zNoWjkL8KvUMekZfVPmv7xexDerY8tkjlbjgWg__jCmbKmFa3EIp5_LeZRQaM-g8xYku5SGVlU4HDV9hVxw3oxcD_tBQAZ3B-OiQamyCTygz1w2EH6MG2qobe6hP_Kru6Wbyey6CseYoZd1UGfSE0SJIUljVUE/s1600/android-patch.jpg"
     },
     {
       "id": "8057fb5f90b8bca44eec54900e9392481cae726d",
@@ -2111,28 +2243,6 @@
       "imageUrl": "https://krebsonsecurity.com/wp-content/uploads/2026/12/idcheckvendorletter.png"
     },
     {
-      "id": "c503d07046e631a4664d64858396391fac08ef3a",
-      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-02T14:57:04.000Z",
-      "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVgFewmIkUcw91U7CoOOvwFsNyWbK51sNGSsXeroJAGOG56CQuC3x2wzM-PVMFmSwQOrL-Cy9aOp-oITblLjWtKnVzW1IPBWDvRy-5eX9k6MsfILIwv6bY0VnJ8As0NdosPa26UWTmmGABpTp8gxlLeJJ2MT3DCoUw76IkVQvo44y-A-1sC4NJ_yyHSPfd/s1600/hpe.jpg"
-    },
-    {
-      "id": "f70ed0a50dba5ce9abd89dbcea9b1a5ab730956f",
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-02T13:30:23.000Z",
-      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enab",
-      "type": "CVE",
-      "severity": "Critique",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIy3g4zppZ3WIYfHDNKS02uZ2poooY4pYG7z4FRq3GuPJTgwJor7OaS7M25JocxJElM_tx3PXstNtdF_q9toRWkooSr8nGnAAEbPitu7IBvG138-LO6ZzrU_0G3Qv3oeO_p9vCN_FduAfHkWM7WEXt2sLdwbC3Owb-7GOKD46flamu6v7lyd4steeE2b7e/s1600/4SHELL.jpg"
-    },
-    {
       "id": "d134a809013bceb3f3bcdc54ed107dda47033ec0",
       "title": "Defense Critical Infrastructure Community Coordination Guide",
       "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
@@ -2142,28 +2252,6 @@
       "type": "CVE",
       "severity": "Info",
       "imageUrl": null
-    },
-    {
-      "id": "524275014db10f1d6b2134e6b42c8c672b16b186",
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-02T11:30:00.000Z",
-      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business developm",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1iusDuMvh9OPAizLdihsKTcccH2Y1CS59PSoXp33yRV1HclTVq3WCf4QYgYKId7K3lYTTuEY_EkTbcMjSaiy7tpOcx2jeZctwMQUKHUEQnO-lCW8aGJoVlDK7LE3Vn175Z3WbueHb5iUnXztuWE8F31337KBqA-w61SYkDVSglUz5tMoTtp2qvzvrUo4/s1600/sansorg.png"
-    },
-    {
-      "id": "ee4c1965ee7d890bfc5f78bc2d44f7af2cff9ba4",
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-02T09:26:17.000Z",
-      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen",
-      "type": "NEWS",
-      "severity": "Élevée",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgJl3rM_bHtJyzcomS0uisFxCWh3NUs1IekcNq9hxNJWXaWj7Ci2dneo8zYcXBxDolyEloNdHFrE2AvqPj4V0ipQBbiiw6y71CxuYh5hr8P-nr8-sN7uKQ3SyqQEh8NTbiJ2jCaKb4YmLy7Um9OBK_Xv3tnk6Q4beCab_MCT2zXh0nXEigMfg_67n8yeq3/s1600/android-debug.jpg"
     },
     {
       "id": "5111c90a48b904561da9d8f4c976eafad0b6c8fb",
@@ -2177,17 +2265,6 @@
       "imageUrl": null
     },
     {
-      "id": "d191c3c94edc1ae11f76f5cda5b789de5d34b233",
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-02T06:22:12.000Z",
-      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native s",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhMTC6GoMGs9f2H8jgdBIP_vj6GiPGhlzg5xVRasYDoxiVXEAooE3BR7IxndN50ZH4G6dZ-o1_ihKBJPNcGSgLikD4NdqFRMTLF4zLXfAR3FSs9rbSIYaobeGv9TEmjy-dGKll2D8OueZoGcaEcWpm4ZZnCeOeZSFjBkUR1SlLr2TgCVeaFpDoMSuOD60D/s1600/ms-ai.jpg"
-    },
-    {
       "id": "2e8c037a2a21b34876dd1d81fc9120221436bcc0",
       "title": "ARTE - 576,724 breached accounts",
       "url": "https://haveibeenpwned.com/Breach/ARTE",
@@ -2196,83 +2273,6 @@
       "summary": "In November 2026, &lt;a href=\"https://frenchbreaches.com/alertes/arte-tv-fuite-donnees-membres-inscrits-emails-comptes-mwci00v7k0eq5jt966i\" target=\"_blank\" rel=\"noopener\"&gt;data f",
       "type": "LEAK",
       "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "d1b07fdc3b49ea890fa799d09f6a81e991bb7816",
-      "title": "Google - CVE-2026-141877",
-      "url": "https://cyberveille.esante.gouv.fr/alertes/google-cve-2026-141877-2026-12-02",
-      "source": "Cyberveille Santé",
-      "publishedAt": "2026-12-02T02:57:31.000Z",
-      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité de type &lt;strong&gt;dépassement d'entier&lt;/strong&gt; dans &lt;strong&gt;Skia&lt;/strong&gt;, la bibliothèque graphique 2D de &lt;strong&",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "ccdc9c50460c88059bf3aa16f461624f6f45b692",
-      "title": "Exim - CVE-2026-141382",
-      "url": "https://cyberveille.esante.gouv.fr/alertes/exim-cve-2026-141382-2026-12-02",
-      "source": "Cyberveille Santé",
-      "publishedAt": "2026-12-02T02:56:41.000Z",
-      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité d'&lt;strong&gt;écriture hors limites dans le tas&lt;/strong&gt; dans le code d'&lt;strong&gt;expansion&lt;/strong&gt; d'&lt;strong&gt;Exim&l",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "7b2fe997a57fae8bf0aa0900d123cad59bc1b13d",
-      "title": "HPE - CVE-2026-137285",
-      "url": "https://cyberveille.esante.gouv.fr/alertes/hpe-cve-2026-137285-2026-12-02",
-      "source": "Cyberveille Santé",
-      "publishedAt": "2026-12-02T02:55:30.000Z",
-      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité d'&lt;strong&gt;identifiants codés en dur&lt;/strong&gt; dans &lt;strong&gt;HPE Networking Central On-Premises&lt;/strong&gt;.&lt;/p&gt; &lt;",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "d5386af16403fcf66afeefcc24193e9811babcc5",
-      "title": "NextGen Healthcare - CVE-2026-128050",
-      "url": "https://cyberveille.esante.gouv.fr/alertes/nextgen-healthcare-cve-2026-128050-2026-12-02",
-      "source": "Cyberveille Santé",
-      "publishedAt": "2026-12-02T02:54:16.000Z",
-      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité d'&lt;strong&gt;utilisation d'identifiants par défaut&lt;/strong&gt; dans &lt;strong&gt;Mirth Connect&lt;/strong&gt;, &lt;strong&gt;Open Inte",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "074e1e2d8c47beda58de21786fd8792c71d2293b",
-      "title": "Kibana - CVE-2026-118499",
-      "url": "https://cyberveille.esante.gouv.fr/alertes/kibana-cve-2026-118499-2026-12-02",
-      "source": "Cyberveille Santé",
-      "publishedAt": "2026-12-02T02:53:20.000Z",
-      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité de &lt;strong&gt;traversée de chemin relatif&lt;/strong&gt; dans la gestion des &lt;strong&gt;sorties Fleet&lt;/strong&gt; de &lt;strong&gt;K",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "1612d0a0f98e26bf8d01fdad9e1143735c410a17",
-      "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, san",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "067e44cf8ec2df68e31c761c6b835979272ae316",
-      "title": "Nextgen Healthcare Mirth Connect",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-      "source": "CISA",
-      "publishedAt": "2026-12-01T12:00:00.000Z",
-      "summary": "&lt;p&gt;&lt;a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-335-01.json\"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt; &lt;h",
-      "type": "CVE",
-      "severity": "Info",
       "imageUrl": null
     }
   ]
