@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T01:51:35.698Z",
+  "generatedAt": "2026-12-13T15:41:18.670Z",
   "sources": [
     {
       "name": "CERT-FR",
@@ -17,7 +17,7 @@
       "name": "Cyberveille Santé",
       "url": "https://cyberveille.esante.gouv.fr/alertes-et-vulnerabilites/rss.xml",
       "status": "ok",
-      "items": 112
+      "items": 106
     },
     {
       "name": "Exploit-DB",
@@ -76,15 +76,147 @@
   ],
   "items": [
     {
-      "id": "b763240c7806ac39661ab7ce83f49daf4d2a6d82",
-      "title": "Bercy de nouveau touché par une cyberattaque",
-      "url": "https://www.lesechos.fr/economie-france/budget-fiscalite/bercy-de-nouveau-touche-par-une-cyberattaque-2267623?amp%3Butm_content=topic%2Ffr-%C3%A9conomie",
+      "id": "7c1bc270abb1f35302d1732ea6e2f10c9a6e5c7c",
+      "title": "LawfulRAT : un malware macOS pilote votre navigateur sans que vous le voyiez",
+      "url": "https://android-mt.ouest-france.fr/news/lawfulrat-un-malware-macos-pilote-votre-navigateur-sans-que-vous-le-voyiez/235202/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
       "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-12T19:14:10.000Z",
-      "summary": "Un nouvel incident qui fait tache. Le ministère de l'Economie et des Finances a fait état ce samedi d'une nouvelle cyberattaque visant cette fois la …",
+      "publishedAt": "2026-12-13T14:54:32.000Z",
+      "summary": "Un logiciel malveillant ouvre sur votre Mac un navigateur que vous ne voyez pas, déjà connecté à vos comptes, et le confie à un inconnu. Il s’appelle …",
+      "type": "NEWS",
+      "severity": "Élevée",
+      "imageUrl": "https://ic-cdn.flipboard.com/ouest-france.fr/3e85711543c85d4db4d70fa94456c66dd69cd86a/_xlarge.jpeg"
+    },
+    {
+      "id": "37b8971f808322fbdebdc6b30e741d2e1ddaffd9",
+      "title": "Ils piègent les agents IA en quête de nouvelles compétences : c’est quoi l’AgentBaiting ?",
+      "url": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html?amp%3Butm_source=flipboard&amp%3Butm_content=directlink&amp%3Butm_campaign=2399049",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-13T14:31:00.000Z",
+      "summary": "Plus de 800 faux dépôts GitHub se font passer pour des outils d’agents IA, pour que ces assistants, qui cherchent à la place des développeurs, leur …",
       "type": "NEWS",
       "severity": "Info",
-      "imageUrl": "https://media.lesechos.com/api/v1/images/view/6b1d9d14c45e5fbf1f0ba572/v2-1280x853-jpg/02103317996667-web-tete.jpg"
+      "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/design-sans-titre-2026-12-11t163357337.png?resize=1600%2C900&amp%3Bkey=05198921"
+    },
+    {
+      "id": "f2540a9eb0a47dc47840e53b0387a0504b5e0ea5",
+      "title": "Fuite chez Ryanair : les données de 500 000 voyageurs ont été volées après une cyberattaque",
+      "url": "https://www.01net.com/actualites/fuite-chez-ryanair-les-donnees-de-500-000-voyageurs-ont-ete-volees-apres-une-cyberattaque.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-13T14:08:46.000Z",
+      "summary": "Ryanair a été la victime collatérale d’une cyberattaque. La compagnie aérienne révèle qu’un piratage chez APEXX, son prestataire de paiement, a …",
+      "type": "LEAK",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/01net.com/f945053c24fc912bd474c5689e8b21e44b218893/_xlarge.jpeg"
+    },
+    {
+      "id": "458318c5366c8583a2d1c1e5ec4a3f16afa97be2",
+      "title": "\"Une victoire sur l’État profond\" : en Grèce, le retour du scandale d’espionnage qui menace le sommet du pouvoir",
+      "url": "https://www.marianne.net/monde/europe/une-victoire-sur-l-etat-profond-en-grece-le-retour-du-scandale-d-espionnage-qui-menace-le-sommet-du-pouvoir",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-13T12:00:10.000Z",
+      "summary": "Ce vendredi 11 décembre s’est ouvert, en appel, le procès dit « Predator », du nom du logiciel espion qui a permis de cibler des dizaines de …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://images.marianne.net/x8fsvthw5402/3Ly42t8QB7hziJxpleQych/4f7a0297cbcc24a298a2008eed44e0b2/SIPA_ap23075266_000007.jpg?w=1540&amp%3Bh=924&amp%3Bfit=fill&amp%3Bf=center"
+    },
+    {
+      "id": "12a6681aaecef4204e27e81c71e5a26041a8d9af",
+      "title": "Cyberattaques en série en France : trois ministères ont été piratés en une semaine",
+      "url": "https://www.01net.com/actualites/cyberattaques-en-serie-en-france-trois-ministeres-ont-ete-pirates-en-une-semaine.html?amp%3Butm_content=topic%2Ffr-technologie",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-13T11:19:58.000Z",
+      "summary": "En quelques jours, trois ministères français ont été frappés par les pirates. Tout d’abord, une plateforme utilisée par les ministères de la Santé et …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/01net.com/34ee4939e8c0e332184b845e60e0b3e08a9eac59/_xlarge.jpeg"
+    },
+    {
+      "id": "cea70b305c313b687f16d61825495b74ad909625",
+      "title": "Des chercheurs trouvent un moyen inattendu de ralentir les cyberattaques menées par l'IA, il suffit de distraire les agents autonomes avec des jeux comme Tetris",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/des-chercheurs-trouvent-un-moyen-inattendu-de-ralentir-les-cyberattaques-menees-par-l-ia-il-suffit-de-distraire-les-agents-autonomes-avec-des-jeux-comme-tetris-n269581.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-13T11:15:00.000Z",
+      "summary": "Des chercheurs ont découvert qu'il est possible de ralentir les cyberattaques menées par l'IA avec des jeux vidéo comme Tetris. Certains agents …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://cdn.lesnumeriques.com/optim/news/26/269581/110c16e3-des-chercheurs-trouvent-un-moyen-inattendu-de-ralentir-les-cyberattaques-menees-par-l-ia-il-suffit-de-distraire-les-agents-autonomes-avec-des-jeux-comme-tetris__1200_678__945-270-6321-3092.webp"
+    },
+    {
+      "id": "0c1186fe1fc64efe65c0f0fd346c65d13f48d493",
+      "title": "« Une force de frappe sérieuse dès le départ » : comment Orange a bâti en dix ans un géant européen de la cybersécurité",
+      "url": "https://www.challenges.fr/la-verticale-cyber/une-force-de-frappe-serieuse-des-le-depart-comment-orange-a-bati-en-dix-ans-un-geant-europeen-de-la-cybersecurite_647437?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-13T11:00:00.000Z",
+      "summary": "Né il y a dix ans, OCD est devenu le leader européen de la sécurité numérique. Le fruit d’une parfaite complémentarité avec la maison mère, d’un …",
+      "type": "CVE",
+      "severity": "Critique",
+      "imageUrl": "https://ic-cdn.flipboard.com/challenges.fr/4ee53bfd5b813e8d12f44aa73fdf417e3ea9b610/_xlarge.jpeg"
+    },
+    {
+      "id": "773111b265341618bdfaef749ceb4151bc65fd22",
+      "title": "Faux GTA 6 sur PC : des dépôts GitHub piégés volent vos mots de passe et comptes Steam",
+      "url": "https://www.techcroute.com/faux-gta-6-pc-github-logiciels-espions-vol-mots-de-passe/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-13T09:40:14.000Z",
+      "summary": "Sorti le 19 novembre sur PS5 et Xbox Series, GTA 6 laisse encore les joueurs PC sur la touche. Cette frustration fait le bonheur des cybercriminels, …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://www.techcroute.com/wp-content/uploads/2026/12/faux-GTA-6-PC.jpg"
+    },
+    {
+      "id": "5f999d2ac5c86fcdc687540218e0f9c87471ec1f",
+      "title": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+      "url": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+      "source": "Zataz",
+      "publishedAt": "2026-12-13T07:32:24.000Z",
+      "summary": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://www.zataz.com/wp-content/uploads/IA_bercy.jpg"
+    },
+    {
+      "id": "f08d82804a91884f2d191d750e4b72fa85f75a27",
+      "title": "L’Australie, victime d’une vague de cyberattaques exceptionnelle",
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/geopolitique/geopolitique-du-dimanche-13-decembre-2026-7028847?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-13T07:16:10.000Z",
+      "summary": "Comme chaque dimanche, le journaliste Nicolas Poincaré porte un regard avisé sur la géopolitique. Aujourd'hui cap sur l'Australie, victime de …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/radiofrance.fr/ad248c6878fca53140c2ef61c18ceb2ade496db1/_xlarge.webp"
+    },
+    {
+      "id": "39c89ea7139bbe984417cb59129cd666c7d55bc1",
+      "title": "MECOOL fait le ménage dans ses box Android contaminées par un virus",
+      "url": "https://android-mt.ouest-france.fr/news/mecool-publie-un-firmware-qui-devrait-nettoyer-ses-box-piegees-par-un-virus/235198/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-13T07:05:07.000Z",
+      "summary": "MECOOL a diffusé un firmware pour plusieurs de ses appareils, et il semble bien viser le botnet découvert le mois dernier, d’après Android Authority. …",
+      "type": "NEWS",
+      "severity": "Élevée",
+      "imageUrl": "https://ic-cdn.flipboard.com/ouest-france.fr/56199e8f716dc325e9f48b854355d22a951d6bca/_xlarge.jpeg"
+    },
+    {
+      "id": "97e805ca40ca7f996811e1fc39da103927206b80",
+      "title": "INTERVIEW. « Pour la présidentielle, les services secrets se préparent au pire » selon Antoine Izambard",
+      "url": "https://www.sudouest.fr/elections/presidentielle/interview-pour-la-presidentielle-les-services-secrets-se-preparent-au-pire-selon-antoine-izambard-31676921.php?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-13T06:30:00.000Z",
+      "summary": "Rédacteur en chef du média Intelligence Online, Antoine Izambard enquête depuis des années sur les services secrets, la Direction générale de la …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/sudouest.fr/9078107c00b3ed584ee4d32dd7502511c2e103e9/_xlarge.jpeg"
+    },
+    {
+      "id": "92d058cd9220f8375c9c3b1bf31ba92612d04fe1",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-13T06:14:43.000Z",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implan",
+      "type": "NEWS",
+      "severity": "Élevée",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1600/chinese-nepal.jpg"
     },
     {
       "id": "22dd072a58184beda70f5556190f0fd3c3cd49ac",
@@ -96,6 +228,28 @@
       "type": "LEAK",
       "severity": "Info",
       "imageUrl": "https://www.leparisien.fr/resizer/gLzYgN__PkWT1dRv3QAEoyfbB14=/1600x900/filters:strip_icc()/cloudfront-eu-central-1.images.arcpublishing.com/leparisien/6UBP52532RAMDFOJ7UHIVBIXYY.jpg"
+    },
+    {
+      "id": "233d1023243f3948d18c60128bab64b47c3fb500",
+      "title": "Nouvelle intrusion informatique à Bercy, une faille Microsoft en cause !",
+      "url": "https://www.generation-nt.com/actualites/fisc-bercy-cyberattaque-intrusion-faille-microsoft-2085970?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-12T17:35:01.000Z",
+      "summary": "Le ministère de l'Économie et des Finances essuie une nouvelle tempête numérique. Une intrusion nocturne force la direction générale du Trésor à …",
+      "type": "CVE",
+      "severity": "Critique",
+      "imageUrl": "https://img.generation-nt.com/ministere-economie-finances-bercy_01657849.jpg"
+    },
+    {
+      "id": "003e6d184f1940345e88b9ad06c416c7b481fb63",
+      "title": "Le ministère de l'Economie de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-12T17:27:08.000Z",
+      "summary": "Ce nouvel incident survient dans un contexte délicat pour les systèmes informatiques du ministère de Bercy. Le ministère de l'Economie et des Finances …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/franceinfo.fr/804e3cb1aef2874356d8d64da3342f2675ad618e/_xlarge.jpeg"
     },
     {
       "id": "0dbde0b1bcdc25176add3837657d04266b1b1e63",
@@ -129,17 +283,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://ic-cdn.flipboard.com/franceinfo.fr/74af8a4daa9b3218f11b8244ab43ded5643a9666/_large.jpeg"
-    },
-    {
-      "id": "d68bd1764ed358361413b07e3be0b12857f86bce",
-      "title": "Cyberattaque : deux ministères français piratés en quelques jours !",
-      "url": "https://www.mac4ever.com/securite/199649-cyberattaque-deux-ministeres-francais-pirates-en-quelques-jours?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-12T15:31:29.000Z",
-      "summary": "Les services informatiques de l’État français sont une nouvelle fois mis à rude épreuve. En l’espace de quelques heures, les ministères du Travail et …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://img-api.mac4ever.com/1200/0/faf4abbfe0_hack-france.webp"
     },
     {
       "id": "9878969646e0c451934ba1821880566b08f6d037",
@@ -186,6 +329,17 @@
       "imageUrl": "https://letemps-17455.kxcdn.com/photos/6dcf9f1f-e5ef-4f37-a66a-7e7646e090c4/large"
     },
     {
+      "id": "8cc29ed037cd2802b247b28dea9ae1c0cec18103",
+      "title": "Bercy piraté : un deuxième ministère français touché ce samedi",
+      "url": "https://www.cyberattaque.org/cyberattaque-a-bercy-des-pirates-infiltrent-la-direction-generale-du-tresor-en-exploitant-une-faille-microsoft/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-12T13:34:00.000Z",
+      "summary": "Au cœur de la politique économique et financière de la France, la direction générale du Trésor est victime d’une cyberattaque exploitant une récente …",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": "https://www.cyberattaque.org/wp-content/uploads/2026/12/IMG_4720.jpeg"
+    },
+    {
       "id": "70306e757ae5c5ca157eb044d209ed2736aec31e",
       "title": "\"Un acteur malveillant a exploité une récente faille critique\": la direction générale du Trésor touchée par une cyberattaque",
       "url": "https://www.bfmtv.com/tech/cybersecurite/un-acteur-malveillant-a-exploite-une-recente-faille-critique-la-direction-generale-du-tresor-touchee-par-une-cyberattaque_AN-202612120243.html?amp%3Butm_content=topic%2Ffr-actualit%C3%A9s",
@@ -217,17 +371,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png"
-    },
-    {
-      "id": "8073537ceb363e7d2940291c31425207ef03b92c",
-      "title": "83 % de remise sur Surfshark One : que comprend l'abonnement à 73 € ?",
-      "url": "https://www.lesnumeriques.com/vpn/surfshark-one-a-73-la-premiere-annee-vpn-et-antivirus-a-prix-reduit-n269469.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-12T11:00:00.000Z",
-      "summary": "Affiché à 73 € la première année au lieu de 616 € au tarif de référence, Surfshark One réunit VPN, antivirus et outils de surveillance des données …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://cdn.lesnumeriques.com/optim/news/26/269469/b5114a3a-surfshark-one-a-73-la-premiere-annee-vpn-et-antivirus-a-prix-reduit__1200_678__overflow.webp"
     },
     {
       "id": "216c52af52172872c49103902231e653bb55b597",
@@ -307,28 +450,6 @@
       "imageUrl": "https://www.leparisien.fr/resizer/zLbuZzYOGtWzfl-xJ9WGS29ug34=/1600x900/filters:strip_icc()/cloudfront-eu-central-1.images.arcpublishing.com/leparisien/6ARK7JH2EZGRJMJFJXEQCGKENE.jpg"
     },
     {
-      "id": "2a088da008852b35b1f74d4af9208f60c593bfa3",
-      "title": "Selon l’association brestoise France cyber maritime, « trop d’entreprises ne sont pas suffisamment armées contre les cyberattaques »",
-      "url": "https://www.ouest-france.fr/economie/transports/transport-maritime/selon-lassociation-brestoise-france-cyber-maritime-trop-dentreprises-ne-sont-pas-suffisamment-armees-contre-les-cyberattaques-7763edc4-f4bc-11f1-af69-3079f260c458?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-12T06:24:03.000Z",
-      "summary": "Le secteur maritime et portuaire est aussi devenu une cible de choix des cyberattaquants. Le nombre d’attaques croît d’une façon exponentielle. D’où …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/ouest-france.fr/6c43928f95c39fc00b1a81945b6f9155573477d4/_xlarge.jpeg"
-    },
-    {
-      "id": "a6df9f385f77132d04bc342df56313466f84b0a0",
-      "title": "Arnaques de Noël : faux SMS de livraison, Apple Pay détourné… comment les cybercriminels ciblent vos colis",
-      "url": "https://www.leparisien.fr/high-tech/arnaques-de-noel-faux-sms-de-livraison-apple-pay-detourne-comment-les-cybercriminels-ciblent-vos-colis-12-12-2026-6E3YXK7TWNAV5KVXNFN5PS2XAI.php?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-12T04:45:00.000Z",
-      "summary": "Avec des kits d’arnaque boostés à l’intelligence artificielle, les cybercriminels redoublent d’ingéniosité pour les fêtes. Voici comment repérer ces …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://www.leparisien.fr/resizer/B34Q9su7-K4x0nb0pkhOfRz8xIE=/1600x900/filters:strip_icc()/cloudfront-eu-central-1.images.arcpublishing.com/leparisien/3GKUW26PKNH6DEG23NDMCQ3HMM.jpg"
-    },
-    {
       "id": "fd1c1246b50a745d046dd9627d7d99548fa3a25e",
       "title": "«Déconnectez tout ce qui est possible d’internet»: menace majeure en cybersécurité, l’IA crée un vent de panique qui touche la Suisse - Le Temps",
       "url": "https://www.letemps.ch/cyber/cybersecurite/deconnectez-tout-ce-qui-est-possible-d-internet-menace-majeure-en-cybersecurite-l-ia-cree-un-vent-de-panique-qui-touche-la-suisse?amp%3Butm_content=topic%2Ffr-technologie",
@@ -362,28 +483,6 @@
       "imageUrl": "https://ic-cdn.flipboard.com/investing.com/1c5762fa92c9a9b6adf923b3b27d64c862820edd/_large.jpeg"
     },
     {
-      "id": "9729b24a5d7b5d18b3c542c0072c6665761a6184",
-      "title": "Le ministère du Travail et de la Santé touché par une cyberattaque, pas de vol de données recensé à ce stade",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-du-travail-et-de-la-sante-touche-par-une-cyberattaque-pas-de-vol-de-donnees-recense-a-ce-stade_8325921.html",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-11T21:11:30.000Z",
-      "summary": "\"Les services essentiels demeurent opérationnels et aucune revendication de vol n’a été faite\", précise le cabinet de la ministre de la Santé. Le …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/franceinfo.fr/f5d10b5f1c42d97c0308273e36de2df77f898696/_xlarge.jpeg"
-    },
-    {
-      "id": "40a60e2beef7f388bfa927c08263329bae1cead4",
-      "title": "Les saisies de drogues bondissent de 25 % aux frontières du Québec",
-      "url": "https://www.journaldemontreal.com/2026/12/11/les-saisies-de-drogues-bondissent-de-25--aux-frontieres-du-quebec?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-11T20:52:33.000Z",
-      "summary": "L’Agence des services frontaliers du Canada a intercepté plus de 4500 cargaisons de stupéfiants cette année au Québec. Malgré ces résultats, elle …",
-      "type": "CVE",
-      "severity": "Critique",
-      "imageUrl": "https://m1.quebecormedia.com/emp/emp/66092_1267607d6179ae-9ba8-4d45-98a6-a6a6ac61192e_ORIGINAL.jpg?impolicy=crop-resize&amp%3Bx=0&amp%3By=0&amp%3Bw=2047&amp%3Bh=1152&amp%3Bwidth=1200"
-    },
-    {
       "id": "be46592314764b1c954da67ac7f95c97b45c8d94",
       "title": "L'Australie victime d'une vague inédite de cyberattaques amplifiées par l'IA",
       "url": "https://www.france24.com/fr/asie-pacifique/20261211-cyberattaques-australie?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
@@ -406,17 +505,6 @@
       "imageUrl": "https://s.france24.com/media/display/9948ff7c-f59f-11f1-acbc-af8654021c81/w:1280/p:16x9/2026-12-11T142141Z-444382702-RC2JDOAOMWY2-RTRMADP-3-CZECH-CYBERSECURITY.jpg"
     },
     {
-      "id": "36bd422846e9ad113db087c80dcc0da6207daaef",
-      "title": "Votre Mac est menacé : ce malware macOS peut contrôler vos comptes sans que vous le sachiez",
-      "url": "https://www.iphon.fr/post/mac-menace-malware-macos-controler-comptes-sans-que-vous-sachiez?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-11T18:05:31.000Z",
-      "summary": "Le logiciel malveillant inquiète particulièrement les chercheurs en cybersécurité.",
-      "type": "NEWS",
-      "severity": "Élevée",
-      "imageUrl": "https://ic-cdn.flipboard.com/iphon.fr/9a4209a41d969f3f7d5b25aff844d099c4584df3/_xlarge.jpeg"
-    },
-    {
       "id": "92f910007159145e706cbd3ad9c0b0c2688a7891",
       "title": "Ils peuvent conserver des informations pendant 500 ans et sont faciles à consulter: face aux cybermenaces, les microfilms font leur retour, portés par un acteur historique, Kodak",
       "url": "https://www.bfmtv.com/tech/intelligence-artificielle/ils-peuvent-conserver-des-informations-pendant-500-ans-et-sont-faciles-a-consulter-face-aux-cybermenaces-les-microfilms-font-leur-retour-portes-par-un-acteur-historique-kodak_AV-202612110704.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
@@ -428,17 +516,6 @@
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/WSFc4alUuzfSZvwrnDkCfAlOOvA=/0x707:1360x1472/1360x0/images/Kodak-2122898.jpg"
     },
     {
-      "id": "5201f35ab6d012705a99cc1af2045658d98e7fec",
-      "title": "Faille critique NemesIIS sur Windows Server : des milliers de serveurs déjà ciblés",
-      "url": "https://www.techcroute.com/faille-critique-nemesiis-windows-server-exploitee-pirates/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-11T16:45:33.000Z",
-      "summary": "Moins de deux jours après la publication des correctifs de Microsoft, la vulnérabilité critique CVE-2026-142748, surnommée NemesIIS, fait l’objet …",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": "https://www.techcroute.com/wp-content/uploads/2026/12/NemesIIS-Windows-Server.webp"
-    },
-    {
       "id": "0f34580ed954511b4a779fe2ec3d605b3639d794",
       "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
@@ -448,17 +525,6 @@
       "type": "CVE",
       "severity": "Élevée",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1600/vite.jpg"
-    },
-    {
-      "id": "3b380e1107cdd29167263fc9cd3615efe10326b0",
-      "title": "Microsoft : des hackers exploitent en masse une faille critique Windows découverte par IA",
-      "url": "https://www.omgpu.com/microsoft-des-hackers-exploitent-en-masse-une-faille-critique-windows-decouverte-par-ia/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-11T16:29:51.000Z",
-      "summary": "Microsoft est une nouvelle fois sous pression. Deux jours après avoir corrigé plus de 1300 failles en décembre 2026, l’éditeur a dû déployer un …",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": "https://www.omgpu.com/wp-content/uploads/2026/12/1797006593_Microsoft-des-hackers-exploitent-en-masse-une-faille-critique-1200x675.jpg"
     },
     {
       "id": "fd529f267464f9f47dd1938918f9a848c1db25f4",
@@ -505,17 +571,6 @@
       "imageUrl": "https://www.zataz.com/wp-content/uploads/ruview.jpg"
     },
     {
-      "id": "b9e7922fb0a0d4058b4b180cb1805372f9676438",
-      "title": "AI Act : l’Union européenne prépare des procédures contre OpenAI et Anthropic, selon Bloomberg",
-      "url": "https://www.the-ai.news/act-union-europeenne-prepare-procedures-openai-anthropic-bloomberg/?amp%3Butm_content=user%2FPIXGEEKS",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-11T15:38:11.000Z",
-      "summary": "La Commission européenne prépare des procédures formelles au titre de l’AI Act contre OpenAI et Anthropic, selon Bloomberg, qui a rapporté …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://www.the-ai.news/wp-content/uploads/2026/12/act-union-europeenne-prepare-procedures-openai-anthropic-bloomberg-1024x576.jpg"
-    },
-    {
       "id": "76c8f3317dc67b2a79d5668bd921281be14e945a",
       "title": "Cyberattaques assistées par l’IA : la piste Artex",
       "url": "https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/",
@@ -558,28 +613,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://ic-cdn.flipboard.com/ouest-france.fr/7562901aea269f0a0d2cf0e31e6fad4df5038c45/_xlarge.jpeg"
-    },
-    {
-      "id": "9134e2f9684767201639f49f6a36101782b12319",
-      "title": "Engie : plus d’un million de fiches clients piratées avec ChatGPT",
-      "url": "https://pix-geeks.com/engie-million-fiches-clients-piratees-chatgpt/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-11T14:27:48.000Z",
-      "summary": "Un démarcheur indépendant a-t-il siphonné des fiches clients d’Engie avec ChatGPT ? C’est la version qui circule depuis le 11 décembre, avec un …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/pix-geeks.com/1500e3519a676813a1aefb52981725876d5ed501/_xlarge.jpeg"
-    },
-    {
-      "id": "62c763c57a6a6d26bad6d40e0a16348ec60f1f3d",
-      "title": "Les services secrets américains expliquent pourquoi un simple redémarrage peut protéger votre smartphone Apple, Samsung ou autre",
-      "url": "https://www.science-et-vie.com/technos-et-futur/les-services-secrets-americains-expliquent-pourquoi-un-simple-redemarrage-peut-proteger-votre-smartphone-apple-samsung-ou-autre-182501.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-11T13:40:31.000Z",
-      "summary": "En bref Résumer l’article La NSA recommande depuis 2020 de redémarrer régulièrement les smartphones pour éliminer les menaces potentielles. • Un …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://sf.science-et-vie.com/wp-content/uploads/scienceetvie/2026/01/design-sans-titre-51-1200x660.png"
     },
     {
       "id": "34ad9aaccb04cb14f74198a8921828a51d3800f7",
@@ -646,17 +679,6 @@
       "type": "CVE",
       "severity": "Critique",
       "imageUrl": null
-    },
-    {
-      "id": "f92f77ce4b9c70515c0eb05a06b019b6ddeef7a6",
-      "title": "Une vague de piratages est en cours : après la CIA et le FBI, le Pentagone vient de tomber",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/une-vague-de-piratages-est-en-cours-apres-la-cia-et-le-fbi-le-pentagone-vient-de-tomber-n269513.html?amp%3Butm_content=user%2FLesNumeriques",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-11T09:46:00.000Z",
-      "summary": "Personne ne semble à l'abri. En quelques semaines, des pirates ont visé la CIA, le FBI, la Commission européenne, puis l'unité chargée de défendre …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://cdn.lesnumeriques.com/optim/news/26/269513/aa04cfed-une-vague-de-piratages-est-en-cours-apres-la-cia-et-le-fbi-le-pentagone-vient-de-tomber__1200_678__0-318-2576-1670.webp"
     },
     {
       "id": "9941e34996a7918207d450d392b8fb8a4a125bec",
@@ -1858,6 +1880,17 @@
       "imageUrl": null
     },
     {
+      "id": "b77e127616bb87354f754b9a70cf14be02b23532",
+      "title": "Microsoft : le géant américain recommande que soit interdit le développement automatisé de l'IA",
+      "url": "https://www.europe1.fr/technologies/microsoft-le-geant-americain-recommande-que-soit-interdit-le-developpement-automatise-de-lia-1254056?at_medium=RSS+feeds&amp%3Bamp=&amp%3Bat_campaign=Flux+Generique",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-08T21:33:00.000Z",
+      "summary": "Ce mardi, Brad Smith a recommandé l'interdiction du développement automatisé de l'intelligence artificielle (IA), soit le fait de laisser les modèles …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/styles/image_750_422/public/media/image/2026/12/08/21/microsoft_samuel_boivin_nurphoto_nurphoto_via_afp_6b18631257644.jpg?itok=OsaFx4Dy"
+    },
+    {
       "id": "93cc68ae61614c226701c7ece6d1fd94bb1b260d",
       "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
       "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
@@ -2100,17 +2133,6 @@
       "imageUrl": "https://www.zataz.com/wp-content/uploads/LG_energy_hack.jpg"
     },
     {
-      "id": "acfdf1bb1cc208011b97246dfba0728e276f74eb",
-      "title": "Des failles dans des pilotes NVIDIA secondent des pirates",
-      "url": "https://www.zataz.com/des-failles-dans-des-pilotes-nvidia-secondent-des-pirates/",
-      "source": "Zataz",
-      "publishedAt": "2026-12-08T08:14:16.000Z",
-      "summary": "NHN Cloud confirme une intrusion liée à des pilotes NVIDIA. L’hébergeur enquête sur les données exposées. Cet article Des failles dans des pilotes NVIDIA secondent des pirates est ",
-      "type": "LEAK",
-      "severity": "Info",
-      "imageUrl": "https://www.zataz.com/wp-content/uploads/nvidia_oday.jpg"
-    },
-    {
       "id": "b66998006c554ba725c2fa393a19d6825a1ee7dd",
       "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
       "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
@@ -2243,17 +2265,6 @@
       "imageUrl": "https://ic-cdn.flipboard.com/euronews.com/e9ef3b2e891c32a7603a374a241bf1757809cb2c/_xlarge.jpeg"
     },
     {
-      "id": "3b83cef1d2bc8317d5b6329c3becd37925074f73",
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-07T13:44:30.000Z",
-      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on iso",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0PyV8CzHCdsTgltTbFWUYy01XEdrjljyPdYeJQG8BVv2ZnEBkn85mWzNSj3eOiq0drLMAa7mn_saamUunocuEqTAhtDZJf8T1MTDHz2XRno3WZDXUk4n7QiMU3fKb8Sseuimm9sPIEw0nT1Qpidicy0zBCjuNb0Z90PESxgXpal7WLoqehyajexZsQps/s1600/core.jpg"
-    },
-    {
       "id": "718b267ec07b7e79cb026724e380157bc9730357",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -2263,17 +2274,6 @@
       "type": "CVE",
       "severity": "Critique",
       "imageUrl": null
-    },
-    {
-      "id": "580eb027da9dd6cebec4163f6cc29ab1e69f7d96",
-      "title": "\"Nous ne reviendrons jamais au chiffrement pré-quantique\" : pourquoi les VPN accélèrent-ils sur le chiffrement post-quantique ? — Frandroid",
-      "url": "https://www.frandroid.com/services/vpn/3354741_nous-ne-reviendrons-jamais-au-chiffrement-pre-quantique-pourquoi-les-vpn-accelerent-ils-sur-le-chiffrement-post-quantique?amp%3Butm_content=topic%2Ffr-intelligenceartificielle",
-      "source": "Cryptographie FR",
-      "publishedAt": "2026-12-07T10:08:03.000Z",
-      "summary": "Après IPVanish, NordVPN a annoncé le jeudi 3 décembre qu’il allait activer par défaut son chiffrement post-quantique pour tous ses utilisateurs. Une …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/frandroid.com/700960a2f13cd1a7b5ea48afd2d09efb40820849/_xlarge.jpeg"
     }
   ]
 }
