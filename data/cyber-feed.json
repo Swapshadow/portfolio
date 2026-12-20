@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:43:30.405Z",
+  "generatedAt": "2026-12-20T14:09:14.719Z",
   "sources": [
     {
       "name": "CERT-FR",
@@ -17,7 +17,7 @@
       "name": "Cyberveille Santé",
       "url": "https://cyberveille.esante.gouv.fr/alertes-et-vulnerabilites/rss.xml",
       "status": "ok",
-      "items": 10
+      "items": 0
     },
     {
       "name": "Exploit-DB",
@@ -76,26 +76,202 @@
   ],
   "items": [
     {
-      "id": "817707f8ae1c0391446853bcc31c8c2b8c40c5f1",
-      "title": "Le ministère australien de l’Intérieur touché par une cyberattaque",
-      "url": "https://www.lesoir.be/789444/article/2026-12-20/le-ministere-australien-de-linterieur-touche-par-une-cyberattaque?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "id": "375823736a6ed1e945f8c267a7cbd4567974f401",
+      "title": "Le ministère australien de l'Intérieur victime d'une cyberattaque",
+      "url": "https://fr.euronews.com/2026/12/20/le-ministere-australien-de-linterieur-victime-dune-cyberattaque?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
       "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-20T07:14:20.000Z",
-      "summary": "Le ministère australien de l’Intérieur enquête sur une cyberattaque visant certains de ses services en ligne non essentiels. Par précaution, …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/12/20/node_789444/33937937/public/2026/12/20/120846562.jpeg?itok=YR8COPZq1797750890"
+      "publishedAt": "2026-12-20T13:49:18.000Z",
+      "summary": "Le ministre de l'Intérieur Tony Burke a lancé au début du mois un avertissement sévère sur le risque croissant que l'intelligence artificielle soit exploitée dans des cyberattaques",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": "https://ic-cdn.flipboard.com/euronews.com/dfd8f4fa974204ea1e614cdd88d0ddb4903c8b58/_xlarge.jpeg"
     },
     {
-      "id": "8be1cec01bd586727f6afac52f2f459cebe0fff6",
-      "title": "Les données personnelles de clients fidèles au groupe E.Leclerc récupérées par des hackers",
-      "url": "https://www.ouest-france.fr/economie/entreprises/leclerc/les-donnees-personnelles-de-clients-fideles-au-groupe-e-leclerc-recuperees-par-des-hackers-ecf635b2-fc3f-11f1-ac39-07ca3283b1bc?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "id": "9606a5f00a206ba6399701713da736c4a9f2e151",
+      "title": "Noms, adresses, numéros de téléphone… E.Leclerc victime d’une cyberattaque visant les détenteurs de cartes de fidélité",
+      "url": "https://www.lefigaro.fr/societes/noms-adresses-numeros-de-telephone-e-leclerc-victime-d-une-cyberattaque-visant-les-detenteurs-de-cartes-de-fidelite-20261220?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
       "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-20T07:00:23.000Z",
-      "summary": "C’est le groupe E.Leclerc qui en a fait lui-même l’annonce, tout en précisant que ni les données bancaires, ni le code secret, ni le mot de passe du …",
+      "publishedAt": "2026-12-20T13:40:50.000Z",
+      "summary": "«Ni votre code secret, ni vos données bancaires, ni le mot de passe de votre compte E.Leclerc ne sont concernés», tente de rassurer l’enseigne dans …",
       "type": "NEWS",
       "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/ouest-france.fr/50763259e4e224b6510b937d274f8bec680526d7/_xlarge.jpeg"
+      "imageUrl": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/20/da57f395a69aa9edad1792bdb292ad3d8b8d77318b1cc8462fbf1d01afaa609a.jpg"
+    },
+    {
+      "id": "e1b9c596d2a3b64606d022f69792a15f7b413dcc",
+      "title": "Montre connectée, console de jeux vidéo, machine à café… Comment protéger ses cadeaux de Noël d’une cyberattaque ?",
+      "url": "https://www.ouest-france.fr/societe/cyberattaque/montre-connectee-console-de-jeux-video-machine-a-cafe-comment-proteger-ses-cadeaux-de-noel-dune-cyberattaque-9619c724-fc6a-11f1-a606-fb5dc38b9a4b?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-20T13:19:46.000Z",
+      "summary": "À quelques jours de Noël, l’Agence européenne de cybersécurité (Enisa) prodigue quelques conseils pour protéger et sécuriser jouets et autres objets …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/ouest-france.fr/777f603f6976c046a95f1d05158d268c630a98fb/_xlarge.jpeg"
+    },
+    {
+      "id": "0d3e4b7c46ec1e18443fe8e56075e6b666ee3bcc",
+      "title": "Chute de la valeur et vulnérabilité croissante au piratage par l’intelligence artificielle : le bitcoin est-il mort pour de bon ?",
+      "url": "https://www.challenges.fr/argent-et-placements/chute-de-la-valeur-et-vulnerabilite-croissante-au-piratage-par-lintelligence-artificielle-le-bitcoin-est-il-mort-pour-de-bon_647716?amp%3Butm_content=topic%2Ffr-cryptographie",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-20T13:00:00.000Z",
+      "summary": "La perte de valeur continue du bitcoin depuis plusieurs semaines, voire mois, intervient à un moment de risque croissant pour le secteur, en raison …",
+      "type": "CVE",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/challenges.fr/f52f20a56de305a62aba72dcaf2b7a0ead074152/_xlarge.jpeg"
+    },
+    {
+      "id": "92336a56b14ea7f5139e0dc4ad8ac55764faff73",
+      "title": "Un outil de piratage chinois dopé à l’IA déclenche une vague d’attaques contre les banques mondiales",
+      "url": "https://fr.investing.com/news/stock-market-news/un-outil-de-piratage-chinois-alimente-par-lia-cible-les-banques-mondiales-3742277?amp%3Butm_content=topic%2Ffr-technologie",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-20T11:01:29.000Z",
+      "summary": "Investing.com - Un outil de piratage alimenté par l’intelligence artificielle, développé par un chercheur chinois en cybersécurité, est à l’origine …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/investing.com/6a91cea2326ec5f2e5e7ba3b2195a21198245a20/_large.jpeg"
+    },
+    {
+      "id": "612d96aeb7f3b12b7144659a9ae9c7e5aef73990",
+      "title": "350.000 personnes pourraient être concernées par cet incident: le gouvernement de la province canadienne de l'Alberta touché par une cyberattaque",
+      "url": "https://www.bfmtv.com/economie/international/350-000-personnes-pourraient-etre-concernees-par-cet-incident-le-gouvernement-de-la-province-canadienne-de-l-alberta-touche-par-une-cyberattaque_AD-202612200153.html?amp%3Butm_content=topic%2Ffr-actualit%C3%A9s",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-20T10:29:04.000Z",
+      "summary": "Des données de quelque 350.000 habitants de la province canadienne de l'Alberta pourraient avoir été compromises par une cyberattaque qui a visé les …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Jvz9WSG73b_jpQN7YFfW5w-zEkU=/0x0:2048x1152/2048x0/images/Marl-Carney-2335473.jpg"
+    },
+    {
+      "id": "314d0b1905270b68725e7987f9f05b848cc7b924",
+      "title": "INTERVIEW. \"Tout appareil connecté à internet peut servir de porte d'entrée à une attaque\", alerte l'Agence européenne de cybersécurité avant Noël",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-20T09:56:00.000Z",
+      "summary": "Quelques semaines après la cyberattaque qui a frappé les réfrigérateurs de supermarchés dans plusieurs pays européens, Dimitra Liveri, cheffe du …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/franceinfo.fr/5d648656434eabbf704caf53c49d67dfc5919677/_xlarge.jpeg"
+    },
+    {
+      "id": "76a12c3fbfc7e15fe2bf60ca61071769f6d2f48b",
+      "title": "Cyberattaque chez bpost: les équipes ont \"travaillé toute la nuit\", mais les problèmes persistent",
+      "url": "https://www.dhnet.be/actu/belgique/2026/12/20/cyberattaque-chez-bpost-les-equipes-ont-travaille-toute-la-nuit-mais-les-problemes-persistent-E6XFCXFVRVGXTILRHCZ4COYZ7Q/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-20T09:38:12.000Z",
+      "summary": "Les services touchés par la cyberattaque dont a été victime bpost ne sont pas encore rétablis dimanche, alors que les équipes de l'entreprise postale …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://www.dhnet.be/resizer/v2/R4QTEF7L4VA5JKZJBVV2RS7PBI.JPG?auth=6bfc1e46ddfe145545455822d19a94888d81aeaff34daf9a9c5ef41ff60982b0&amp%3Bwidth=1200&amp%3Bheight=630&amp%3Bquality=85&amp%3Bfocal=3024%2C1891"
+    },
+    {
+      "id": "95005ee11dea8b3cc1ec829e3d96a8c578499c52",
+      "title": "Faux iPhone 18 Pro Max : attention à l&#8217;arnaque",
+      "url": "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/",
+      "source": "Zataz",
+      "publishedAt": "2026-12-20T09:28:51.000Z",
+      "summary": "ZATAZ détecte des ventes de faux iPhone 18 Pro Max. Découvrez les dangers et les recours possibles. Cet article Faux iPhone 18 Pro Max : attention à l&rsquo;arnaque est apparu en p",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://www.zataz.com/wp-content/uploads/Fake_iphone2.jpg"
+    },
+    {
+      "id": "b29b881a94943afdb928a390fe854333e86c370f",
+      "title": "Toyota France : 15 000 données B2B revendiquées par un pirate",
+      "url": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
+      "source": "Zataz",
+      "publishedAt": "2026-12-20T09:19:00.000Z",
+      "summary": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles. Cet article Toyota France : 15 000 données B2B revendiquées par",
+      "type": "LEAK",
+      "severity": "Info",
+      "imageUrl": "https://www.zataz.com/wp-content/uploads/Toyota_leak.jpg"
+    },
+    {
+      "id": "9b3f0e888267a8670583ddd52d0eefaaeddd4ab6",
+      "title": "Leboncoin : pourquoi changer votre mot de passe ?",
+      "url": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/",
+      "source": "Zataz",
+      "publishedAt": "2026-12-20T09:17:55.000Z",
+      "summary": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte. Cet article Leboncoin : pourquoi changer votre mot de passe ",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://www.zataz.com/wp-content/uploads/lebon_motdepasse.jpg"
+    },
+    {
+      "id": "9ee1b29f95bd7527eb77f7c0ef6a529b15b37a3b",
+      "title": "Risques de cyberattaque : une menace sérieuse?",
+      "url": "https://ici.radio-canada.ca/article/info/2308638/cyberattaque-danger-trousse-urgence-securite?amp%3Butm_content=topic%2Ffr-technologie",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-20T09:00:00.000Z",
+      "summary": "Ce n’est pas une catastrophe. Ce n'est pas la fin du monde. Mais c’est quelque chose qu’on doit [prévoir], affirme Stéphane Bouchard, professeur …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://images.radio-canada.ca/q_auto,w_1250/v1/ici-info/16x9/cyberattaque-ukraine-russie-41577.jpg"
+    },
+    {
+      "id": "80d881489bc16dfc65948874be071ae106e4b245",
+      "title": "\"Comme si le hacker, derrière son ordinateur, était dans le réseau\": entre ciblage et opportunisme, comment les pirates informatiques repèrent et choisissent leurs victimes",
+      "url": "https://www.bfmtv.com/tech/cybersecurite/comme-si-le-hacker-derriere-son-ordinateur-etait-dans-le-reseau-entre-ciblage-et-opportunisme-comment-les-pirates-informatiques-reperent-et-choisissent-leurs-victimes_AN-202612200026.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-20T08:56:00.000Z",
+      "summary": "France, États-Unis... Depuis quelques mois, les cyberattaques s'enchaînent dans le monde. Derrière ces multiples incidents se trouvent des …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/esO6Q53WY2jcWpKmonbkom8uQKM=/0x141:2032x1284/2032x0/images/Illustration-hacker-2278849.jpg"
+    },
+    {
+      "id": "381e83137674059779719daa55cfda4688270a29",
+      "title": "Fuites de données : la NBA et la LNB dans le viseur",
+      "url": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
+      "source": "Zataz",
+      "publishedAt": "2026-12-20T08:54:02.000Z",
+      "summary": "NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel. Cet article Fuites de données : la NBA et la LNB dans le viseur est apparu en premier",
+      "type": "LEAK",
+      "severity": "Info",
+      "imageUrl": "https://www.zataz.com/wp-content/uploads/Basket_leak.jpg"
+    },
+    {
+      "id": "45c1cae2b304c033977ef714773cd791093c6af3",
+      "title": "20’000 adresses e-mail auraient été dérobées. Les données de fonctionnaires valaisans ciblées par une cyberattaque",
+      "url": "https://www.laliberte.ch/articles/cyberattaque-donnees-de-fonctionnaires-valaisans-derobees-1510878?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-20T07:41:50.000Z",
+      "summary": "Sans la relayer aux médias, la faîtière avait mentionné dès mercredi la cyberattaque du 9 décembre. Aucune indication bancaire, ni aucun mot de passe …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://mediasp.twassets.cloud/LL/2026/12/20261220094156274_fa9ca4f4ce.jpg"
+    },
+    {
+      "id": "500f8b94334b765d09c212f5e575b1c4514effd4",
+      "title": "Nestlé - 1,048,287 breached accounts",
+      "url": "https://haveibeenpwned.com/Breach/Nestle",
+      "source": "Have I Been Pwned",
+      "publishedAt": "2026-12-20T07:18:08.000Z",
+      "summary": "In December 2026, &lt;a href=\"https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/\" target=\"_blank\" rel=\"noopener\"&gt;report",
+      "type": "LEAK",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
+      "id": "a0a85ab46a7838441ab06a9cb977416d2b2db578",
+      "title": "Cyberattaque chez Leclerc : quelles sont les données personnelles et sensibles qui vous ont été volées ?",
+      "url": "https://actu.fr/societe/cyberattaque-chez-leclerc-quelles-sont-les-donnees-personnelles-et-sensibles-qui-vous-ont-ete-volees_65203741.html?amp%3Butm_content=topic%2Ffr-actualit%C3%A9s",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-20T07:11:17.000Z",
+      "summary": "Les titulaires de cartes de fidélité vont devoir être très prudents dans les semaines à venir, alors que leurs informations personnelles sont …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://static.actu.fr/uploads/2026/12/newsmlafp-com-20211106t000000zpartners-080-hl-amorcillo-1579136.jpg"
+    },
+    {
+      "id": "4ae30153853863cf9bf110706725e558d6a58d04",
+      "title": "Australie: le ministère de l'Intérieur ciblé par une nouvelle cyberattaque dans le pays",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261220-australie-le-minist%C3%A8re-de-l-int%C3%A9rieur-cibl%C3%A9-par-une-nouvelle-cyberattaque-dans-le-pays?amp%3Butm_content=topic%2Ffr-technologie",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-20T06:44:28.000Z",
+      "summary": "Le ministère de l'Intérieur australien a annoncé, dimanche 20 décembre, enquêter sur une cyberattaque contre certains de ses services. Il s’agit de la dernière en date d'une liste ",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/rfi.fr/7936d87419ad5251205b91aaeb718cdb37c4eafb/_xlarge.jpeg"
     },
     {
       "id": "f297cc2dea3c0eb49d5d186bb8c0c1d115aaf41e",
@@ -120,20 +296,9 @@
       "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/12/20/node_789433/33937701/public/2026/12/20/119918431.jpeg?itok=AKZGZN3J1797739222"
     },
     {
-      "id": "0b2cf82818d76885f2dc82e5e27e254c5ff39fd4",
-      "title": "Une fuite de données en Alberta pourrait affecter jusqu'à 350 000 personnes",
-      "url": "https://www.ledroit.com/actualites/politique/2026/12/20/une-fuite-de-donnees-en-alberta-pourrait-affecter-jusqu-a-350-000-personnes-D3CTPOLLVRHERG7JXXXEFO2ATI/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-20T02:30:16.000Z",
-      "summary": "Un communiqué de presse publié samedi précise que ce chiffre pourrait augmenter ou diminuer à mesure que le gouvernement provincial s’efforce …",
-      "type": "CVE",
-      "severity": "Critique",
-      "imageUrl": "https://lescoopsdelinformation-le-droit-prod.web.arc-cdn.net/resizer/v2/PHIAGQG5RJBQZETODE2TM4OSBA.jpg?auth=06dc51286dbfb52574bc7137c6f0c71d0c230b6ecae0b872d43ada82e1fe44bd&amp%3Bheight=933&amp%3Bsmart=true&amp%3Bwidth=1400"
-    },
-    {
-      "id": "3532c2243229a4b651d947f1f42032e2de93887d",
+      "id": "0ccbf3f34683a6e5ecea99126d208f4548686be3",
       "title": "Cyberattaque en Alberta: 350 000 personnes pourraient être touchées",
-      "url": "https://www.journaldemontreal.com/2026/12/19/cyberattaque-en-alberta-le-gouvernement-annonce-que-350-000-personnes-pourraient-etre-touchees?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "url": "https://www.journaldemontreal.com/2026/12/19/cyberattaque-en-alberta-le-gouvernement-annonce-que-350-000-personnes-pourraient-etre-touchees?amp%3Butm_content=topic%2Ffr-technologie",
       "source": "Cybercriminalité FR",
       "publishedAt": "2026-12-20T00:04:42.000Z",
       "summary": "Environ 350 000 personnes seraient potentiellement touchées par la cyberattaque ayant frappé les systèmes informatiques du gouvernement albertain. • À …",
@@ -151,61 +316,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://ic-cdn.flipboard.com/franceinfo.fr/b0b4ff5ef0489e4511366d6b03716de6bce8f0da/_xlarge.webp"
-    },
-    {
-      "id": "d512ccd8f3f80da8fe18334de88caebe617b57a9",
-      "title": "Ping Identity PingAM - CVE-2026-133146",
-      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/ping-identity-pingam-cve-2026-133146-2026-12-19",
-      "source": "Cyberveille Santé",
-      "publishedAt": "2026-12-19T22:59:19.000Z",
-      "summary": "&lt;p&gt;&lt;span style=\"font-family:\" times new&gt;Il s'agit d'une&lt;strong&gt; vulnérabilité de validation incomplète dans l'auto-inscription de PingAM&lt;/strong&gt; (avis SECA",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "974458162584c6e3a9bc38904e0e89099b8c3bcc",
-      "title": "VMware ESX - CVE-2026-149556",
-      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/vmware-esx-cve-2026-149556-2026-12-19",
-      "source": "Cyberveille Santé",
-      "publishedAt": "2026-12-19T22:45:15.000Z",
-      "summary": "&lt;p&gt;&lt;span style=\"font-family:\" times new&gt;Il s'agit &lt;strong&gt;d'un accès mémoire hors limites dans le tas, dans le périphérique graphique virtuel SVGA de VMware ESX, ",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "8ad22198f3b8cc86d0bf55cd6ebebc4014c18b86",
-      "title": "Node.js - CVE-2026-143945",
-      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/nodejs-cve-2026-143945-2026-12-19",
-      "source": "Cyberveille Santé",
-      "publishedAt": "2026-12-19T22:23:03.000Z",
-      "summary": "&lt;p&gt;&lt;span style=\"font-family:\" times new&gt;Il s'agit d&lt;strong&gt;'une vulnérabilité d'utilisation de mémoire après libération dans l'analyseur JSON de V8&lt;/strong&gt;",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "e551691d93150a84a2dd794f64c689d24df7e8d1",
-      "title": "Google Chrome - CVE-2026-155242",
-      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/google-chrome-cve-2026-155242-2026-12-19",
-      "source": "Cyberveille Santé",
-      "publishedAt": "2026-12-19T21:45:59.000Z",
-      "summary": "&lt;p&gt;&lt;span style=\"font-family:\" times new&gt;Il s'agit d'une &lt;strong&gt;vulnérabilité d'utilisation de mémoire après libération dans le composant FileAPI&lt;/strong&gt; d",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "3662bf1ae246f9ec9a96d876ecb9f78878c3d55d",
-      "title": "Barracuda Email Security Gateway - CVE-2026-151754",
-      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/barracuda-email-security-gateway-cve-2026-151754-2026-12-19",
-      "source": "Cyberveille Santé",
-      "publishedAt": "2026-12-19T21:29:01.000Z",
-      "summary": "&lt;p&gt;&lt;span style=\"font-family:\" times new&gt;Il s'agit d'une&lt;strong&gt; vulnérabilité d'injection de commandes système dans l'interface web de Barracuda Email Security Ga",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
     },
     {
       "id": "97e54f7ad4407d8db7441544138f10a7ad4dc728",
@@ -241,26 +351,15 @@
       "imageUrl": "https://ic-cdn.flipboard.com/lalibre.be/e959de846ec7176fd4ffb69f0f783049b328e1bf/_xlarge.jpeg"
     },
     {
-      "id": "dd63a2115a17a6d3330a0fc96df6502088a29d80",
-      "title": "Cyberattaque chez Leclerc : les données des cartes de fidélité exposées, votre cagnotte est-elle en danger ?",
-      "url": "https://www.capital.fr/conso/cyberattaque-chez-leclerc-les-donnees-des-cartes-de-fidelite-exposees-votre-cagnotte-est-elle-en-danger-1532806?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "id": "d120a965e0af0b7df7ad08c0396e987f0698039b",
+      "title": "Espagne. Espagne: des cyberattaques visent la compagnie Renfe et GLS",
+      "url": "https://www.laliberte.ch/articles/espagne-des-cyberattaques-visent-la-compagnie-renfe-et-gls-1510786?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
       "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-19T17:08:35.000Z",
-      "summary": "Dans une notification adressée à ses clients, l’enseigne E. Leclerc a identifié un accès frauduleux à une base de données contenant les informations …",
+      "publishedAt": "2026-12-19T15:01:56.000Z",
+      "summary": "Les données bancaires et les numéros de documents d'identité n'ont en revanche pas été compromis. La compagnie, qui n'a pas précisé le nombre de …",
       "type": "NEWS",
       "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/capital.fr/3b2b312a8b3a03a58b77283d0dbfdb0a3ccfe16b/_xlarge.jpeg"
-    },
-    {
-      "id": "33983d660aa4ea9192b9cb0d8608dff8d98c0d4a",
-      "title": "L'intrusion a permis de recueillir des adresses mails, numéros de téléphone et mots de passe: la Renfe, compagnie ferroviaire publique espagnole, a été la cible d'une cyberattaque",
-      "url": "https://www.bfmtv.com/economie/entreprises/transports/l-intrusion-a-permis-de-recueillir-des-adresses-mails-numeros-de-telephone-et-mots-de-passe-la-renfe-compagnie-ferroviaire-publique-espagnole-a-ete-la-cible-d-une-cyberattaque_AD-202612190258.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-19T14:19:36.000Z",
-      "summary": "La compagnie ferroviaire publique espagnole, la Renfe, a annoncé ce samedi 19 décembre avoir été la cible d'une cyberattaque ayant compromis …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/LqH_a-lgCp7vlFP8VP4pJNpNlS0=/0x107:2048x1259/2048x0/images/Renfe-1933199.jpg"
+      "imageUrl": "https://mediasp.twassets.cloud/LL/2026/12/20261219170203198_9bcb2fd5e5.jpg"
     },
     {
       "id": "6b52a81d9a103bde992c62fc763dbb0d2b4e40d8",
@@ -318,17 +417,6 @@
       "imageUrl": "https://img.20mn.fr/dP-iUW97SqubwYe8qUoGoSk/1444x920_5-septembre-2025-paris-france-france-cette-photographie-montre-des-billets-en-euros-un-billet-de-50-euros-et-des-billets-de-5-euros-le-5-septembre-2025-a-paris-en-france-image-de-credit-matthieu-mirville-zuma-press-wire-sipa60055426-000003-zeus-2509051552"
     },
     {
-      "id": "365afdee1e1232ffafbfcbc8da2123f8cd8645f6",
-      "title": "E.Leclerc victime d’une cyberattaque touchant les données personnelles des clients détenteurs d’une carte de fidélité",
-      "url": "https://www.ouest-france.fr/societe/cyberattaque/e-leclerc-victime-dune-cyberattaque-touchant-les-donnees-personnelles-des-clients-detenteurs-dune-carte-de-fidelite-831c8090-fba1-11f1-a606-fb5dc38b9a4b?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-19T12:51:45.000Z",
-      "summary": "Le leader français de la grande distribution E.Leclerc confirme dans un mail une nouvelle cyberattaque concernant les données personnelles de ses …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/ouest-france.fr/b0ede8fb495ed1c56e880e38401939adaeca80b4/_xlarge.jpeg"
-    },
-    {
       "id": "c0951061a8232931612c7177d7752610a4b286ca",
       "title": "Auchan et Waltio : la vengeance d’un pirate informatique",
       "url": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
@@ -360,17 +448,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://www.zataz.com/wp-content/uploads/La-boite-mystere-sous-le-sapin.jpg"
-    },
-    {
-      "id": "487cc26f1418258454c40846ce7151f5688740e6",
-      "title": "Cyberattaque chez bpost à quelques jours de Noël: plusieurs services en ligne paralysés",
-      "url": "https://www.7sur7.be/belgique/cyberattaque-chez-bpost-a-quelques-jours-de-noel-plusieurs-services-en-ligne-paralyses~abeac3ee/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-19T12:26:51.000Z",
-      "summary": "Bpost a été victime d’une cyberattaque qui perturbait plusieurs de ses services en ligne samedi, a confirmé un porte-parole de l’entreprise. De …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/7sur7.be/8663594b9ab72276d2ebfdc9c8d03615d83ce5cb/_xlarge.jpeg"
     },
     {
       "id": "db3c4902c9e9b249dc97ace01d62f0d368fd9de1",
@@ -406,17 +483,6 @@
       "imageUrl": "https://www.zataz.com/wp-content/uploads/Manif_reseau.jpg"
     },
     {
-      "id": "024d5ca05d01a227169190f59894ab226fa8dc76",
-      "title": "Faux CAPTCHA, fausses visioconférences et vrais malwares : les pirates ont redoublé d’ingéniosité sur Mac en 2026",
-      "url": "https://www.macg.co/mac/2026/12/faux-captcha-fausses-visioconferences-et-vrais-malwares-les-pirates-ont-redouble-dingeniosite-sur-mac-en-2026-313223?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-19T09:50:00.000Z",
-      "summary": "Jusqu’où seriez-vous prêt à aller pour prouver que vous n’êtes pas un robot ? Si vous avez probablement déjà passé quelques minutes à identifier des …",
-      "type": "NEWS",
-      "severity": "Élevée",
-      "imageUrl": "https://cdn.mgig.fr/2026/12/mga-8340549f-w1500.jpg"
-    },
-    {
       "id": "0e43c05243300672d255c96947f77ab9ffc541a4",
       "title": "« Il est temps que j’écrive quelque chose de compréhensible » : visé par un appel au boycott, le mathématicien d’Anthropic qui a démontré l’hypothèse de Riemann s’excuse",
       "url": "https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html?amp%3Butm_source=flipboard&amp%3Butm_content=directlink&amp%3Butm_campaign=2404869",
@@ -426,17 +492,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/2-26.png?resize=1600%2C900&amp%3Bkey=dd3373e2"
-    },
-    {
-      "id": "bca697e5f2f8c8ca7ee7f7b829d46afce960deb2",
-      "title": "Cyberattaque chez Cdiscount : des mots de passe de clients ont pu être volés",
-      "url": "https://www.journaldugeek.com/2026/12/19/cyberattaque-chez-cdiscount-des-mots-de-passe-de-clients-ont-pu-etre-voles/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-19T08:03:05.000Z",
-      "summary": "Cdiscount a prévenu des clients le 15 décembre que son site avait été visé par une cyberattaque. Leurs noms, adresses, dates de naissance et mots de …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/journaldugeek.com/32e7cfde451eacd48ec065bd837d90ceb25739a9/_xlarge.jpeg"
     },
     {
       "id": "86cbe6bb442d092a2e946c365d823c9221d6744e",
@@ -494,17 +549,6 @@
       "imageUrl": "https://ic-cdn.flipboard.com/ouest-france.fr/76c71a49846651740afc561739d86f150901b33e/_xlarge.jpeg"
     },
     {
-      "id": "60a5330a48de9288b95662e436bd10355dbd2f9e",
-      "title": "Cyberattaques en série : mobilisation générale avant Noël 📆 L'HEBDO",
-      "url": "https://podmust.com/episode/?podcast=monde-numerique&amp%3Bepis=Q3liZXJhdHRhcXVlcyBlbiBzw6lyaWXCoDogbW9iaWxpc2F0aW9uIGfDqW7DqXJhbGUgYXZhbnQgTm%2FDq2wg8J+ThsKgTCdIRUJETw%3D%3D",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-19T05:30:00.000Z",
-      "summary": "Un épisode du podcast Monde numérique. Cette semaine : multiplication des cyberattaques à la veille de Noël / Les pouvoirs bluffants de GPT-6.3 Astra …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://static.audiomeans.fr/img/episode/17426d02-4923-49ec-9377-16e89b8a9c6d.jpg"
-    },
-    {
       "id": "cfa575caa697640d3c3496119e2e00c1a76ff8a1",
       "title": "Banc d’essai: un kit de survie à 230 $ qui ne répond pas à tous les besoins",
       "url": "https://www.tvanouvelles.ca/2026/12/19/banc-dessai-un-kit-de-survie-a-230--qui-ne-repond-pas-a-tous-les-besoins?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
@@ -514,17 +558,6 @@
       "type": "CVE",
       "severity": "Critique",
       "imageUrl": "https://m1.quebecormedia.com/emp/emp/530506_29973923683160-5b54-4faa-8c86-27fa5e1d4c75_ORIGINAL.jpg?impolicy=crop-resize&amp%3Bx=0&amp%3By=76&amp%3Bw=5712&amp%3Bh=3216&amp%3Bwidth=1200"
-    },
-    {
-      "id": "ec720aae71becc7a3cf81ceb5388a4878ceadfde",
-      "title": "Attaques informatiques en série : voici la liste des entreprises et sites gouvernementaux touchés récemment",
-      "url": "https://www.journaldemontreal.com/2026/12/19/attaques-informatiques-en-serie--voici-la-liste-des-entreprises-et-sites-gouvernementaux-touchees-recemment?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-19T05:00:00.000Z",
-      "summary": "Une vague de cyberattaques contre les entreprises et les organismes publics du Québec a débuté il y a environ un mois. Le gouvernement fédéral a même …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://m1.quebecormedia.com/emp/emp/527800_299561eea13d63-f722-4edb-ae52-c8a63de6fcc0_ORIGINAL.jpg?impolicy=crop-resize&amp%3Bx=127&amp%3By=0&amp%3Bw=5761&amp%3Bh=3242&amp%3Bwidth=1200"
     },
     {
       "id": "5af1e6ec2b8c745f57c33d18c9dea9cc0d22c842",
@@ -549,83 +582,6 @@
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg"
     },
     {
-      "id": "55c80ad9e0674a2e203536365406ca8f6835693d",
-      "title": "Progress MOVEit Transfer - CVE-2026-125649",
-      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/progress-moveit-transfer-cve-2026-125649-2026-12-18-0",
-      "source": "Cyberveille Santé",
-      "publishedAt": "2026-12-18T17:41:11.000Z",
-      "summary": "&lt;p&gt;&lt;span style=\"font-family:\" times new&gt;Il s'agit d'une vulnérabilité de &lt;strong&gt;type cross-site scripting&lt;/strong&gt; &amp;nbsp;réfléchi dans Progress MOVEit ",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "2fbbd165111390cc47a6888a613f33aa2c64cf51",
-      "title": "Cisco Secure Firewall ASA et FTD - CVE-2026-131524",
-      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/cisco-secure-firewall-asa-et-ftd-cve-2026-131524-2026-12-18-0",
-      "source": "Cyberveille Santé",
-      "publishedAt": "2026-12-18T17:19:14.000Z",
-      "summary": "&lt;p&gt;&lt;span style=\"font-family:\" times new&gt;Il s'agit d'un débordement de tampon dans le tas, dans &lt;strong&gt;le serveur web VPN de Cisco Secure Firewall ASA et FTD, &lt",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "28726d7bb3a452cabdb6388602b548acbf859d7f",
-      "title": "Microsoft Windows Admin Center - CVE-2026-145711",
-      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/microsoft-windows-admin-center-cve-2026-145711-2026-12-18",
-      "source": "Cyberveille Santé",
-      "publishedAt": "2026-12-18T16:35:11.000Z",
-      "summary": "&lt;p&gt;&lt;span style=\"font-family:\" times new&gt;Il s'agit d'une vulnérabilité &lt;strong&gt;de traversée de répertoire relative dans Windows Admin Center, &lt;/strong&gt;un att",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "9aeeacd3dd416ddb474adb4df1675788e97e4c17",
-      "title": "Où sont vos enfants et vos parents qui vivent seuls ? Un expert en cybersécurité a créé une appli simple à utiliser pour les géolocaliser",
-      "url": "https://www.ouest-france.fr/societe/ou-sont-vos-enfants-et-vos-parents-qui-vivent-seuls-un-expert-en-cybersecurite-a-cree-une-appli-simple-a-utiliser-pour-les-geolocaliser-78db6e48-fafc-11f1-9174-017bc1fb2c8f?amp%3Butm_medium=fluxrss&amp%3Butm_campaign=banquedecontenu",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-18T16:14:40.000Z",
-      "summary": "Soufyane Bouguelmouna a créé une application en novembre permettant de géolocaliser les membres de sa famille. Pour se démarquer de la concurrence, …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/ouest-france.fr/2c017464dc50261d320f2dcbab5405d6d75464c7/_xlarge.jpeg"
-    },
-    {
-      "id": "5bff4ca8c0da43cfa08ecda2f7c8662042677739",
-      "title": "Oracle Database Server - CVE-2026-127507",
-      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/oracle-database-server-cve-2026-127507-2026-12-18-0",
-      "source": "Cyberveille Santé",
-      "publishedAt": "2026-12-18T16:07:11.000Z",
-      "summary": "&lt;p&gt;&lt;span style=\"font-family:\" times new&gt;Il s'agit d'une vulnérabilité dans&lt;strong&gt; le composant XML Database d'Oracle Database Server,&lt;/strong&gt; corrigée dan",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "35077c5b5ce771683efaee3c7791e6f0bf7288d4",
-      "title": "Booking.com : alerte sur les données d’identité",
-      "url": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
-      "source": "Zataz",
-      "publishedAt": "2026-12-18T15:25:28.000Z",
-      "summary": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en pr",
-      "type": "LEAK",
-      "severity": "Info",
-      "imageUrl": "https://www.zataz.com/wp-content/uploads/fuite_booking.jpg"
-    },
-    {
-      "id": "07b883d83d4feb3248d908f0e3d7b6e167c26570",
-      "title": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
-      "url": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
-      "source": "Zataz",
-      "publishedAt": "2026-12-18T15:10:38.000Z",
-      "summary": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies. Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://www.zataz.com/wp-content/uploads/Ledger_fraude.jpg"
-    },
-    {
       "id": "67907a184e42bbf05e9c2c93c654c5783a6e26ff",
       "title": "Passeports, cartes d’identité et selfies, ce nouveau piratage chez Booking.com va vous donner des sueurs froides",
       "url": "https://www.journaldugeek.com/2026/12/18/passeports-cartes-didentite-et-selfies-ce-nouveau-piratage-chez-booking-com-va-vous-donner-des-sueurs-froides/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
@@ -646,17 +602,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://cdn.unitycms.io/images/86Ad6oF-KehBZ12YAHRMVo.jpg?op=ocroped&amp%3Bval=1200%2C600%2C1000%2C809%2C96%2C0&amp%3Bsum=pJ9j0es32gM"
-    },
-    {
-      "id": "718ad5a327fbb068279582a623daacdf3a4fe634",
-      "title": "Paiement en ligne : cloisonner pour mieux se protéger",
-      "url": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
-      "source": "Zataz",
-      "publishedAt": "2026-12-18T13:31:00.000Z",
-      "summary": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://www.zataz.com/wp-content/uploads/bureau-travail.png"
     },
     {
       "id": "7b78028098e493049914681af613d0dc7869114c",
@@ -734,17 +679,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://cdn-static.boursier.com/illustrations/photos/l_cybersecurite-banques.jpg"
-    },
-    {
-      "id": "fc75b854b39cde6c62a8f2631dc0931c8ebb9308",
-      "title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
-      "url": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
-      "source": "Zataz",
-      "publishedAt": "2026-12-18T10:06:09.000Z",
-      "summary": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents e",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://www.zataz.com/wp-content/uploads/Corneille_majin.jpg"
     },
     {
       "id": "c3ff833e6edcea621969be302f02920d60c96ef5",
@@ -877,28 +811,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg"
-    },
-    {
-      "id": "4a8dd37604bd94fbe2227c6548ab64defacd2d31",
-      "title": "Piratage confirmé sur une app du Crédit Agricole : les données concernées sont les noms, prénoms, adresses email, IBAN, soldes des comptes et historiques de transactions",
-      "url": "https://www.presse-citron.net/piratage-confirme-sur-une-app-du-credit-agricole/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-17T18:36:32.000Z",
-      "summary": "Crédit Agricole confirme un piratage qui a visé son application Linxo. Des données personnelles et sensibles d'utilisateurs ont été volées.",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/presse-citron.net/4dae15d0ff62cbfc861314a945944ca5fb494984/_large.jpeg"
-    },
-    {
-      "id": "b9099cb1e383880a3bdee371609ca80caf281abf",
-      "title": "PHP - CVE-2026-128988",
-      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/php-cve-2026-128988-2026-12-17",
-      "source": "Cyberveille Santé",
-      "publishedAt": "2026-12-17T18:10:46.000Z",
-      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité d'&lt;strong&gt;injection de commandes système&lt;/strong&gt; dans les fonctions d'échappement shell de PHP : escapeshellcmd(), escapeshellar",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
     },
     {
       "id": "ded0a66b9cbc7240e9fc058ec4528e8e809f27a1",
@@ -2274,6 +2186,94 @@
       "type": "CVE",
       "severity": "Critique",
       "imageUrl": "https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-awstoys.png"
+    },
+    {
+      "id": "4c1f5d2a115a2675bddef0add630565326a12aa0",
+      "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+      "source": "CERT-FR",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "[Mise à jour du 17 décembre 2026] Microsoft confirme la présence d'un vers informatique exploitant la vulnérabilité CVE-2026-142748 (NemesIIS) [4]. Ce dernier scannant d'autres mac",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
+      "id": "580eb027da9dd6cebec4163f6cc29ab1e69f7d96",
+      "title": "\"Nous ne reviendrons jamais au chiffrement pré-quantique\" : pourquoi les VPN accélèrent-ils sur le chiffrement post-quantique ? — Frandroid",
+      "url": "https://www.frandroid.com/services/vpn/3354741_nous-ne-reviendrons-jamais-au-chiffrement-pre-quantique-pourquoi-les-vpn-accelerent-ils-sur-le-chiffrement-post-quantique?amp%3Butm_content=topic%2Ffr-intelligenceartificielle",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-07T10:08:03.000Z",
+      "summary": "Après IPVanish, NordVPN a annoncé le jeudi 3 décembre qu’il allait activer par défaut son chiffrement post-quantique pour tous ses utilisateurs. Une …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/frandroid.com/700960a2f13cd1a7b5ea48afd2d09efb40820849/_xlarge.jpeg"
+    },
+    {
+      "id": "32f6856c941e8676350a710b6bb8e3f3a11330d2",
+      "title": "Post-quantique : la menace n'était pas celle qu'on attendait",
+      "url": "https://www.journaldunet.com/intelligence-artificielle/1559855-post-quantique-la-menace-n-etait-pas-celle-qu-on-attendait/?amp%3Butm_content=topic%2Ffr-cryptographie",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-07T09:46:08.000Z",
+      "summary": "L'IA découvre des failles dans la cryptographie post-quantique. La NSA presse, l'Europe agit : l'agilité cryptographique devient cruciale. En une …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/journaldunet.com/2e65dd2541998c680d83136349b282b50214c08d/_xlarge.jpeg"
+    },
+    {
+      "id": "e824c1c3d24009cbaf29575fba4a350aea3637d5",
+      "title": "DoorDash (2026) - 273,905,108 breached accounts",
+      "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+      "source": "Have I Been Pwned",
+      "publishedAt": "2026-12-07T06:46:10.000Z",
+      "summary": "In November 2026, &lt;a href=\"https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/\" target=\"_blank\" rel=\"noopener\"&gt;Doo",
+      "type": "LEAK",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
+      "id": "39af65b74367e8a046bbcaa93baeccda341523c4",
+      "title": "LifeStance - 1,683,676 breached accounts",
+      "url": "https://haveibeenpwned.com/Breach/LifeStance",
+      "source": "Have I Been Pwned",
+      "publishedAt": "2026-12-02T20:04:17.000Z",
+      "summary": "In December 2026, &lt;a href=\"https://cybernews.com/security/lifestance-data-leak-claims/\" target=\"_blank\" rel=\"noopener\"&gt;the Redwire ransomware group published data they claime",
+      "type": "LEAK",
+      "severity": "Critique",
+      "imageUrl": null
+    },
+    {
+      "id": "8057fb5f90b8bca44eec54900e9392481cae726d",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "Krebs on Security",
+      "publishedAt": "2026-12-02T15:17:48.000Z",
+      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net tha",
+      "type": "LEAK",
+      "severity": "Élevée",
+      "imageUrl": "https://krebsonsecurity.com/wp-content/uploads/2026/12/idcheckvendorletter.png"
+    },
+    {
+      "id": "5111c90a48b904561da9d8f4c976eafad0b6c8fb",
+      "title": "BreachForums (2026) - 711,462 breached accounts",
+      "url": "https://haveibeenpwned.com/Breach/BreachForums2026",
+      "source": "Have I Been Pwned",
+      "publishedAt": "2026-12-02T06:50:23.000Z",
+      "summary": "In December 2026, &lt;a href=\"https://x.com/darkwebinformer/status/2127793739280076808\" target=\"_blank\" rel=\"noopener\"&gt;a recent incarnation of the BreachForums hacking forum was",
+      "type": "LEAK",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
+      "id": "2e8c037a2a21b34876dd1d81fc9120221436bcc0",
+      "title": "ARTE - 576,724 breached accounts",
+      "url": "https://haveibeenpwned.com/Breach/ARTE",
+      "source": "Have I Been Pwned",
+      "publishedAt": "2026-12-02T05:03:09.000Z",
+      "summary": "In November 2026, &lt;a href=\"https://frenchbreaches.com/alertes/arte-tv-fuite-donnees-membres-inscrits-emails-comptes-mwci00v7k0eq5jt966i\" target=\"_blank\" rel=\"noopener\"&gt;data f",
+      "type": "LEAK",
+      "severity": "Élevée",
+      "imageUrl": null
     }
   ]
 }
