@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:00:31.637Z",
+  "generatedAt": "2026-12-26T12:37:15.261Z",
   "sources": [
     {
       "name": "CERT-FR",
@@ -17,7 +17,7 @@
       "name": "Cyberveille Santé",
       "url": "https://cyberveille.esante.gouv.fr/alertes-et-vulnerabilites/rss.xml",
       "status": "ok",
-      "items": 0
+      "items": 10
     },
     {
       "name": "Exploit-DB",
@@ -76,6 +76,72 @@
   ],
   "items": [
     {
+      "id": "85ee6a7fc0398e097216de15425bf14e71f38d8c",
+      "title": "Cyberattaque : la ville de La Ciotat victime d’un piratage, son site Internet inaccessible après le vol de milliers de données personnelles",
+      "url": "https://www.leparisien.fr/high-tech/cyberattaque-la-ville-de-la-ciotat-victime-dun-piratage-son-site-internet-inaccessible-apres-le-vol-de-milliers-de-donnees-personnelles-26-12-2026-AF54SWRJPBCJZERM4FCQOXLCSY.php?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-26T11:33:05.000Z",
+      "summary": "Le site officiel de la ville a été piraté ce vendredi. « Nos services sont pleinement mobilisés pour établir un diagnostic précis et résoudre le …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://www.leparisien.fr/resizer/ITNgqSUSlGiKWEgkZVKHrbSc8Es=/1600x900/filters:strip_icc()/cloudfront-eu-central-1.images.arcpublishing.com/leparisien/CJH6EX6SR5DS7MJHE4Z4HOHADU.jpg"
+    },
+    {
+      "id": "b0291c0deda98857d6110c0e529fadeb7e2ac0a9",
+      "title": "Cyberattaque de Suez : approvisionnement en eau potable sauvé dans l'agglo de Brive, la question du vol de données en suspens",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/correze/brive/cyberattaque-de-suez-approvisionnement-en-eau-potable-sauve-dans-l-agglo-de-brive-la-question-du-vol-de-donnees-en-suspens-3471749.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-26T11:31:49.000Z",
+      "summary": "Le site et l'application \"Tout sur mon eau\" restent inaccessibles après la cyberattaque ayant visé Suez, jeudi 24 décembre. Plusieurs collectivités …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/franceinfo.fr/78ad45f2f86d0c68d2de0ab51eaa95b290bd2ca7/_large.jpeg"
+    },
+    {
+      "id": "7fa0bdd8e6d8bb9b2fa3b49521525ce359d491ee",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-26T08:47:44.000Z",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited ",
+      "type": "LEAK",
+      "severity": "Élevée",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg"
+    },
+    {
+      "id": "82b60b907ecb93a96002bde073a9944233ae0da9",
+      "title": "\"Tout appareil connecté à internet peut servir à une attaque\", alerte l'Agence européenne de cybersécurité",
+      "url": "https://www.radiofrance.fr/franceculture/tout-appareil-connecte-a-internet-peut-servir-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-8189833?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-26T08:09:17.000Z",
+      "summary": "Favorisées par l'IA, les cyberattaques sont massives et quotidiennes en cette fin d'année. Cheffe du département \"Résilience des systèmes critiques\" …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/radiofrance.fr/53fd7315aee7e65700a59c75e99ad84b18a4fe22/_xlarge.webp"
+    },
+    {
+      "id": "482d7a4fd0e93f94bb88ef1e646611fbf866a95d",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-26T06:46:11.000Z",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that",
+      "type": "NEWS",
+      "severity": "Moyenne",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png"
+    },
+    {
+      "id": "5962f6f1d0462f4061d3f3c6cbfcf078dfda4f4c",
+      "title": "WhatsApp blinde ses messages contre les futurs ordinateurs quantiques",
+      "url": "https://android-mt.ouest-france.fr/news/whatsapp-blinde-ses-messages-contre-les-futurs-ordinateurs-quantiques/237288/?amp%3Butm_content=topic%2Ffr-cryptographie",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-26T06:45:00.000Z",
+      "summary": "WhatsApp renforce le chiffrement de bout en bout de ses messages pour qu’il tienne face aux futurs ordinateurs quantiques. WABetaInfo a repéré la …",
+      "type": "CVE",
+      "severity": "Critique",
+      "imageUrl": "https://ic-cdn.flipboard.com/ouest-france.fr/65331776de3b6ceb10db9003567abc63d7d674b4/_xlarge.jpeg"
+    },
+    {
       "id": "7b3b1e5acbb4a709ce5b4b6d6c82d5f6bfe46dfe",
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
       "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
@@ -96,6 +162,17 @@
       "type": "NEWS",
       "severity": "Moyenne",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg"
+    },
+    {
+      "id": "fcc60bc8501402d2783b24cba2bbfb2d97e1d24d",
+      "title": "Vol de données liées aux contraventions : un pirate informatique a revendiqué son vol et publie un échantillon",
+      "url": "https://www.ouest-france.fr/societe/cyberattaque/vol-de-donnees-liees-aux-contraventions-un-pirate-informatique-a-revendique-son-vol-et-publie-un-echantillon-9a7eaf70-0064-11f2-8655-5e6c9321deed?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-25T18:02:32.000Z",
+      "summary": "Le site de télépaiement des amendes a été la cible d’une cyberattaque : 2,7 millions de données auraient été volées par un pirate qui a revendiqué …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/ouest-france.fr/77976cfa26b269dc3538fac56fbe8d91923404a4/_xlarge.jpeg"
     },
     {
       "id": "46a86786d3168d1094d204e747678aec9977110c",
@@ -186,15 +263,15 @@
       "imageUrl": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/22/db05a18db6c18c6eddfc7af29cbeb59c4eced1e80bec1a41495b6df7fc02d1e4.jpg"
     },
     {
-      "id": "b3fc46019d74d7e247317f74fbf5e43325f95ae7",
-      "title": "« Le parti entier est à nu » : le MR, principal parti libéral de Belgique, victime d’une importante fuite de données",
-      "url": "https://www.lavoixdunord.fr/1766792/article/2026-12-25/le-parti-entier-est-nu-le-mr-principal-parti-liberal-de-belgique-victime-d-une?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "id": "a94b2a50132060d42a347b184391ce47413826e3",
+      "title": "France : Près de 3 millions de contraventions piratées sur la plateforme de paiement",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-france-pr%C3%A8s-de-3-millions-de-contraventions-pirat%C3%A9e-sur-la-plateforme-de-paiement?amp%3Butm_content=topic%2Ffr-actualit%C3%A9s",
       "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-25T13:42:00.000Z",
-      "summary": "Une cyberattaque a visé vendredi le Mouvement Réformateur en Belgique. Des données d’adhérents, d’élus et de clients du principal parti libéral …",
-      "type": "LEAK",
+      "publishedAt": "2026-12-25T13:34:32.000Z",
+      "summary": "Les cyberattaques sont désormais quotidiennes en France. Un nouveau piratage a ciblé un service de l'État ce vendredi : celui du paiement des amendes. Les données de près de 3 mill",
+      "type": "NEWS",
       "severity": "Info",
-      "imageUrl": "https://lvdneng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/12/25/node_1766792/70345083/public/2026/12/25/121725127.jpeg?itok=JAzZcAg71798206164"
+      "imageUrl": "https://s.france24.com/media/display/6bb9b480-0066-11f2-86d9-c96e65c7c051/w:1280/p:16x9/FR-20261225-131110-131230-CS.jpg"
     },
     {
       "id": "ebf06811bc2738fe65eccb218f45111882f76fbf",
@@ -219,15 +296,15 @@
       "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/5163083009ada58cbe961b561eb5fc8b73427097-3014x1454.png?auto=format&amp%3Bfit=crop&amp%3Bcrop=focalpoint&amp%3Bw=1200&amp%3Bh=675&amp%3Bq=75"
     },
     {
-      "id": "432b7562005ed7ee129eea188be7aba332c036b0",
-      "title": "Vous avez une amende à payer ? Le site officiel est suspendu après un soupçon de piratage, comment la régler",
-      "url": "https://www.capital.fr/economie-politique/vous-avez-une-amende-a-payer-le-site-officiel-est-suspendu-apres-un-soupcon-de-piratage-comment-la-regler-1532888?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "id": "0d8e95d6f984193c62f9479d8170e3f2f41f8164",
+      "title": "“La prochaine fois, vous réfléchirez deux fois avant de voter MR”: le parti victime d’une cyberattaque",
+      "url": "https://www.7sur7.be/belgique/la-prochaine-fois-vous-reflechirez-deux-fois-avant-de-voter-mr-le-parti-victime-dune-cyberattaque~aa69e000/?amp%3Butm_content=topic%2Ffr-technologie",
       "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-25T10:43:33.000Z",
-      "summary": "Une nouvelle cyberattaque aurait atteint un service de l’État. Cette fois la plateforme amendes.gouv, suspendue après des soupçons de fuites de …",
-      "type": "LEAK",
+      "publishedAt": "2026-12-25T10:50:18.000Z",
+      "summary": "Georges-Louis Bouchez (MR) Mise à jour Des pirates informatiques ont envoyé un message depuis une adresse e-mail officielle du MR à des membres, des …",
+      "type": "NEWS",
       "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/capital.fr/25af4e3414bbd65cb0d60041c62f17a48945303e/_xlarge.jpeg"
+      "imageUrl": "https://ic-cdn.flipboard.com/7sur7.be/21364215f85eb0491ef2be29079662a3cec74278/_xlarge.jpeg"
     },
     {
       "id": "06d419e6537b476f1caa0f120266b88d57680870",
@@ -241,17 +318,6 @@
       "imageUrl": "https://ic-cdn.flipboard.com/science-et-vie.com/c49101a9a8784746ce386b597e8542cd53c69c79/_xlarge.jpeg"
     },
     {
-      "id": "b0130aae18fd6080569d85fc9d6f698b3e787c61",
-      "title": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-25T10:17:27.000Z",
-      "summary": "Emmanuel Macron a demandé jeudi au président iranien Massoud Pezeshkian de faire \"cesser\" les \"actions hostiles\" contre la France, Paris ayant accusé notamment l'Iran d'être à l'or",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://s.france24.com/media/display/13d1ac88-004c-11f2-a2fd-b345180e84f4/w:1280/p:16x9/2026-12-19T102535Z-277191882-RC2WAPA9S7OT-RTRMADP-3-IRAN-CRISIS.jpg"
-    },
-    {
       "id": "58fdcdc2d407ff39afae4e806fce29c0b1e36e41",
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
       "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
@@ -261,17 +327,6 @@
       "type": "NEWS",
       "severity": "Élevée",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg"
-    },
-    {
-      "id": "5efedc352201177c0ce5b6f12a7b262038adcdd2",
-      "title": "12,5 millions de numéros de Sécurité sociale issus du piratage d'Almerys seraient en téléchargement gratuit sur un forum de pirates",
-      "url": "https://www.clubic.com/actualite-645757-almerys-12-5-millions-numeros-securite-sociale-telechargement-gratuit.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-25T10:00:00.000Z",
-      "summary": "Un fichier de 32 millions de lignes, très probablement volé en mai chez Almerys, est en accès libre depuis jeudi sur un forum cybercriminel. Ce …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/clubic.com/7b00ef887b7359f9ceb2f2486578529b499cc14c/_xlarge.jpeg"
     },
     {
       "id": "3ebf3b9567d9b54166ed89ba6cacbad915b99b90",
@@ -439,15 +494,15 @@
       "imageUrl": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/cles-de-securite-yubikey-limitees.webp"
     },
     {
-      "id": "f31798dec882dd0dc40007bec253a880b7f82681",
-      "title": "Amendes.gouv.fr : le paiement en ligne suspendu après une revendication de piratage, le ministère de l’Intérieur lance des investigations",
-      "url": "https://www.leparisien.fr/economie/amendesgouvfr-le-paiement-en-ligne-suspendu-apres-une-revendication-de-piratage-le-ministere-de-linterieur-lance-des-investigations-24-12-2026-BX5NFRV6LBAN3EG4DB7NQX6OBQ.php?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "id": "07dbd13353cdad96cea076750b938057b9c5c748",
+      "title": "France: un système de messagerie du ministère de l'Intérieur visé par une cyberattaque",
+      "url": "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque?amp%3Butm_content=topic%2Ffr-technologie",
       "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-24T21:02:40.000Z",
-      "summary": "Un pirate affirme avoir dérobé les données du portail de paiement des contraventions. D’après FrenchBreaches, plus de 2,7 millions d’amendes et des …",
-      "type": "LEAK",
-      "severity": "Élevée",
-      "imageUrl": "https://www.leparisien.fr/resizer/QZ-7IVf_iF35R_BPUwdSxxhF2uE=/1600x900/filters:strip_icc()/cloudfront-eu-central-1.images.arcpublishing.com/leparisien/SKCADLSYOBFMRCLSBYLIJOZN5E.jpg"
+      "publishedAt": "2026-12-24T22:37:18.000Z",
+      "summary": "Les autorités ont annoncé, jeudi 24 décembre 2026, l'ouverture d'une enquête à la suite d'une cyberattaque visant la messagerie des agents administratifs du ministère français de l",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/rfi.fr/ed622d86b4ac78c504622ddde275df47e782d5b4/_xlarge.jpeg"
     },
     {
       "id": "6949290b12e815f8ec539430abeefb48bf31c897",
@@ -527,17 +582,6 @@
       "imageUrl": "https://www.zataz.com/wp-content/uploads/amendes_antai_angel.jpg"
     },
     {
-      "id": "9696904152ae98cad3a2be8f579ebf50dcecfaa7",
-      "title": "Amendes.gouv.fr : un cadeau de Noël pour les arnaqueurs, 2,7 millions d'amendes françaises publiées sur un forum pirate — Frandroid",
-      "url": "https://www.frandroid.com/culture-tech/securite-applications/3377575_un-cadeau-de-noel-pour-les-escrocs-27-millions-damendes-francaises-et-des-donnees-bancaires-publiees-sur-un-forum-pirate?amp%3Butm_content=topic%2Ffr-technologie",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-24T15:28:59.000Z",
-      "summary": "Un pirate affirme avoir volé la base d’Amendes.gouv.fr, le site officiel de paiement des contraventions, et l’a publiée ce jeudi 24 décembre 2026. …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/image-298.png?resize=1600%2C900&amp%3Bkey=fd73487c"
-    },
-    {
       "id": "8088fa87badbe4c50b1cf24bef7c9816b281287d",
       "title": "Xerox, HP, Kodak… Face aux cyberattaques dopées à l'IA, l'inattendu retour en grâce du papier",
       "url": "https://www.lesechos.fr/tech-medias/hightech/xerox-hp-kodak-face-aux-cyberattaques-dopees-a-lia-linattendu-retour-en-grace-du-papier-2269443?amp%3Butm_content=topic%2Ffr-technologie",
@@ -593,15 +637,37 @@
       "imageUrl": "https://ic-cdn.flipboard.com/24matins.fr/0234b7657baaab8a3f27bb7cc12461f50a67621b/_xlarge.webp"
     },
     {
-      "id": "c895756dd94a7305789a68b301227a40fb2e0d9b",
-      "title": "Cyberattaque chez Cegid : des milliers d’entreprises confrontées à des problèmes de paiement",
-      "url": "https://www.01net.com/actualites/cyberattaque-chez-cegid-des-milliers-dentreprises-confrontees-a-des-problemes-de-paiement.html?amp%3Butm_content=topic%2Ffr-%C3%A9conomie",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-24T12:00:14.000Z",
-      "summary": "Des entreprises avaient simplement relié leur compte Qonto à leur comptabilité. Le lyonnais Cegid, qui leur sert de passerelle, s’est fait pirater, …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/01net.com/638ee54d9e17befb059555db2294f74339306733/_xlarge.jpeg"
+      "id": "b42b984830e61ac85ecad4f4e9f98ca500ee9690",
+      "title": "Red Hat OpenShift AI - CVE-2026-11599",
+      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/red-hat-openshift-ai-cve-2026-11599-2026-12-24",
+      "source": "Cyberveille Santé",
+      "publishedAt": "2026-12-24T12:51:17.000Z",
+      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité de type &lt;strong&gt;Server-Side Request Forgery (SSRF) &lt;/strong&gt;dans le composant odh-model-controller de &lt;strong&gt;Red Hat OpenS",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
+      "id": "aa0909360bbd2626b1fa7c50bc58f07a1fd0a8ca",
+      "title": "Grafana - CVE-2026-142621",
+      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/grafana-cve-2026-142621-2026-12-24",
+      "source": "Cyberveille Santé",
+      "publishedAt": "2026-12-24T10:57:38.000Z",
+      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité de type &lt;strong&gt;condition de concurrence&lt;/strong&gt; (race condition, CWE-362) dans la fonctionnalité SQL Expressions de &lt;strong&",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
+      "id": "c811218973b53218b5a17b0d2ff40d6eeb9baf52",
+      "title": "Maxun - CVE-2026-156298",
+      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/maxun-cve-2026-156298-2026-12-24",
+      "source": "Cyberveille Santé",
+      "publishedAt": "2026-12-24T10:34:51.000Z",
+      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité d'absence d'authentification dans le service de navigateur de &lt;strong&gt;Maxun&lt;/strong&gt;, implémenté dans le fichier &lt;strong&gt;br",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
     },
     {
       "id": "25b610d3369f674dc304776005d6434a8eaaf271",
@@ -703,6 +769,39 @@
       "imageUrl": null
     },
     {
+      "id": "3af2a21bb853edcf6593a0328a8aa64c37d6af28",
+      "title": "Samba - CVE-2026-125632",
+      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/samba-cve-2026-125632-2026-12-23",
+      "source": "Cyberveille Santé",
+      "publishedAt": "2026-12-23T17:33:42.000Z",
+      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité de divulgation de mémoire dans le service&lt;strong&gt; RPC svcctl &lt;/strong&gt;de &lt;strong&gt;Samba&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Sa",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
+      "id": "5da1bc6ef2229d34c5f45870fecc802eeb7b2c1c",
+      "title": "OpenSSL - CVE-2026-120664",
+      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/openssl-cve-2026-120664-2026-12-23",
+      "source": "Cyberveille Santé",
+      "publishedAt": "2026-12-23T17:18:15.000Z",
+      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité de complexité algorithmique excessive dans le mécanisme de validation des chaînes de certificats X.509 d'&lt;strong&gt;OpenSSL&lt;/strong&gt;",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
+      "id": "aa89596aba2347ca79b876675ab824f7ca5408e3",
+      "title": "Apache Syncope - CVE-2026-152139",
+      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/apache-syncope-cve-2026-152139-2026-12-23",
+      "source": "Cyberveille Santé",
+      "publishedAt": "2026-12-23T17:04:42.000Z",
+      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité de vérification incorrecte des jetons d'authentification dans le composant MSEntraJWTSSOProvider d'&lt;strong&gt;Apache Syncope&lt;/strong&gt",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
       "id": "3b6c49c781283780f4f1cf960c40a1abaa4b70e7",
       "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
       "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
@@ -712,6 +811,17 @@
       "type": "NEWS",
       "severity": "Élevée",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg"
+    },
+    {
+      "id": "9efc106456b69dcc79a92765577a9b4a13b273d6",
+      "title": "Evidian WAM - CVE-2026-146670",
+      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/evidian-wam-cve-2026-146670-2026-12-23",
+      "source": "Cyberveille Santé",
+      "publishedAt": "2026-12-23T16:47:40.000Z",
+      "summary": "&lt;p&gt;Il s'agit d'une vulnérabilité d'&lt;strong&gt;absence d'authentification dans l'API RES&lt;/strong&gt;T WebAu-thn/FIDO2 d'Evidian Web Access Manager.&lt;/p&gt;&lt;p&gt;&lt",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
     },
     {
       "id": "9233cf2e30938691947ae838769f055fb14cc438",
@@ -954,6 +1064,39 @@
       "type": "CVE",
       "severity": "Critique",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg"
+    },
+    {
+      "id": "a855fe9beea219aa512fbc58fa757dc69bc5708c",
+      "title": "dcm4che - CVE-2026-144471",
+      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/dcm4che-cve-2026-144471-2026-12-22",
+      "source": "Cyberveille Santé",
+      "publishedAt": "2026-12-22T14:28:06.000Z",
+      "summary": "&lt;p&gt;&lt;span style=\"font-family:\" times new&gt;Il s'agit d'une &lt;strong&gt;vulnérabilité de traversée de répertoires dans l'outil StoreSCP de dcm4che&lt;/strong&gt;. Quand a",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
+      "id": "ebd9d76c5ac0be60874482223822797aebab2f61",
+      "title": "Apple iOS et iPadOS - CVE-2026-145459",
+      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/apple-ios-et-ipados-cve-2026-145459-2026-12-22",
+      "source": "Cyberveille Santé",
+      "publishedAt": "2026-12-22T13:45:16.000Z",
+      "summary": "&lt;p&gt;&lt;span style=\"font-family:\" times new&gt;Il s'agit &lt;strong&gt;d'une vulnérabilité dans le composant MobileBackup d'iOS et d'iPadOS&lt;/strong&gt;, qui traite les base",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
+    },
+    {
+      "id": "96c60ecf3f20a106301791d815ea3d773ee83d14",
+      "title": "Apache Roller - CVE-2026-134176",
+      "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/apache-roller-cve-2026-134176-2026-12-22",
+      "source": "Cyberveille Santé",
+      "publishedAt": "2026-12-22T13:29:38.000Z",
+      "summary": "&lt;p&gt;&lt;span style=\"font-family:\" times new&gt;Il s'agit d'une vulnérabilité&lt;strong&gt; d'injection de langage d'expression &amp;nbsp;dans la page d'installation d'Apache R",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": null
     },
     {
       "id": "32431bb5bfa3c8166ce1fa867f506b1864cee2b5",
@@ -1374,17 +1517,6 @@
       "imageUrl": "https://ic-cdn.flipboard.com/zdnet.fr/d9c99bade52d7976544946f9ce250d898a29cb40/_xlarge.jpeg"
     },
     {
-      "id": "6e57228f517aa34496a532b1280c0945aa5bbfde",
-      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-21T07:27:23.000Z",
-      "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisc",
-      "type": "NEWS",
-      "severity": "Moyenne",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgqsEnUu4JBTOeYHV5xwUq3fJ8anAxhrYwWWJL3EpB3v_uCHLU8REnC6E1TX4kq3xMDdPGfpnl-n_CIIikjxvoc1L_L-aspJqmZBwZ1eUm61iY2SA98kgQsuj873VpZq9W7FN05oQFP1oJ1j2TVoYEn1eOaY66RLpg84dh4Ztz7on2HAK6dPOtXqW1udJA/s1600/northkorea-blockchain.jpg"
-    },
-    {
       "id": "ba9155d74e8ae712b1427d9a6f85a3d1a30dc3d7",
       "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
@@ -1460,17 +1592,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/2-26.png?resize=1600%2C900&amp%3Bkey=dd3373e2"
-    },
-    {
-      "id": "9f819c194794c91f52b3584c166e25357f00660b",
-      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-19T07:23:54.000Z",
-      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yeste",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png"
     },
     {
       "id": "1939b03f72e822350ddf71de3ff6f13f023f77cf",
@@ -2045,17 +2166,6 @@
       "imageUrl": null
     },
     {
-      "id": "eb5d6104e6e0de6501ed8eddfc474c4532de385e",
-      "title": "L’IA pourrait-elle venir à bout des protections cryptographiques les plus avancées ?",
-      "url": "https://www.journaldugeek.com/2026/12/12/lia-pourrait-elle-venir-a-bout-des-protections-cryptographiques-les-plus-avancees/?amp%3Butm_content=topic%2Ffr-cryptographie",
-      "source": "Cryptographie FR",
-      "publishedAt": "2026-12-12T14:02:33.000Z",
-      "summary": "Il n’y a pas que les futurs ordinateurs quantiques qui pourraient mettre à mal la sécurité des communications numériques. Les progrès de l'IA en …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/journaldugeek.com/4fcb35ff7aa00eb51f8292c9a2c610eb29dc1d4f/_xlarge.jpeg"
-    },
-    {
       "id": "c33d5ceb2ea46270f68eff4ab5a8b7f97aa0d183",
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
       "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
@@ -2163,116 +2273,6 @@
       "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confi",
       "type": "CVE",
       "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "c48f0232318a8a5f061a9ad5f6bf9a54b19f1280",
-      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteint",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "a5b2c53c9b0de109fecd66bd0ed2f52984962d0f",
-      "title": "Vulnérabilité dans Traefik (11 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "0c0b5b5ae4f60e6aa2b39b2e0fc1e6b4dc270c94",
-      "title": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "97f4cbd2abe584ba4546fb841ce79e9decab91e8",
-      "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "02f6a7b6991c347f257959a7739c6e76c436d671",
-      "title": "BreachForums (breached.st) - 330,428 breached accounts",
-      "url": "https://haveibeenpwned.com/Breach/BreachForumsBreachedSt",
-      "source": "Have I Been Pwned",
-      "publishedAt": "2026-12-10T22:12:44.000Z",
-      "summary": "In December 2026, &lt;a href=\"https://x.com/DailyDarkWeb/status/2129276965907497223\" target=\"_blank\" rel=\"noopener\"&gt;a data breach of the breached.st incarnation of the BreachFor",
-      "type": "LEAK",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "9ec84b270946578b68d654ad2c63db610055b874",
-      "title": "Lettres d&rsquo;information",
-      "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/lettres-d-information",
-      "source": "Cybermalveillance",
-      "publishedAt": "2026-12-09T10:00:36.000Z",
-      "summary": "Actualités, contenus et ressources thématiques pour vous sensibiliser aux risques numériques et aux bonnes pratiques associées, informations sur les cybermenaces&#8230; Retrouvez d",
-      "type": "CVE",
-      "severity": "Critique",
-      "imageUrl": null
-    },
-    {
-      "id": "f8dce6bf1c31e6a48a21e3f6fd727fa77fbc5a08",
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "source": "Krebs on Security",
-      "publishedAt": "2026-12-09T00:42:14.000Z",
-      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also ",
-      "type": "CVE",
-      "severity": "Critique",
-      "imageUrl": "https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-awstoys.png"
-    },
-    {
-      "id": "38a5a2819ee1bce30dd7bea3b46b827816a01816",
-      "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance",
-      "type": "CVE",
-      "severity": "Info",
-      "imageUrl": null
-    },
-    {
-      "id": "4c1f5d2a115a2675bddef0add630565326a12aa0",
-      "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
-      "source": "CERT-FR",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "[Mise à jour du 17 décembre 2026] Microsoft confirme la présence d'un vers informatique exploitant la vulnérabilité CVE-2026-142748 (NemesIIS) [4]. Ce dernier scannant d'autres mac",
-      "type": "CVE",
-      "severity": "Élevée",
-      "imageUrl": null
-    },
-    {
-      "id": "e824c1c3d24009cbaf29575fba4a350aea3637d5",
-      "title": "DoorDash (2026) - 273,905,108 breached accounts",
-      "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
-      "source": "Have I Been Pwned",
-      "publishedAt": "2026-12-07T06:46:10.000Z",
-      "summary": "In November 2026, &lt;a href=\"https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/\" target=\"_blank\" rel=\"noopener\"&gt;Doo",
-      "type": "LEAK",
-      "severity": "Élevée",
       "imageUrl": null
     }
   ]
