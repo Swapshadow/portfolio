@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:32:12.262Z",
+  "generatedAt": "2026-12-28T05:16:43.346Z",
   "sources": [
     {
       "name": "CERT-FR",
@@ -76,15 +76,114 @@
   ],
   "items": [
     {
-      "id": "a48bd134f117efbba28df5c8bf7cfa68caf94a39",
-      "title": "La Fédération Wallonie-Bruxelles touchée par un incident majeur de cybersécurité",
-      "url": "https://www.lesoir.be/790561/article/2026-12-27/la-federation-wallonie-bruxelles-touchee-par-un-incident-majeur-de-cybersecurite?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "id": "8edc27fb0677f712df26965f811ce87ea7edcfad",
+      "title": "Swisscom fait face à une explosion de cyberattaques",
+      "url": "https://www.radiolac.ch/actualite/suisse/swisscom-fait-face-a-une-explosion-de-cyberattaques/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
       "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-27T21:18:30.000Z",
-      "summary": "Détecté dimanche, un incident majeur de cybersécurité perturbe plusieurs infrastructures informatiques de la Fédération Wallonie-Bruxelles. Une …",
+      "publishedAt": "2026-12-28T05:11:50.000Z",
+      "summary": "Swisscom fait face à une véritable explosion des cyberattaques depuis la fin septembre, déclare son directeur général Christoph Aeschlimann dans un …",
       "type": "NEWS",
       "severity": "Info",
-      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/10/09/node_790561/33799135/public/2026/10/09/106779480.jpeg?itok=t7ujoqey1798410704"
+      "imageUrl": "https://www.radiolac.ch/wp-content/uploads/2026/12/20261228051156928-1000x600.jpg"
+    },
+    {
+      "id": "83875685b53b995a5204300289ee9125176a63f5",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-28T04:34:56.000Z",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes a",
+      "type": "LEAK",
+      "severity": "Élevée",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg"
+    },
+    {
+      "id": "3f9ccbe096e556ed776fd99bc0bdb1b0902cf4de",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-28T04:16:20.000Z",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and ",
+      "type": "CVE",
+      "severity": "Critique",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg"
+    },
+    {
+      "id": "ad7b0c916f50526ac86c71eb4cfb67396b42d341",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-28T03:49:24.000Z",
+      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher ",
+      "type": "CVE",
+      "severity": "Élevée",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg"
+    },
+    {
+      "id": "a2782628af5a10f7edaaec9d0c4e8180c1578173",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-28T03:04:29.000Z",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project war",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg"
+    },
+    {
+      "id": "45ad8514cf338421ff74a20800c9023138d9b1fe",
+      "title": "Maybank Singapour : un incident cybernétique entraîne des virements non autorisés",
+      "url": "https://fr.investing.com/news/stock-market-news/maybank-singapour--un-incident-cybernetique-entraine-des-virements-non-autorises-3746313?amp%3Butm_content=topic%2Ffr-technologie",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-28T01:18:15.000Z",
+      "summary": "Investing.com - Maybank Singapour a signalé 227.000 S$ de virements de fonds non autorisés à la suite d’un incident de cybersécurité affectant sa …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/investing.com/6306297b302b7a4c792cf91fdfdf7bcf3bf375b0/_large.jpeg"
+    },
+    {
+      "id": "b70795e4d55130d069935b440ea0a0fc8ab29823",
+      "title": "Les systèmes cloud de Samsung piratés via un fournisseur compromis",
+      "url": "https://fr.investing.com/news/stock-market-news/les-systemes-cloud-de-samsung-pirates-via-un-fournisseur-compromis-3746325?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "summary": "Investing.com - Les systèmes cloud internes de Samsung Electronics ont été compromis après que des pirates informatiques ont infiltré un fournisseur …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://ic-cdn.flipboard.com/investing.com/d74d91e3816273d95f1870ae741fc516cfe05bd9/_large.jpeg"
+    },
+    {
+      "id": "db536d43b28247f581f7deef2eae7a24865a9be7",
+      "title": "Cyberattaques qui se multiplient: comment protéger ses renseignements personnels?",
+      "url": "https://www.tvanouvelles.ca/2026/12/27/cyberattaques-qui-se-multiplient-comment-proteger-ses-renseignements-personnels?amp%3Butm_content=topic%2Ffr-technologie",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-27T23:42:44.000Z",
+      "summary": "Éconofitness, Trévi, IKEA, HelloFresh et Rogers : au cours des deux dernières semaines, plusieurs entreprises avec lesquelles les Québécois font …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://m1.quebecormedia.com/emp/emp/TVA_NOUVELLES_18H_PGMC_frame_181448ba95288-bbc8-4bed-920b-cad3169bf148_ORIGINAL.jpg?impolicy=crop-resize&amp%3Bx=0&amp%3By=0&amp%3Bw=1919&amp%3Bh=1080&amp%3Bwidth=1200"
+    },
+    {
+      "id": "6bd1a578e45b76cf8f9e668c030d37bd41f2da18",
+      "title": "La Fédération Wallonie-Bruxelles touchée par un incident majeur de cybersécurité : plusieurs services indisponibles ou perturbés",
+      "url": "https://www.dhnet.be/actu/belgique/2026/12/27/la-federation-wallonie-bruxelles-touchee-par-un-incident-majeur-de-cybersecurite-quelles-consequences-67U5CAJJDFDERM6P3HC62WQ32Q/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-27T21:15:18.000Z",
+      "summary": "Le gouvernement suit la situation avec la plus grande attention. La Fédération Wallonie-Bruxelles fait face à un incident majeur de cybersécurité, …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://www.dhnet.be/resizer/v2/YMSVP6KQABG7NEN2QWZFXKINFU.jpg?auth=8ffe2df433c7a32d008c2e8a7e0ae33f3337f67b0edd16acb3ef71b91f19f1f1&amp%3Bwidth=1200&amp%3Bheight=630&amp%3Bquality=85&amp%3Bfocal=1750%2C1167"
+    },
+    {
+      "id": "9bda70ca92a50b3d5a94f9375dc180220badd2b8",
+      "title": "« Pas sûr que nos comportements puissent vraiment les empêcher » : que faire alors que les cyberattaques se multiplient en France ?",
+      "url": "https://www.leparisien.fr/societe/pas-sur-que-nos-comportements-puissent-vraiment-les-empecher-que-faire-alors-que-les-cyberattaques-se-multiplient-en-france-27-12-2026-IOYKCXJ7HJFENDM5FPWZPZ6RDU.php?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-27T19:11:02.000Z",
+      "summary": "En France, 7e pays le plus touché au monde, le site FrenchBreaches a relevé plus de 300 fuites de données pour le seul mois de décembre 2026. Un …",
+      "type": "LEAK",
+      "severity": "Élevée",
+      "imageUrl": "https://www.leparisien.fr/resizer/xF5rErGEhGXbMjS0mv613Mu_Gnk=/1600x900/filters:strip_icc()/cloudfront-eu-central-1.images.arcpublishing.com/leparisien/4MNUBXQDEVEOHDQSXIFKKGIF6A.jpg"
     },
     {
       "id": "6346b10ed39883262787be2839b23d7681091d3f",
@@ -98,48 +197,59 @@
       "imageUrl": "https://ic-cdn.flipboard.com/24matins.fr/38e734d1c00bb8ab7301e50e5d6dadca626daef8/_xlarge.webp"
     },
     {
-      "id": "7f74120ace00763def16a85fdd765394ee00acaa",
-      "title": "Amendes.gouv.fr toujours fermé trois jours après, mais les délais de paiement courent encore — Frandroid",
-      "url": "https://www.frandroid.com/culture-tech/securite-applications/3378143_amendes-gouv-fr-toujours-ferme-trois-jours-apres-mais-les-delais-de-paiement-courent-encore?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "id": "5713e57072da5b93a4162bc18542852dbaf24484",
+      "title": "Mistral, leader français de l’IA, a annoncé avoir fait face à un « incident de sécurité », des données ont potentiellement été dérobées",
+      "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/mistral-leader-francais-de-lia-a-annonce-avoir-fait-face-a-un-incident-de-securite-des-donnees-ont-potentiellement-ete-derobees-f093c080-0221-11f2-8655-5e6c9321deed?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
       "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-27T18:58:17.000Z",
-      "summary": "Amendes.gouv.fr est fermé depuis le 24 décembre à cause d’un piratage, sans date de réouverture. Aucun report d’échéance n’a pourtant été annoncé, et …",
-      "type": "NEWS",
-      "severity": "Moyenne",
-      "imageUrl": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/image-308.png?resize=1600%2C900&amp%3Bkey=c9df83df"
-    },
-    {
-      "id": "e8893cb527878e03fe8593530321483726cc28f1",
-      "title": "«Incident de sécurité» en novembre chez Mistral, qui a depuis renforcé sa plateforme",
-      "url": "https://www.europe1.fr/technologies/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-1264327?at_medium=RSS+feeds&amp%3Bamp=&amp%3Bat_campaign=Flux+Generique",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-27T18:26:00.000Z",
-      "summary": "La société française d'intelligence artificielle (IA) Mistral a indiqué dimanche qu'elle avait été victime en novembre d'un « incident de sécurité », …",
+      "publishedAt": "2026-12-27T18:55:17.000Z",
+      "summary": "Dans un message de notification envoyé le 24 décembre à un utilisateur concerné, Mistral explique que l’incident a affecté « un ou plusieurs » …",
       "type": "NEWS",
       "severity": "Info",
-      "imageUrl": "https://static.europe1.fr/var/europe1/storage/styles/image_750_422/public/media/image/2026/12/27/19/afp_20261212_avils-notitle261212_npqox_v1_highres_artificialintelligenceaicompa_1_6b315b6b012f9.jpg?itok=9ZijnR-B"
+      "imageUrl": "https://ic-cdn.flipboard.com/ouest-france.fr/380611e5f5f9dc9b82e7c7951a5de6f8d6697082/_xlarge.jpeg"
     },
     {
-      "id": "a6f4f9c43f087cf4390a96598148ae36feb5663e",
+      "id": "a1622b855e5137f372d733472ddae8cc3828c316",
+      "title": "La Belgique à un clic de la paralysie",
+      "url": "https://www.dhnet.be/actu/edito/2026/12/27/la-belgique-a-un-clic-de-la-paralysie-4WN5BHRKI5BQXBCFDFN5JTZN7U/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-27T18:15:15.000Z",
+      "summary": "L'édito de Yannick Natelhoff. Le piratage informatique a changé de dimension. Il ne s'agit plus seulement de voler les données personnelles des …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://www.dhnet.be/resizer/v2/N2MC2F4SDJELNNVRJYFDKDMZV4.jpeg?auth=563158585207bd5fd7c9543901e17e8ea68fb7cc4ddfcf9e9049592f14621132&amp%3Bwidth=1200&amp%3Bheight=630&amp%3Bquality=85&amp%3Bfocal=2152%2C1435"
+    },
+    {
+      "id": "46ea09655b4c202bf1e89053da4884c7ff0018f9",
+      "title": "Cyberattaques: les entreprises doivent renforcer leurs mesures de sécurité",
+      "url": "https://www.noovo.info/nouvelles/technologie/article/cyberattaques-les-entreprises-doivent-renforcer-leurs-mesures-de-securite/?amp%3Butm_content=topic%2Ffr-technologie",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-27T18:14:35.000Z",
+      "summary": "Plusieurs cyberattaques ont eu lieu cette année, visant des entreprises telles que HelloFresh, Ikea Canada et la Société canadienne du sang. Des …",
+      "type": "CVE",
+      "severity": "Critique",
+      "imageUrl": "https://www.noovo.info/resizer/v2/EEMP3I3Q7L2PBP7DLJEYETZJNY.jpg?smart=true&amp%3Bauth=70a6dde101305cf42f5745730cf1ec06ad6d6bdae1752626100447da836fa563&amp%3Bwidth=1200&amp%3Bheight=630"
+    },
+    {
+      "id": "bd85842833a2197ecbe9012a3610dc58e21916b6",
       "title": "Royaume-Uni : Vodafone victime d’une cyberattaque, des données de clients consultées",
-      "url": "https://www.aol.com/articles/royaume-uni-vodafone-victime-d-180530000.html?amp%3Butm_content=AOLcom%2Fmagazine%2FScience+%26+tech",
+      "url": "https://fr.euronews.com/2026/12/27/loperateur-vodafonethree-frappe-par-une-cyberattaque-au-royaume-uni?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
       "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-27T18:05:30.000Z",
-      "summary": "L'opérateur de télécommunications britannique Vodafone a indiqué que certaines parties de ses activités numériques avaient été touchées par une cyberattaque la semaine dernière, ma",
+      "publishedAt": "2026-12-27T18:02:55.000Z",
+      "summary": "L'attaque survient alors que le responsable britannique de la cybersécurité avertit que l'intelligence artificielle pourrait aider des criminels et des États hostiles à viser des i",
       "type": "NEWS",
       "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/aol.com/53876ceccd99b7c7d3d8ef049728337bb10a65d4/_xlarge.jpeg"
+      "imageUrl": "https://ic-cdn.flipboard.com/euronews.com/9870e262e991f310f6aa9cc455acf45bc6cf2333/_xlarge.jpeg"
     },
     {
-      "id": "4eca4a7aab25611d25a214783e5cfdcdb576e9b0",
+      "id": "945f94c61945448c8bf417b7e38f1a246b75aa6f",
       "title": "Chine: une cyberattaque dopée à l'IA vise plus d'une cinquantaine de sociétés",
-      "url": "https://www.aol.com/articles/chine-cyberattaque-dop%C3%A9e-%C3%A0-lia-175702000.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261227-chine-une-cyberattaque-dop%C3%A9e-%C3%A0-l-ia-vise-plus-d-une-cinquantaine-de-soci%C3%A9t%C3%A9s?utm_slink=rfi.my%2FDKoL&amp%3Butm_source=flipboard&amp%3Butm_content=topic%2Ffr-technologie",
       "source": "Cybercriminalité FR",
       "publishedAt": "2026-12-27T17:57:02.000Z",
-      "summary": "Drôle de cadeau de Noël pour les entreprises chinoises. Plus d'une cinquantaine de sociétés de service de paiement ont été victimes d'une vague de cyberattaque assistée par des out",
+      "summary": "Plus d'une cinquantaine de sociétés établies en Chine ont été victimes d'une vague de cyberattaque assistée par des outils d'intelligence artificielle. C'est la première vague de c",
       "type": "NEWS",
       "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/aol.com/b9f08b188390386b0cdcabd80594ee364d57f511/_xlarge.jpeg"
+      "imageUrl": "https://ic-cdn.flipboard.com/rfi.fr/c065fb9abf877f1298f8740990abe0d297777e77/_xlarge.jpeg"
     },
     {
       "id": "8bf4a1297c9f6dcb2fc3bcfaac84473f95a3b84f",
@@ -153,15 +263,26 @@
       "imageUrl": "https://ic-cdn.flipboard.com/ouest-france.fr/dac6718f6f8ef4bddca628e443d4acd20c58e73e/_xlarge.jpeg"
     },
     {
-      "id": "77edcca918ce0aab6df5ccfb7420fa43bb3152cc",
+      "id": "c01af29265eb58a0c1068f7933f1aaec4b1474bc",
       "title": "Cyberattaques, pannes électriques : pourquoi la BCE recommande de garder de l’argent liquide à la maison - La Montagne",
-      "url": "https://www.lamontagne.fr/france-monde/faits-divers/cyberattaques-pensez-a-conserver-de-largent-liquide_15117799/?at_account=lamontagne-fr.bsky.social&amp%3Bat_content=XH2&amp%3Bat_creation=bluesky&amp%3Butm_source=flipboard&amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "url": "https://www.lamontagne.fr/france-monde/faits-divers/cyberattaques-pensez-a-conserver-de-largent-liquide_15117799/?at_account=lamontagne-fr.bsky.social&amp%3Bat_content=XH2&amp%3Bat_creation=bluesky&amp%3Butm_source=flipboard&amp%3Butm_content=topic%2Ffr-%C3%A9conomie",
       "source": "Cybercriminalité FR",
       "publishedAt": "2026-12-27T17:35:53.000Z",
-      "summary": "Ne jamais avoir d’argent sur soi, pourquoi pas. Mais avoir toujours à disposition un peu de liquide à la maison, c’est mieux ! Sans vouloir affoler …",
+      "summary": "Les incidents informatiques signalés par les banques en Europe ont doublé en 2026, passant de 45 à 90, avec une hausse particulièrement marquée au …",
       "type": "NEWS",
       "severity": "Info",
-      "imageUrl": "https://img.centrefrance.com/VpdnMyKL12w2rWvnuy-_u3wccl79yVYlwKrHtPklCgg/rs:auto:1200:800:1:0/g:sm/bG9jYWw6Ly8vMDAvMDAvMDcvODkvMjMvMjAwMDAwNzg5MjM2OQ.webp"
+      "imageUrl": "https://ic-cdn.flipboard.com/centrefrance.com/311e3f508674af0ae9ec01ccc84f294c396281e7/_xlarge.webp"
+    },
+    {
+      "id": "611b7c43af9a1975929b2f093d713df5a4278892",
+      "title": "Cyberattaques en série : « Préparez-vous au pire, ce n’est que le début »",
+      "url": "https://www.lesoir.be/790534/article/2026-12-27/cyberattaques-en-serie-preparez-vous-au-pire-ce-nest-que-le-debut?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "source": "Cybercriminalité FR",
+      "publishedAt": "2026-12-27T17:32:21.000Z",
+      "summary": "La multiplication des cyberattaques en cette fin d’année 2026 est « multifactorielle », explique un expert en informatique interrogé par « Le Soir ». …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/12/27/node_790534/33951003/public/2026/12/27/122046487.jpeg?itok=ZzeWZVFt1798400754"
     },
     {
       "id": "8cebe9a0aa5e317869b0f82fbe9ab2bf6c35b872",
@@ -186,28 +307,6 @@
       "imageUrl": "https://ic-cdn.flipboard.com/franceinfo.fr/336416e51c92547dab139fb0351d490f6017183a/_xlarge.jpeg"
     },
     {
-      "id": "b6d74bcd0b76128db91acdec901b2b147e23b0c3",
-      "title": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
-      "url": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-27T15:54:17.000Z",
-      "summary": "Un tiers non identifié a accédé à un nombre limité de sandboxes de Vibe créées les 3 et 4 novembre 2026, d'après un courriel de Mistral AI daté du 24 …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://www.actuia.com/storage/uploads/generated/11755-ukcwfafv-1200.jpg"
-    },
-    {
-      "id": "e2b2b8e45af7d35dae2961b4daa697b5907d7efc",
-      "title": "40 ans de cyberattaques : de \"I Love You\" à WannaCry, six piratages informatiques qui ont marqué l’histoire",
-      "url": "https://www.moustique.be/notre-selection/2026/12/27/40-ans-de-cyberattaques-de-i-love-you-a-wannacry-six-piratages-informatiques-qui-ont-marque-lhistoire-Q2Q2QV5NB5GK5JRGPCJUMOJ7IE/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-27T15:02:00.000Z",
-      "summary": "SPF Finances, Bpost, Carrefour, Argenta... Une vague de cyberattaques vient de frapper la Belgique. Dans \"Déplacement latéral\", l'expert David Dewulf …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/moustique.be/b4d2aa935fe95cb523f7fad51578c2eea5ce9518/_xlarge.jpeg"
-    },
-    {
       "id": "851e07318cdbc363be096b293e081c0d215a3152",
       "title": "La BCE conseille de garder 70 à 100 euros en espèces par personne dans un foyer: les cyberattaques à répétition pourraient finalement enrayer le déclin du cash",
       "url": "https://www.bfmtv.com/economie/economie-social/france/la-bce-conseille-de-garder-70-a-100-euros-en-especes-par-personne-dans-un-foyer-les-cyberattaques-a-repetition-pourraient-finalement-enrayer-le-declin-du-cash_AD-202612270156.html?amp%3Butm_content=topic%2Ffr-%C3%A9conomie",
@@ -228,17 +327,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://media.lesechos.com/api/v1/images/view/6b31207f99e07a41f705da20/v2-1280x853-jpg/0220141255386-web-tete.jpg"
-    },
-    {
-      "id": "7c0dae94abe49ab0ae18cb1b18a2096f59ba2039",
-      "title": "Cyberattaques en Belgique : faut-il bloquer sa carte d’identité si ses données personnelles ont été volées ? - RTBF Actus",
-      "url": "https://www.rtbf.be/article/cyberattaques-en-belgique-faut-il-bloquer-sa-carte-d-identite-si-ses-donnees-personnelles-ont-ete-volees-11835055?amp%3Butm_content=topic%2Ffr-belgique",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-27T11:22:21.000Z",
-      "summary": "Vous avez reçu un courrier du SPF Finances vous informant que vos données personnelles ont été dérobées ? Vous vous demandez si vous devez faire …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://static-content.rtbf.be/article/image/1920x1080/8/8/b/742c8fc295d32e14dead2a271c7acb13.jpg"
     },
     {
       "id": "e2d9fc1cae7215409b50128126ee56397ab49f0b",
@@ -263,15 +351,15 @@
       "imageUrl": "https://cdn.lesnumeriques.com/optim/article/26/269767/2da30508-comment-je-me-protege-du-spam-et-des-fuites-de-donnees-pour-moins-de-3-par-mois__1200_678__0-100-1800-1045.webp"
     },
     {
-      "id": "3690d0010fa02786d2020b8a612d174d63230d5c",
-      "title": "Cyberattaques: avec l'IA, changement de paradigme pour le Canton",
-      "url": "https://www.radiolac.ch/actualite/suisse/cyberattaques-avec-lia-changement-de-paradigme-pour-le-canton/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
+      "id": "07a141d196cb5a142802837e68344e2d378de68f",
+      "title": "2027, année de la résistance face aux menaces de l’IA | Notre éditorial",
+      "url": "https://www.24heures.ch/intelligence-artificielle-pourquoi-il-est-urgent-de-reguler-lia-428949565557?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
       "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-27T10:26:00.000Z",
-      "summary": "Face aux cyberattaques qui se multiplient et s'intensifient en raison de l'intelligence artificielle (IA), l'Etat de Vaud doit constamment adapter et …",
+      "publishedAt": "2026-12-27T10:26:02.000Z",
+      "summary": "L’année 2027 verra-t-elle le retour des pigeons voyageurs? À en croire le général Matthew Jones, patron du renseignement militaire britannique, cette …",
       "type": "NEWS",
       "severity": "Info",
-      "imageUrl": "https://www.radiolac.ch/wp-content/uploads/2026/12/20261227102649167-1000x600.jpg"
+      "imageUrl": "https://cdn.unitycms.io/images/08pNArguq9IAWjEIIx1g8s.jpg?op=ocroped&amp%3Bval=1200%2C600%2C1000%2C750%2C125%2C0&amp%3Bsum=DbPHU4c-PFc"
     },
     {
       "id": "1aeeecb0a2a5685622858e927bb97d2230522858",
@@ -340,17 +428,6 @@
       "imageUrl": "https://photos.tf1info.fr/images/1280/720/pension-retraite-1-5e5fca-2@1x.jpeg?overlayImage=bG9nby10ZjFpbmZvLWRlZmF1bHQucG5n&amp%3BoverlayWidth=18&amp%3BoverlayGravity=northwest&amp%3Bs=78c802"
     },
     {
-      "id": "9f9ced12f9b2f14aa7b5ddd1f4ea694759ff705b",
-      "title": "Menace russe: sommes-nous prêts? Un ligne rouge inédit ce dimanche soir à 21h",
-      "url": "https://www.bfmtv.com/international/asie/russie/video-menace-russe-sommes-nous-prets-un-ligne-rouge-inedit-ce-dimanche-soir-a-21h_VN-202612270021.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-27T05:36:01.000Z",
-      "summary": "La menace russe repose sur la guerre d'agression en Ukraine, la dissuasion nucléaire et le réarmement. En Europe, Moscou intensifie ses actions …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7hzdlgUW8i-bLzeNdDEqfb-cBR8=/0x0:1280x720/1280x0/images/Menace-russe-sommes-nous-prets-Un-ligne-rouge-inedit-ce-dimanche-soir-a-21h-2407536.jpg"
-    },
-    {
       "id": "b082dcf027141849eeef244c17804eb31292a0db",
       "title": "Google déploie des protections pour Gemini face aux craintes sur le chiffrement",
       "url": "https://fr.investing.com/news/stock-market-news/google-deploie-des-protections-pour-gemini-face-aux-craintes-sur-le-chiffrement-3746301?amp%3Butm_content=topic%2Ffr-cryptographie",
@@ -360,17 +437,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://ic-cdn.flipboard.com/investing.com/ac350116b873732334017d398de1cc5eeb1f665c/_large.jpeg"
-    },
-    {
-      "id": "c75a64002a5ea8d4828949e36ca7d00a679d55b9",
-      "title": "Le cabinet d'avocats de Pavel Durov et de Nicolas Sarkozy a porté plainte après une cyberattaque revendiquée par le groupe Anubis",
-      "url": "https://www.clubic.com/actualite-645823-darrois-cabinet-avocats-cyberattaque-anubis-plainte.html?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-26T20:16:00.000Z",
-      "summary": "Le cabinet Darrois Villey Maillot Brochier a confirmé samedi être victime d'un « incident de cybersécurité » et dit informer directement ses clients. …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/clubic.com/560f318846276a56b318f06bae6a34b99e9aa4b9/_xlarge.jpeg"
     },
     {
       "id": "79c5d96650034dde49507f67240c88c68684c09a",
@@ -406,17 +472,6 @@
       "imageUrl": "https://ic-cdn.flipboard.com/lesobservateurs.ch/7e458c8c9d5a2db71aca71cf9a59c2f7b2efab0f/_xlarge.jpeg"
     },
     {
-      "id": "b813cd6b49a8cef9ed14f287faa85de14dc02e72",
-      "title": "Rogers victime d’une cyberattaque: des données de clients compromises",
-      "url": "https://www.lesaffaires.com/secteurs/techno-et-ia/rogers-victime-dune-cyberattaque-des-donnees-de-clients-compromises/?amp%3Butm_content=topic%2Ffr-technologie",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-26T14:10:52.000Z",
-      "summary": "Rogers indique avoir détecté un incident de cybersécurité susceptible d’affecter certains de ses clients des services Internet et de …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://shared-dev-lesaffaires.s3.amazonaws.com/uploads/2026/12/96b35ff79b663c23f5a6cc790feb61d41e2b03531eadc71300a8c40930903a1b-e1798302947317.jpg"
-    },
-    {
       "id": "272a886e4992abc8dda9a46f30c7a5e9b62324e9",
       "title": "Rétrospective 2026 : une année sous haute tension pour la cybersécurité, entre piratages record et percées de l’IA",
       "url": "https://www.futura-sciences.com/tech/actualites/cybersecurite-retrospective-2026-annee-sous-haute-tension-cybersecurite-piratages-record-percees-ia-140109/",
@@ -426,17 +481,6 @@
       "type": "NEWS",
       "severity": "Info",
       "imageUrl": "https://ic-cdn.flipboard.com/futura-sciences.com/8aca50ab68b12a230b404d431db441f1afa2a758/_xlarge.jpeg"
-    },
-    {
-      "id": "6336b2a909d8d1f7908201720cb47e54acef276c",
-      "title": "Conserver son cash chez soi : aucune ruée visible sur les coffres-forts mais \"de plus en plus de personnes y déposent des clefs USB\"",
-      "url": "https://www.dhnet.be/actu/2026/12/26/conserver-son-cash-chez-soi-aucune-ruee-visible-sur-les-coffres-forts-mais-de-plus-en-plus-de-personnes-y-deposent-des-clefs-usb-YWR2UXDZSRGFXEYZO5IBE2XLFM/?amp%3Butm_content=topic%2Ffr-cybercriminalit%C3%A9",
-      "source": "Cybercriminalité FR",
-      "publishedAt": "2026-12-26T13:52:25.000Z",
-      "summary": "Alors que la BCE invite les citoyens à conserver de l'argent liquide chez soi, il ne semble pas avoir de ruée dans l'acquisition d'un coffre-fort …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://www.dhnet.be/resizer/v2/WHVPTD5CMFENFK5OITR6K4MYZU.jpg?auth=bec00f6e09187bb4a6db08d61a0e4520a91c74ebe6a55bfb39fb3c135e9e0c2d&amp%3Bwidth=1200&amp%3Bheight=630&amp%3Bquality=85&amp%3Bfocal=1920%2C1280"
     },
     {
       "id": "7fa0bdd8e6d8bb9b2fa3b49521525ce359d491ee",
@@ -514,6 +558,17 @@
       "type": "CVE",
       "severity": "Critique",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg"
+    },
+    {
+      "id": "4afd32fe10c561a3a2bacdca35834a72cb3ffd1c",
+      "title": "L'IA Claude refuse désormais de nombreux calculs. Des mathématiciens rapportent que les nouveaux garde-fous d'Anthropic rendent Opus 5.6 et Sonnet 5.6 inutilisables pour certaines recherches légitimes",
+      "url": "https://intelligence-artificielle.developpez.com/actu/390517/L-IA-Claude-refuse-desormais-de-nombreux-calculs-Des-mathematiciens-rapportent-que-les-nouveaux-garde-fous-d-Anthropic-rendent-Opus-5-6-et-Sonnet-5-6-inutilisables-pour-certaines-recherches-legitimes/?amp%3Butm_content=JeanBEKOUET2020%2Fmagazine%2FIA+Prompt+%26+Robotic",
+      "source": "Cryptographie FR",
+      "publishedAt": "2026-12-25T12:31:00.000Z",
+      "summary": "L'IA Claude refuse désormais de nombreux calculs. Des mathématiciens rapportent que les nouveaux garde-fous d'Anthropic rendent Opus 5.6 et Sonnet …",
+      "type": "NEWS",
+      "severity": "Info",
+      "imageUrl": null
     },
     {
       "id": "c516f1a3d9264ca4fb16bf7e9fca04ca1db5e52b",
@@ -1242,17 +1297,6 @@
       "imageUrl": "https://ic-cdn.flipboard.com/liberation.fr/b62f7a5ca2cf28374fab7dfece0eeda3189aa001/_xlarge.jpeg"
     },
     {
-      "id": "31137f03b954bb77719bc610d3b998af64654219",
-      "title": "Face à l'IA, Microsoft avance le chiffrement post-quantique à 2027",
-      "url": "https://www.01net.com/actualites/face-a-lia-microsoft-avance-le-chiffrement-post-quantique-a-2027.html?amp%3Butm_content=topic%2Ffr-algorithmes",
-      "source": "Cryptographie FR",
-      "publishedAt": "2026-12-22T06:12:16.000Z",
-      "summary": "Microsoft n’attendra pas 2029 pour blinder ses services critiques : la bascule vers le chiffrement post-quantique devra être bouclée fin 2027. Et la …",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://ic-cdn.flipboard.com/01net.com/900f53a0f175c03f8bfcac9e7cae0239ac6e2bca/_xlarge.jpeg"
-    },
-    {
       "id": "6a2781334c825b3c405e109e125cfeaa48a16b7d",
       "title": "Claude Opus 5.6 et Sonnet 5.6 arrivent en France : entre gains en code, restrictions et rétention de données - ZDNET",
       "url": "https://www.zdnet.fr/actualites/anthropic-degaine-claude-opus-5-6-et-sonnet-5-6-et-bride-laide-a-la-recherche-sur-les-ia-510702.htm",
@@ -1482,50 +1526,6 @@
       "type": "LEAK",
       "severity": "Info",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgntqM-6C_RYTtrnhQNz1nYBrnbCbZ2j6Q0X8LgFz9O6LTkY-dERoQ0fCNodzgWeoMBziweSvQpxTJ8quP0aIFKExlIu58iEbbQDl2ior61v92fkXDE2boWwAINiHVit2L1tONXvr1k7X5vVSaLIFZTxU63fOoZV914QhY8PV5I0eRBxong_goRQCLqQTpA/s1600/recap-dec-last.jpg"
-    },
-    {
-      "id": "14ab8c01718ab2d7112a2fff12c6195675e21aad",
-      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-21T12:29:54.000Z",
-      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is",
-      "type": "CVE",
-      "severity": "Critique",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEeRMVia-zKiVO87L-tNtNjsWLVoEHbfxCPAP2xWuB6w81-R6xlNXQA_W_EKc1y-rSI-TXuOo3biWUJInaimD-p6wTIzruksZP0nr_7KoLAjydLPJNjfCs59Eek4xbAvUd0J6YYtGzMXxB9k4SCZaQiNASsT6HZXoP9GvUJmVZpYyEZbPYb6hl41ptl3o/s1600/skills.jpg"
-    },
-    {
-      "id": "f90edf11ebabbcecabb4f5aea1e8cb8100e8529a",
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-21T12:21:36.000Z",
-      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identica",
-      "type": "CVE",
-      "severity": "Critique",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg"
-    },
-    {
-      "id": "555e8f46cc67e50c26e872d30508e119a27d101d",
-      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-21T11:30:25.000Z",
-      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The t",
-      "type": "NEWS",
-      "severity": "Élevée",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjttB2me-L8ssX4qm89vPFXEQ9C_CK6NprcqulORTdcWNpyQH6KrpEE1GaiHjL6r8o8wMrbv07EiCTSkSRPHyDOAQhh45xOmbqQhIVuAw-daQZjN0Adih_Wm6CLfe9-ys8gb7rMvI_PaUiXzsG34AD0_SpX81f9SoVEbxeRefUBb6uohxyk9R2jmcWRMYss/s1600/android-ios.jpg"
-    },
-    {
-      "id": "419e2ac94520c9575db7fc3b5838b73755de13c5",
-      "title": "Your Post-Quantum Migration Needs Five Deadlines",
-      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-21T11:30:00.000Z",
-      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptograp",
-      "type": "NEWS",
-      "severity": "Info",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDVqOATyH-VBjRpry9igk1SST5siF-ts5ULVGMmZF62WkkY5kjUFORpqOp8Yr-dKR1iEbIFG6_DMtMeiFhB5rsLtisHphuIBCdrURuwqJ-6kxfwQvH85eBt46P2QuXtr870w-tXjPcXE52wRMO1tp51Xn-rcYqW8TOrlaA59fZcBfwfTlbWwTz4LfPbpc/s1600/post-token.jpg"
     },
     {
       "id": "1d3d1e06765836dbaa91f8d91275013e9a5ea9a5",
